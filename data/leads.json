@@ -129,10 +129,10 @@
  },
  {
   "firm_name": "Landmark Properties",
-  "where": "https://buildingsaltlake.com/rowland-halls-lincoln-street-campus-to-be-sold-to-student-housing-developer/",
+  "where": "https://buildingsaltlake.com/rowland-halls-lincoln-street-campus-to-be-sold-to-student-housing-developer/; https://buildingsaltlake.com/theres-a-glut-of-studios-and-one-bedrooms-in-slc-so-why-are-student-housing-complexes-popping-up/",
   "found_by": "S1",
   "reason": "Unconfirmed",
-  "notes": "Athens GA student housing; under contract for SLC site. Would be Adjacent (student-only).",
+  "notes": "National student housing developer; Rowland Hall Lincoln St campus under contract (SLC).",
   "last_checked": "2026-12-04"
  },
  {
@@ -433,10 +433,10 @@
  },
  {
   "firm_name": "CRG",
-  "where": "https://rebusinessonline.com/crg-cole-west-break-ground-on-693-bed-student-housing-property-near-the-university-of-utah/",
-  "found_by": "S2",
+  "where": "https://rebusinessonline.com/crg-cole-west-break-ground-on-693-bed-student-housing-property-near-the-university-of-utah/; https://yieldpro.com/2026/03/crg-and-cole-west-break-ground-on-chapter-salt-lake-city/",
+  "found_by": "S2; S1",
   "reason": "Unconfirmed",
-  "notes": "St. Louis; Chapter SLC student housing (Adjacent if added).",
+  "notes": "National developer; Chapter SLC 251u/693 beds student housing with Cole West. Student-only, single -> Adjacent candidate.",
   "last_checked": "2026-12-04"
  },
  {
@@ -1561,14 +1561,6 @@
   "last_checked": "2026-12-04"
  },
  {
-  "firm_name": "Catalyst (Cottonwood Heights)",
-  "where": "https://www.ziprecruiter.com/Jobs/Residential-Asset-Manager/-in-South-Jordan,UT",
-  "found_by": "S7",
-  "reason": "Unconfirmed",
-  "notes": "Hiring VP Real Estate Asset Management ($175-200k) - commercial, MF unclear. Identify firm.",
-  "last_checked": "2026-12-04"
- },
- {
   "firm_name": "Reef Capital Partners",
   "where": "https://www.reefcp.com/",
   "found_by": "S7",
@@ -1670,6 +1662,110 @@
   "found_by": "S9",
   "reason": "Could not identify",
   "notes": "~70 of 162 large apartment parcels owned by single-asset LLCs not traced (e.g., BB NAC Apartments, BWF Stay SV, JB1 Holdings, Villas at Millcreek, River Oaks on Riverside, Decker Lake QOZB, Sugarhouse Dixon, Zeller Owner, San Moritz/San Marino Apartments, MCP 122 E Sego Lily, WW Daybreak, PCC Sandy, HTC Apartments SPE, AI 4800 Lofts, East Village 3, Brickyard 32 QOZB, The Citizen, Day Dairy Holdings, Wilshire Place, Egate, Station at Gardner Mill, 47Seventy, Talavera at the Junction, Vista 9/11 Apartments, Sandy Slopes, GS AA Draper). Needs Utah entity search (v2).",
+  "last_checked": "2026-12-04"
+ },
+ {
+  "firm_name": "IDEAL Capital Group",
+  "where": "https://bvdincorp.com/",
+  "found_by": "S10",
+  "reason": "Out: below Tier 3 bar (single Utah asset)",
+  "notes": "Clovis CA; bought Upper West 207u West Jordan (from Boulder Ventures).",
+  "last_checked": "2026-12-04"
+ },
+ {
+  "firm_name": "Holland Partner Group",
+  "where": "https://www.mercatuspartners.com/team.html",
+  "found_by": "S10",
+  "reason": "Unconfirmed",
+  "notes": "Vancouver WA MF developer; alumni at Mercatus, Wood Partners, Six Ridge (talent pool). Utah projects not confirmed.",
+  "last_checked": "2026-12-04"
+ },
+ {
+  "firm_name": "RedHill Realty Investors",
+  "where": "https://www.utahbusiness.com/press-releases/2021/09/15/downtown-360-apartment-community-sold/",
+  "found_by": "S1",
+  "reason": "Out: below Tier 3 bar (single Utah asset)",
+  "notes": "San Diego MF investor; River Oaks (Sandy/West Jordan, JV w/ AIG; S9 owner River Oaks on Riverside LLC?) and Downtown 360 (151u, since sold to Hill Street Realty). Possibly 1 current Utah asset.",
+  "last_checked": "2026-12-04"
+ },
+ {
+  "firm_name": "AIG Global Real Estate",
+  "where": "https://irei.com/news/aig-global-real-estate-expands-multifamily-portfolio-salt-lake-city-jv-redhill-realty-investors/",
+  "found_by": "S1",
+  "reason": "Out: below Tier 3 bar (single Utah asset)",
+  "notes": "JV equity in River Oaks with RedHill.",
+  "last_checked": "2026-12-04"
+ },
+ {
+  "firm_name": "Hill Street Realty (HSR Income and Value REIT2)",
+  "where": "https://www.multihousingnews.com/redhill-realty-citymark-sell-151-unit-salt-lake-city-asset/",
+  "found_by": "S1",
+  "reason": "Unconfirmed",
+  "notes": "Bought Downtown 360 (151u SLC). MHN blocked; snippet only.",
+  "last_checked": "2026-12-04"
+ },
+ {
+  "firm_name": "Hunt Capital Partners",
+  "where": "https://yieldpro.com/2026/11/the-meadow-apartments/",
+  "found_by": "S1",
+  "reason": "Unconfirmed",
+  "notes": "LIHTC syndicator; 2026 fund deploying in 12 states incl. Utah. Adjacent if Utah deals/office confirmed.",
+  "last_checked": "2026-12-04"
+ },
+ {
+  "firm_name": "Leisure Villas",
+  "where": "https://www.leisurevillas.com/",
+  "found_by": "S1",
+  "reason": "Out: no multifamily",
+  "notes": "Utah active-adult for-sale builder; one senior apartment complex (Grovecrest Villas, Pleasant Grove).",
+  "last_checked": "2026-12-04"
+ },
+ {
+  "firm_name": "Wasatch Foothills Apartments Phase II (Holladay) sponsor",
+  "where": "https://builtcontractors.com/bid-requests/wasatch-foothills-apartments-phase-ii/",
+  "found_by": "S3",
+  "reason": "Could not identify",
+  "notes": "224u, $48M bid request May 2026.",
+  "last_checked": "2026-12-04"
+ },
+ {
+  "firm_name": "RP Capital",
+  "where": "https://www.inven.ai/company-lists/top-23-real-estate-investment-companies-in-utah",
+  "found_by": "S5",
+  "reason": "Unconfirmed",
+  "notes": "Draper; stable income-producing MF since 2009 (directory snippet). Website not found.",
+  "last_checked": "2026-12-04"
+ },
+ {
+  "firm_name": "Equity Real Estate (Property Management)",
+  "where": "https://www.rhautah.org/board-of-directors",
+  "found_by": "S5; S6",
+  "reason": "Unconfirmed",
+  "notes": "Sandy-HQ brokerage/PM (directory lists as REIT - unclear). Adjacent PM candidate.",
+  "last_checked": "2026-12-04"
+ },
+ {
+  "firm_name": "The Alexander Company",
+  "where": "https://alexandercompany.com/clark-ranch-development-aims-to-house-park-city-workforce-with-up-to-210-units/",
+  "found_by": "S1",
+  "reason": "Out: below Tier 3 bar (single Utah asset)",
+  "notes": "Madison WI; Clark Ranch Park City proposal up to 170 apts + 40 for-sale (LIHTC).",
+  "last_checked": "2026-12-04"
+ },
+ {
+  "firm_name": "Principal Real Estate Investors",
+  "where": "https://capdex.com/news/jll-secures-joint-venture-equity-for-six-ridge-partners-217",
+  "found_by": "S2",
+  "reason": "Out: below Tier 3 bar (single Utah asset)",
+  "notes": "JV equity partner on Six Ridge Independence at the Point (Bluffdale) per deed (snippet).",
+  "last_checked": "2026-12-04"
+ },
+ {
+  "firm_name": "Engine House developer (Rory Murphy)",
+  "where": "https://yieldpro.com/2026/04/engine-house/",
+  "found_by": "S1",
+  "reason": "Could not identify",
+  "notes": "Park City local developer; Engine House 123u (99 affordable) on Homestake Rd. Firm name unknown.",
   "last_checked": "2026-12-04"
  }
 ]

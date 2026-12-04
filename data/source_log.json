@@ -398,5 +398,55 @@
   "new_firms": "3",
   "notes": "~60% of owners traced by LLC name to listed firms (Starwood SREIT, KW, ICO, TruAmerica, Millburn, CW, Wasatch, Bridge, Roers, Weidner, ColRich, Cottonwood, PEG...). New: Oakmont Properties, Kennedy-Wilson (re-promoted, 4 KW LLCs), Property Reserve. Leads: NALS (3), Forum/Hen-Dev (2), PCCP/JSP (4). ~70 single-asset LLCs untraced (Utah entity search is JS-only; OpenCorporates not tried). Owner table saved to data/s9_slco_apartment_parcel_owners.json. Utah/Davis/Weber counties not done (time).",
   "date": "2026-12-04"
+ },
+ {
+  "channel": "S10",
+  "source_name": "Snowball: firm website crawl (home + team/about/portfolio/news pages)",
+  "url_or_query": "89 firm websites, ~500 pages crawled; regex for JV partners, acquired-from/sold-to, prior employers",
+  "pages_reviewed": "~500 pages",
+  "firms_found": "40",
+  "new_firms": "0",
+  "notes": "Prior employers mostly national firms, banks, Big 4 (no Utah MF link). Leads: IDEAL Capital (single asset), Holland Partner Group (talent pool). 36 firms without a verified website not crawled (handled in Phase 4). Crawled text reused for Phase 5 People.",
+  "date": "2026-12-04"
+ },
+ {
+  "channel": "S1; S2",
+  "source_name": "Final saturation sweep A (SLC sold 2026; Utah County sold 2026; Utah MF fund closes; Davis/Weber sold; preservation acquisitions)",
+  "url_or_query": "5 queries",
+  "pages_reviewed": "48 results",
+  "firms_found": "14",
+  "new_firms": "0",
+  "notes": "Only leads (RedHill, AIG, Hill Street, Hunt Capital). Zero new firms.",
+  "date": "2026-12-04"
+ },
+ {
+  "channel": "S1; S2",
+  "source_name": "Final saturation sweep B (SLC groundbreakings 2026; Utah refi borrowers; student housing owners; senior/active adult; new Wasatch Front projects)",
+  "url_or_query": "5 queries",
+  "pages_reviewed": "48 results; 4 pages opened",
+  "firms_found": "12",
+  "new_firms": "2",
+  "notes": "New: Catalyst Opportunity Funds (affordable PE, hiring VP AM), Highmark Construction. Long tail continues at ~1 new firm per 3-5 queries.",
+  "date": "2026-12-04"
+ },
+ {
+  "channel": "S1; S5",
+  "source_name": "Final saturation sweep C (SLC-HQ owner press releases; based in Draper/Lehi/Sandy; workforce/NOAH funds; Ogden 2026 developers; Utah County 2026 projects)",
+  "url_or_query": "5 queries",
+  "pages_reviewed": "46 results; 3 sites probed",
+  "firms_found": "16",
+  "new_firms": "0",
+  "notes": "Zero new firms (RP Capital, Equity RE leads only). Combined with sweep A: 10 queries with zero new firms -> S1/S2 web search treated as saturated; sweep B (between A and C) produced 2 new, so saturation is borderline - flagged in run summary.",
+  "date": "2026-12-04"
+ },
+ {
+  "channel": "S1; S2; S5",
+  "source_name": "Final saturation sweep D (JV equity Utah; Millcreek/Murray/Midvale sales; Draper/SoJo/Riverton acquisitions; Park City workforce; Layton/Kaysville/Farmington)",
+  "url_or_query": "5 queries",
+  "pages_reviewed": "48 results",
+  "firms_found": "14",
+  "new_firms": "0",
+  "notes": "Zero new firms. Sweeps C+D = 10 consecutive queries with zero new firms -> search-driven channels (S1/S2/S5) meet the saturation rule. KW Utah count (6 MF) noted.",
+  "date": "2026-12-04"
  }
 ]

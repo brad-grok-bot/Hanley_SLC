@@ -19,5 +19,19 @@
   "end": "2026-12-04 MST",
   "notes": "Hanley review: (1) public/nonprofit affordable owners kept but not a focus -> moved 5 to Adjacent (HASLC, Western Region NHC, Neighborhood NHC, Utah Housing Preservation Fund, Mountainlands); Mercy Housing went to Leads under rule 3. (2) Develop-to-sell developers stay in tier (close to target). (3) Tier 3 bar tightened: 2+ Utah MF assets held or in development in the 5 counties; single-asset owners moved to Leads (34 firms; full rows saved in data/demoted_tier3.json for re-promotion). (4) Vertically integrated managers Tier 1/2, pure third-party PMs Adjacent: confirmed. (5) Utah-HQ firms investing out of state stay Tier 1: confirmed.",
   "date": "2026-12-04"
+ },
+ {
+  "phase": "Phase 2 S3-S9",
+  "start": "2026-12-03 18:15 MST",
+  "end": "2026-12-03 19:00 MST",
+  "notes": "Applied checkpoint rulings first (Tier 3 bar 2+ assets: 34 to Leads, 4 later re-promoted on new evidence; nonprofits to Adjacent). Ran S4 (UHC awards, OWHLF, HUD LIHTC - no owner field), S5 (Form D bulk data + address clustering; web sweeps), S6 (RHA board/Topaz, Ivory-Boyer board; ULI blocked), S7 (saturated), S8 (EDGAR FTS 10-Ks), S9 (SLCo parcel owners sample, 170 parcels), S3 (CRA awards; PMN agenda sample only - full agenda review not feasible). Problems: many sites bot-blocked (ULI, MHN, ConnectCRE, nals.com, hen-dev, crenews, Indeed); Utah entity search JS-only so ~70 owner LLCs untraced. S1/S5 web-search saturation not yet reached - final pass scheduled after snowball. Fixed db.py bug that created stub rows when updating Leads-only firms (3 stubs removed).",
+  "date": "2026-12-03"
+ },
+ {
+  "phase": "Phase 3 S10 snowball + final saturation",
+  "start": "2026-12-03 19:00 MST",
+  "end": "2026-12-03 19:45 MST",
+  "notes": "Crawled 89 firm websites (~500 pages): prior employers/JV partners mostly national or non-MF, 0 new firms, 2 leads. Final S1/S2/S5 sweeps A-D (20 queries): sweep B added Catalyst Opportunity Funds and Highmark Construction; sweeps C+D = 10 consecutive zero-new queries (saturation met). Fixed db.py alias-matching bug that renamed CW Urban (restored).",
+  "date": "2026-12-03"
  }
 ]

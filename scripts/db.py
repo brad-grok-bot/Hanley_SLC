@@ -34,7 +34,10 @@ def merge_list(a, b):
     return '; '.join(out)
 
 def find_firm(rows, rec):
-    keys = {norm(rec.get('firm_name'))} | {norm(a) for a in splitset(rec.get('aliases'))}
+    nm = norm(rec.get('firm_name'))
+    for r in rows:  # exact name match wins before any alias matching
+        if nm and norm(r['firm_name']) == nm: return r
+    keys = {nm} | {norm(a) for a in splitset(rec.get('aliases'))}
     keys.discard('')
     for r in rows:
         rk = {norm(r['firm_name'])} | {norm(a) for a in splitset(r.get('aliases'))}
