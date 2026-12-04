@@ -12,5 +12,12 @@
   "end": "2026-12-03 17:40 MST",
   "notes": "S1/S2 complete to checkpoint. Network: session environment moved to unrestricted network (user-approved) so curl/WP REST APIs could be used; worker restarted once, data intact. Blocked: MHN, Connect CRE, citybiz (Cloudflare 403); IPA JS-only; Tribune/KSL/Standard/Herald no open API. Judgment calls listed in checkpoint_sample.md. Mercy Housing moved Tier 2 to Tier 3 (no Utah office confirmed). Paused for human review.",
   "date": "2026-12-03"
+ },
+ {
+  "phase": "Checkpoint review applied",
+  "start": "2026-12-04 MST",
+  "end": "2026-12-04 MST",
+  "notes": "Hanley review: (1) public/nonprofit affordable owners kept but not a focus -> moved 5 to Adjacent (HASLC, Western Region NHC, Neighborhood NHC, Utah Housing Preservation Fund, Mountainlands); Mercy Housing went to Leads under rule 3. (2) Develop-to-sell developers stay in tier (close to target). (3) Tier 3 bar tightened: 2+ Utah MF assets held or in development in the 5 counties; single-asset owners moved to Leads (34 firms; full rows saved in data/demoted_tier3.json for re-promotion). (4) Vertically integrated managers Tier 1/2, pure third-party PMs Adjacent: confirmed. (5) Utah-HQ firms investing out of state stay Tier 1: confirmed.",
+  "date": "2026-12-04"
  }
 ]

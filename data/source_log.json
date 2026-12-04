@@ -128,5 +128,65 @@
   "new_firms": "3",
   "notes": "New: Clear Capital, Artemis, Preserve Partners (all WVC). After WVC, 10 consecutive queries produced no new firm. Saturation rule met for city rotation. Results dominated by consumer listing sites; trade press in results (MHN, Connect CRE) blocked.",
   "date": "2026-12-04"
+ },
+ {
+  "channel": "S4",
+  "source_name": "Utah Housing Corporation LIHTC awards 2021-2027 + 2027 application summary",
+  "url_or_query": "https://utahhousingcorp.org/multifamily/awarded/ (9 PDFs parsed)",
+  "pages_reviewed": "190 award/application records; 105 in the 5 counties",
+  "firms_found": "30",
+  "new_firms": "8",
+  "notes": "High yield for affordable sponsors. Applicant is often a single-asset LLC; 9 could not be traced to a sponsor (Leads). New: Vecino Group, Horizon Dev, Housing Opportunities, Utah Nonprofit Housing, CDC of Utah, Knowlton Group; Great Lakes Capital re-promoted (2nd project). Phone numbers in PDFs not stored.",
+  "date": "2026-12-04"
+ },
+ {
+  "channel": "S4",
+  "source_name": "HUD LIHTC database (LIHTCPUB, May 2026)",
+  "url_or_query": "https://www.huduser.gov/lihtc/lihtcpub.zip",
+  "pages_reviewed": "561 Utah records; 285 in 5 counties; 40 with 100+ units placed in service 2015+",
+  "firms_found": "0",
+  "new_firms": "0",
+  "notes": "Public file has no owner/developer field (only project names, addresses, nonprofit flag). Kept as property list for S9/S10 tracing.",
+  "date": "2026-12-04"
+ },
+ {
+  "channel": "S4",
+  "source_name": "Olene Walker Housing Loan Fund board packets (Oct 2024, Jul 2025, Oct 2025, Feb 2026)",
+  "url_or_query": "https://www.utah.gov/pmn/files/1193461.pdf; https://www.utah.gov/pmn/files/1221317.pdf; https://www.utah.gov/pmn/files/1339225.pdf; https://www.utah.gov/pmn/files/1391561.pdf; https://www.utah.gov/pmn/files/1389129.pdf",
+  "pages_reviewed": "5 packets, ~50 project items",
+  "firms_found": "14",
+  "new_firms": "1",
+  "notes": "Maps LIHTC LLCs to developers (Knowlton=Birkhill, Hermes=1300 South). New: Housing Connect (Adjacent). Many items outside 5 counties. Earlier packets 2021-2024 not reviewed (UHC awards cover same deals).",
+  "date": "2026-12-04"
+ },
+ {
+  "channel": "S5",
+  "source_name": "SEC Form D quarterly data sets 2021Q1-2026Q3",
+  "url_or_query": "https://www.sec.gov/data-research/sec-markets-data/form-d-data-sets (23 zips); filter issuer state UT, zip in 5 counties, industry Residential/Other RE/REITs/Commercial/Construction or pooled fund with RE keywords",
+  "pages_reviewed": "7,423 Utah filings; 809 real estate; clustered by address into ~180 sponsor groups",
+  "firms_found": "14",
+  "new_firms": "3",
+  "notes": "New: Mercatus Partners, Blue Field Capital, RealSource. Confirms Bridge, Peak, Cottonwood, Sundance Bay, Woodbury, J. Fisher, PEG, Alta Bay, High Boy. ~20 apartment-syndicator clusters could not be tied to a brand (no website) -> Leads for S9 entity tracing. Many clusters are net-lease, storage, VC or single-family (excluded).",
+  "date": "2026-12-04"
+ },
+ {
+  "channel": "S5",
+  "source_name": "Web search: Utah syndicators, CrowdStreet sponsors, apartment-investing podcasts, directories",
+  "url_or_query": "4 queries (Utah-based multifamily syndicator...; CrowdStreet sponsor Salt Lake; Utah apartment syndication podcast; Utah MF firm headquartered)",
+  "pages_reviewed": "40 results; 10 sites opened",
+  "firms_found": "6",
+  "new_firms": "3",
+  "notes": "Resolved two Form D clusters: Millburn & Company (15 W South Temple) and NorthRock (NR LLCs); Helu Capital = 856 E 12300 S cluster. Directory pages (inven, allfamilyoffices) used only as pointers.",
+  "date": "2026-12-04"
+ },
+ {
+  "channel": "S5",
+  "source_name": "Web search: city-rotated sponsor queries (Sandy/Cottonwood Hts; Lehi/AF/Orem; Ogden/Layton/Bountiful; Park City)",
+  "url_or_query": "4 queries",
+  "pages_reviewed": "40 results; 6 sites opened",
+  "firms_found": "9",
+  "new_firms": "2",
+  "notes": "New: Milar Capital, Restore Utah; Highland Partners resolved to Ogden HQ (Tier 1). Leads: IPG (Park City), RET Ventures/Trion out.",
+  "date": "2026-12-04"
  }
 ]
