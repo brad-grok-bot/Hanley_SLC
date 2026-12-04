@@ -1,0 +1,129 @@
+# HCG Target-Firm List Build: Agent Playbook (DRAFT v0.9)
+
+Status: draft written from the SLC Multifamily Head of AM run (v1.a, Dec 2026). Lock it as v1.0 after the continuation pass (section 9) confirms the browser steps.
+
+This playbook turns a search brief into a complete, sourced firm list, plus the people at each firm. It is written for an autonomous agent with a shell, web search, page fetch and a headless browser.
+
+---
+
+## 0. Inputs to fix before starting
+
+Ask once, up front, and record the answers in the Run Log. Each item is one of the SLC checkpoint rulings, now turned into a parameter.
+
+| Parameter | SLC v1.a value | Why it matters |
+|---|---|---|
+| Role, asset class, geography (counties + city list) | Head of AM, multifamily, SL/Utah/Davis/Weber/Summit | Drives every query |
+| Tier 3 bar | 2+ assets held or in development in the area | One-asset owners flood Tier 3 otherwise (34 were demoted) |
+| Public/nonprofit owners | Adjacent (kept, not a focus) | 9+ housing authorities and nonprofits |
+| Develop-to-sell developers | Stay in tier | Merchant builders are close to the target |
+| Pure third-party property managers | Adjacent; vertically integrated managers go in Tier 1/2 | |
+| Local-HQ firms investing out of area | Tier 1 | Syndicators (Millburn, NorthRock) |
+| Edge HQs just outside the area | Include and note it (e.g., Logan → Tier 3) | |
+
+Keep the checkpoint after Phase 1 even with these defaults set; Hanley may adjust.
+
+## 1. Hard rules (unchanged from the spec)
+
+- No internal data (CRM, Gmail, Drive, Calendar, Zoom, past chats) unless the run is a CRM-comparison (v1.b) run.
+- No LinkedIn. No paid or B2B data tools. No Firecrawl unless the run spec allows it.
+- No contact details stored.
+- **Blocked means stop.** A Cloudflare, "verifying your connection" or 403 bot wall is a block. Log it and move on. Do not point a headless browser at a page that has blocked you. (The sandbox also refuses this.)
+- **A headless browser is allowed only to render pages that load but need JavaScript.** Examples: firm team pages, and the IPA deal pages.
+- **Nothing made up.** A firm needs an opened URL showing multifamily plus the area link. Snippet-only evidence goes to Leads, or the row is marked Partial with the snippet named in notes.
+- Never put the user's name or email in outbound requests. For SEC, use a generic User-Agent with a contact address at example.com.
+
+## 2. Tooling (in repo `scripts/`)
+
+| Script | Use | Lesson |
+|---|---|---|
+| `db.py` | JSON store: `firm`, `lead`, `src`, `run`, `promote`, `stats` | Exact-name match wins before alias match; a new firm requires both `tier` and `source_url`. Both guards exist because alias matching once renamed a firm, and update calls once created stub rows. |
+| `fetch.py` | curl + cache + text/grep/links | Fast. Fails on JavaScript pages: use the headless browser for those. |
+| `wpcorpus.py` | WordPress REST corpus (`/wp-json/wp/v2/posts/?search=`) | Gives full-archive coverage of local news sites in minutes. |
+| `extract_bsl.py`, `ctx.py` | Parse an archive, then pull firm-name contexts by regex | Seeded 60+ firms. |
+| Form D pipeline (see section 4) | SEC quarterly data sets → filter state/zip/industry → cluster by street address | Best way to find syndicators that never appear in the press. |
+| Parcel pipeline (see section 4) | UGRC LIR parcels (apartment class, ≥100k sf) → county assessor owner page | Owner LLC names confirm holdings. |
+| Site crawl | Home page plus team/about/portfolio links, then common team paths | Feeds verification, size/AUM and People. |
+| `build_xlsx.py` | Workbook (Read Me counts as formulas) + master JSON | Run `recalc.py` after building. |
+| Headless Playwright (preinstalled) | Render JavaScript team pages | Not used in v1.a; this is the main gap. |
+
+## 3. Phase plan and time budget (about 6 hours for 120 firms)
+
+1. **Setup (10 min).** Create the store and record the parameters.
+2. **Seed, S1+S2 (2 h).**
+   - Bulk-mine local press archives first (WordPress APIs, sitemaps).
+   - Then the trade-press deal feed.
+   - Then broker/lender pages.
+   - Then a city-rotated search.
+   - Write the checkpoint and stop.
+3. **Structured sources (1.5 h).** S4 awards PDFs, S5 Form D, S8 EDGAR full-text search, S9 parcels.
+   - These beat web search per minute, so run them before S3, S6 and S7.
+4. **Web-search sweeps to saturation (45 min).** Rotate cities × themes until 10 straight queries add no new firm. Themes: sold/acquired, developer/project, syndicator/fund, national firm with a local office.
+5. **Snowball and People crawl (45 min).** One crawl of every firm site serves both. Use the headless browser where text is empty.
+6. **Verify (45 min).**
+   - Websites and HQ come from the firm's own pages.
+   - Resolve every TBD tier.
+   - Merge parent/subsidiary rows that share one team.
+   - Size and AUM only where the firm publishes them.
+7. **QA and lock (20 min).** Run the checks in section 7, build the deliverables, write the summary.
+
+## 4. Channel yield (SLC v1.a) and how to run each
+
+New firms per channel, by the channel that found each firm first:
+
+| Channel | New firms | Verdict |
+|---|---|---|
+| S1 local press archive (Building Salt Lake, 1,272 posts) | 63 | Best seed. Mine the full archive programmatically. |
+| S2 REBusinessOnline Utah deal feed (WP API) | 23 | Buyer and seller names; strong for Tier 3. |
+| S5 Form D bulk + city-rotated sponsor searches | 22 | Finds syndicators missing from the press. Cluster issuers by street address, then search the shared address or a related-person entity (e.g., "GP Millburn 2025" → Millburn & Company). |
+| S4 state housing-finance awards (UHC PDFs) + OWHLF board packets | 7 + mapping | Applicant LLC → developer; OWHLF minutes name the developer for each LLC. |
+| S9 county parcel owners (170 parcels) | 3 new, ~30 confirmations | Strong confirmation tool. ~40% of owner LLCs are untraceable without entity search. |
+| S6 associations (RHA board, Ivory-Boyer board) | 3 | Board HTML hides firm names in modals: parse the raw HTML. |
+| S7 hiring signals | 1 | Low discovery, high qualification value (who is hiring AMs now). |
+| S8 EDGAR FTS 10-Ks (city + "apartment") | 0 new, 2 re-promotions | Use it to count REIT assets per market. |
+| S3 planning agendas (sample) | 0 | Low yield as run. Needs bulk scraping of public-notice PDFs to pay off. |
+| S10 bio and JV snowball | 0 | Past employers are mostly national firms and banks. Keep it cheap. |
+
+Saturation pattern: search sweeps produced roughly 1 new firm per 3–5 queries for a long time, then stopped. Budget about 40 sweep queries.
+
+## 5. Tier and field rules learned
+
+- **Mark HQ unknown as TBD early, then resolve from the firm site footer or contact page.** A zip code on the site is usually the HQ. A Form D address is a good proxy.
+- **"Office in area" evidence:**
+  - The firm's own office page (Wood Partners, VanTrust, Lincoln).
+  - A press release announcing an office (Mill Creek, Alliance).
+  - Local job postings at the firm, not at a property.
+- **Promote a lead only on a second opened source.** Keep `data/demoted_tier3.json` so demoted firms can be re-promoted.
+- **People:**
+  - Head = the most senior title with "asset" or "portfolio management" in it.
+  - Stand-in only when a bio says the person oversees asset management.
+  - Tier 2 firms: list the regional head if one is published, otherwise the national head (noted as national).
+
+## 6. Known failure modes
+
+- Domain guessing gives false positives (e.g., manifest.com, crisco.com). Accept a guessed domain only when the page title or text names the firm.
+- Many small sites are JavaScript-only or Wix with blank text. Render them headless; don't guess.
+- Trade-press bot walls (MHN, Connect CRE, citybiz), ULI, some firm sites: log and move on.
+- Indeed needs a login. Aggregators repeat the same listings.
+- The HUD LIHTC public file has no owner field. Use state agency award PDFs instead.
+- The state entity search is a JavaScript form. Do not automate it unless the run allows it and the site permits it; this needs a human-approved browser step.
+
+## 7. QA checklist (all automated)
+
+- Required fields are present: source_url, website (or "no site found" in notes), tier, firm_type, utah_presence, last_checked.
+- Tier and presence agree: Tier 1 = HQ, Tier 2 = Office, Tier 3 = Portfolio only.
+- 0 LinkedIn URLs, 0 emails or phone numbers. Regex-scan every JSON file.
+- No duplicate names, websites or aliases. No lead that is also a firm.
+- Strip `other_sources` links from blocked sites that were never opened.
+- Re-open a random 10% of firm sources and check the firm is named on the page.
+- Read Me counts are formulas. Run `recalc.py` and confirm 0 errors.
+
+## 8. Deliverables
+
+Workbook (Read Me, Firms, People, Leads, Source Log, Run Log), master JSON, checkpoint sample, and a one-page run summary.
+
+## 9. Open items to finish before locking this playbook
+
+See the continuation plan in `docs/continuation_plan.md`. Lock this file as v1.0 once:
+- a headless People pass has run,
+- the entity-tracing method is approved,
+- Davis, Weber and Utah county parcels have been tried.
