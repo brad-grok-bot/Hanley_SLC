@@ -1,0 +1,9 @@
+[
+ {
+  "phase": "Phase 0 Setup",
+  "start": "2026-12-03 15:38 MST",
+  "end": "2026-12-03 15:45 MST",
+  "notes": "Created repo structure, JSON master store (data/*.json), helper script. Direct curl blocked by session network policy (403 on all non-allowlisted hosts); page fetches done via web-fetch tool, search via built-in web search. Firecrawl MCP is connected in this session but excluded per spec rule 2.3; not used.",
+  "date": "2026-12-03"
+ }
+]

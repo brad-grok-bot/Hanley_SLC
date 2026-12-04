@@ -1,0 +1,12 @@
+[
+ {
+  "channel": "S1",
+  "source_name": "Building Salt Lake (full post archive via sitemap)",
+  "url_or_query": "https://buildingsaltlake.com/post-sitemap.xml (+2,3); all posts dated 2021-01-01 onward",
+  "pages_reviewed": "1,272 posts downloaded and text-mined for firm names; ~150 candidate names reviewed in context",
+  "firms_found": "53",
+  "new_firms": "53",
+  "notes": "Highest-yield SLC source. SLC-centric; thin on Utah County/Davis/Weber. Many pipeline-only developers sent to Leads.",
+  "date": "2026-12-04"
+ }
+]
