@@ -147,12 +147,12 @@
   "website": "https://www.jfisherco.com/",
   "source_url": "https://buildingsaltlake.com/developers-update-pitch-for-apartments-next-to-historic-synagogue-near-downtown/",
   "other_sources": "https://buildingsaltlake.com/odgen-affordable-housing-blossoms-with-opening-of-176-unit-project-and-promises-for-mixed-use-nearby/; https://rebusinessonline.com/pccp-provides-60m-senior-loan-for-201-unit-apartment-project-in-downtown-salt-lake-city/; https://www.sec.gov/Archives/edgar/data/1857739/000185773921000002/; https://buildingsaltlake.com/the-state-has-abandoned-its-plan-to-build-a-10-story-liquor-store-parking-tower-on-edison-street/; https://utahhousingcorp.org/pdf/federal_and_state_credit_awards_2025.pdf",
-  "found_by": "S1; S2; S5; S4",
+  "found_by": "S1; S2; S5; S4; S9",
   "status": "Active",
   "parent_company": "",
   "verification": "Verified",
   "people_found": "None published",
-  "notes": "Centerville-based; The Frederick 119 units SLC; 25th & Quincy 176 units Ogden. | Form D related persons include J. Fisher Companies and JF Development Group (Centerville) - JF Capital (SLC-037) may be same group; merge check Phase 4. | MERGED SLC-037 (JF Capital): JF Capital is a subsidiary of J. Fisher Companies (press release); same team. Prior notes: Developer of Moda Luxe (SLC); Owen Fisher managing partner. Check relation to J. Fisher Companies. | UHC 2025: Moda Griffin 110u (applicant JF Development Group, North Salt Lake).",
+  "notes": "Centerville-based; The Frederick 119 units SLC; 25th & Quincy 176 units Ogden. | Form D related persons include J. Fisher Companies and JF Development Group (Centerville) - JF Capital (SLC-037) may be same group; merge check Phase 4. | MERGED SLC-037 (JF Capital): JF Capital is a subsidiary of J. Fisher Companies (press release); same team. Prior notes: Developer of Moda Luxe (SLC); Owen Fisher managing partner. Check relation to J. Fisher Companies. | UHC 2025: Moda Griffin 110u (applicant JF Development Group, North Salt Lake). | S9 Davis Co.: 50 W 400 S Layton (2023, ~$56M) mails to 1216 W Legacy Crossing Blvd Centerville (J. Fisher).",
   "last_checked": "2026-12-04"
  },
  {
@@ -204,7 +204,7 @@
   "parent_company": "",
   "verification": "Verified",
   "people_found": "Stand-in",
-  "notes": "Provo-based; Brick Lofts (Millcreek), Seven O2 Main 239 units SLC. Hospitality-heavy platform. | PEG Capital Partners Fund IV - Build For Rent (2022 Form D). | S7: Associate, Hospitality Asset Management, Provo.",
+  "notes": "Provo-based; Brick Lofts (Millcreek), Seven O2 Main 239 units SLC. Hospitality-heavy platform. | PEG Capital Partners Fund IV - Build For Rent (2022 Form D). | S7: Associate, Hospitality Asset Management, Provo. | S9 Utah Co.: VGT Riverwoods LLC (Provo, ~$50M) and Templeview Partners LLC (Provo) mail to 145 W 200 N Ste 100 Provo (= PEG address per own site).",
   "last_checked": "2026-12-04"
  },
  {
@@ -360,7 +360,7 @@
   "parent_company": "",
   "verification": "Verified",
   "people_found": "Stand-in",
-  "notes": "Non-listed REIT HQ SLC; sold Sugarmont (341 units) to Centerspace 2025 and retained as PM; Richmond Apartments Millcreek.",
+  "notes": "Non-listed REIT HQ SLC; sold Sugarmont (341 units) to Centerspace 2025 and retained as PM; Richmond Apartments Millcreek. | S9 Utah Co.: AF III QOZB LLC (800 E 620 S American Fork, ~$74M) mails to 1245 Brickyard Rd (Cottonwood HQ).",
   "last_checked": "2026-12-04"
  },
  {
@@ -485,12 +485,12 @@
   "website": "",
   "source_url": "https://buildingsaltlake.com/gradual-transformation-of-1700-south-to-continue-with-latest-housing-project/",
   "other_sources": "https://rebusinessonline.com/keybank-provides-31-3m-in-financing-for-affordable-housing-project-in-salt-lake-city/",
-  "found_by": "S1; S2",
+  "found_by": "S1; S2; S9",
   "status": "Active",
   "parent_company": "Wasatch Group (Dell Loy Hansen)",
   "verification": "Partial",
   "people_found": "None published",
-  "notes": "Developer of 237 rental apartments at 204 W 1700 S. Relationship to Wasatch Group to check. | Quade Apartments 237 affordable units (KeyBank CDLI loan 2021). | Search: SLC-based (620 State St), founded 2014, 7,700+ MF units developed/acquired in West; founder Dell Loy Hansen (Wasatch Group). Separate brand; merge check with The Wasatch Group. TBD -> Tier 1.",
+  "notes": "Developer of 237 rental apartments at 204 W 1700 S. Relationship to Wasatch Group to check. | Quade Apartments 237 affordable units (KeyBank CDLI loan 2021). | Search: SLC-based (620 State St), founded 2014, 7,700+ MF units developed/acquired in West; founder Dell Loy Hansen (Wasatch Group). Separate brand; merge check with The Wasatch Group. TBD -> Tier 1. | S9 Utah Co.: BWG Lehi Block Apartments LLC (~$61M) and MWCP AF Land LLC mail to 620 S State St SLC (WRG address).",
   "last_checked": "2026-12-04"
  },
  {
@@ -588,13 +588,13 @@
   "size_source": "",
   "website": "https://woodburycorp.com/",
   "source_url": "https://buildingsaltlake.com/woodbury-moves-forward-with-1200-units-in-south-salt-lakes-new-downtown/",
-  "other_sources": "https://buildingsaltlake.com/looking-ahead-2025-what-were-expecting-in-the-new-year/; https://rebusinessonline.com/gelt-venture-partners-buys-142-unit-apartment-community-in-american-fork-utah/; https://rebusinessonline.com/keybank-provides-68-3m-refinancing-for-seniors-housing-property-in-salt-lake-city/; https://www.sec.gov/Archives/edgar/data/1830340/000183034022000001/",
-  "found_by": "S1; S2; S5",
+  "other_sources": "https://buildingsaltlake.com/looking-ahead-2025-what-were-expecting-in-the-new-year/; https://rebusinessonline.com/gelt-venture-partners-buys-142-unit-apartment-community-in-american-fork-utah/; https://rebusinessonline.com/keybank-provides-68-3m-refinancing-for-seniors-housing-property-in-salt-lake-city/; https://www.sec.gov/Archives/edgar/data/1830340/000183034022000001/; https://www.utahcounty.gov/landrecords/Abstract.asp?av_serial=405240001",
+  "found_by": "S1; S2; S5; S9",
   "status": "Active",
   "parent_company": "",
   "verification": "Verified",
   "people_found": "Yes",
-  "notes": "1,200 units South Salt Lake downtown; West Village 500 units (took over from Urban Alfandre).",
+  "notes": "1,200 units South Salt Lake downtown; West Village 500 units (took over from Urban Alfandre). | S9 Utah Co.: UVU Student Housing LLC (The Green on Campus Drive, Orem, ~$141M) and FB DevCo1 LLC (2 Vineyard parcels) mail to 2733 E Parleys Way Ste 300 = address of Woodbury Capital Legacy Fund (Form D).",
   "last_checked": "2026-12-04"
  },
  {
@@ -1499,7 +1499,7 @@
   "website": "https://orionrep.com/",
   "source_url": "https://rebusinessonline.com/tablerock-capital-sells-96-unit-meridian-heights-multifamily-property-in-sandy-utah/",
   "other_sources": "https://prnewswire.com/news-releases/orion-real-estate-partners-acquires-115-unit-value-add-apartment-complex-in-provo-utah-301080468.html",
-  "found_by": "S2",
+  "found_by": "S2; S9",
   "status": "Active",
   "parent_company": "",
   "verification": "Verified",
@@ -1525,7 +1525,7 @@
   "website": "https://www.geltventurepartners.com/",
   "source_url": "https://rebusinessonline.com/gelt-venture-partners-buys-117-unit-drexler-townhomes-in-lehi-utah/",
   "other_sources": "https://rebusinessonline.com/gelt-venture-partners-buys-142-unit-apartment-community-in-american-fork-utah/",
-  "found_by": "S2",
+  "found_by": "S2; S9",
   "status": "Active",
   "parent_company": "",
   "verification": "Partial",
@@ -2440,7 +2440,7 @@
   "parent_company": "",
   "verification": "Verified",
   "people_found": "None published",
-  "notes": "SLC-based A/B MF acquirer in secondary/tertiary markets since 2010; site cites ~12.9k units. Form D cluster of ~40 property LLCs at 15 W South Temple #640 (GP Millburn 2025 LLC). Northshore Apartments (Lehi area). | S9 assessor: Woodgate at Jordan Landing (WJ), Sorella (Herriman, JSM), Valley View Apartments (Magna), RWK Turnberry (Millcreek) match Millburn Form D LLC names -> Utah MF holdings. | People: team page lists Principal and CIO (Sage Sawyer), Principal and COO (Jessica Barton) - titles only, bios not published, so not recorded.",
+  "notes": "SLC-based A/B MF acquirer in secondary/tertiary markets since 2010; site cites ~12.9k units. Form D cluster of ~40 property LLCs at 15 W South Temple #640 (GP Millburn 2025 LLC). Northshore Apartments (Lehi area). | S9 assessor: Woodgate at Jordan Landing (WJ), Sorella (Herriman, JSM), Valley View Apartments (Magna), RWK Turnberry (Millcreek) match Millburn Form D LLC names -> Utah MF holdings. | People: team page lists Principal and CIO (Sage Sawyer), Principal and COO (Jessica Barton) - titles only, bios not published, so not recorded. | S9 Utah Co.: LRE Crest SPE LLC (Provo, ~$62M) mails to 15 W South Temple Ste 640.",
   "last_checked": "2026-12-04"
  },
  {
@@ -2461,12 +2461,12 @@
   "website": "https://northrockcompanies.com/",
   "source_url": "https://northrockcompanies.com/",
   "other_sources": "https://www.sec.gov/Archives/edgar/data/2103175/000210317525000001/",
-  "found_by": "S5",
+  "found_by": "S5; S9",
   "status": "Active",
   "parent_company": "",
   "verification": "Verified",
   "people_found": "Yes",
-  "notes": "MF private equity; acquisitions District Lofts (Jackson MS), Village at Midtown (Mobile AL), Talus (Great Falls MT) match Form D 'NR' LLCs at 11820 S State St Draper / 4655 S 2300 E Holladay. Invests out of state (rule 5).",
+  "notes": "MF private equity; acquisitions District Lofts (Jackson MS), Village at Midtown (Mobile AL), Talus (Great Falls MT) match Form D 'NR' LLCs at 11820 S State St Draper / 4655 S 2300 E Holladay. Invests out of state (rule 5). | S9 Utah Co.: Canyon View Crossing NR LLC (Orem) - first confirmed Utah-held asset.",
   "last_checked": "2026-12-04"
  },
  {
@@ -2778,7 +2778,7 @@
   "parent_company": "",
   "verification": "Partial",
   "people_found": "None published",
-  "notes": "Wasatch Front homebuilder that also builds, owns and manages apartment projects (claims 350-700 units/yr). Address 11650 S State St (Draper) per snippet. | FourSite PM (Draper) is Bach Companies internal PM platform; Topaz 2025 winners Elevate at 620, Carrington Square.",
+  "notes": "Wasatch Front homebuilder that also builds, owns and manages apartment projects (claims 350-700 units/yr). Address 11650 S State St (Draper) per snippet. | FourSite PM (Draper) is Bach Companies internal PM platform; Topaz 2025 winners Elevate at 620, Carrington Square. | S9 Utah Co.: Elevate Apartments at 620 LLC (American Fork, ~$83M) mails to 11650 S State St #300 Draper (Bach).",
   "last_checked": "2026-12-04"
  },
  {
@@ -2954,13 +2954,13 @@
   "size_source": "",
   "website": "https://www.icocompanies.com/",
   "source_url": "https://www.icocompanies.com/firm",
-  "other_sources": "https://www.rhautah.org/board-of-directors; https://www.utah.gov/pmn/files/1496935.pdf",
+  "other_sources": "https://www.rhautah.org/board-of-directors; https://www.utah.gov/pmn/files/1496935.pdf; https://www.utahcounty.gov/landrecords/Abstract.asp?av_serial=570780016",
   "found_by": "S6; S3; S9",
   "status": "Active",
   "parent_company": "Sister company of Ivory Homes (Clark Ivory, Chairman)",
   "verification": "Verified",
   "people_found": "None published",
-  "notes": "Ivory family commercial & multifamily arm: develops, builds, owns (own account/JV) and manages apartments; ~17 communities Kaysville-Provo (directory). Resolves Ivory Development lead for MF. | S3: Draper PC Oct 2026 plat amendment ~18 ac on behalf of ICO Multifamily Holdings (with Ivory Innovations, CTA Draper LLC). | S9: ICO Fairbourne Station II (WVC), ICO Fort Union (Cottonwood Hts).",
+  "notes": "Ivory family commercial & multifamily arm: develops, builds, owns (own account/JV) and manages apartments; ~17 communities Kaysville-Provo (directory). Resolves Ivory Development lead for MF. | S3: Draper PC Oct 2026 plat amendment ~18 ac on behalf of ICO Multifamily Holdings (with Ivory Innovations, CTA Draper LLC). | S9: ICO Fairbourne Station II (WVC), ICO Fort Union (Cottonwood Hts). | S9 Utah Co.: owner mailing address 3401 N Center St Ste 300 Lehi (= ICO office per own site) on Woodtusk LLC (730 E 950 S Orem, ~$104M), Woodtusk 8&8, Woodtusk Devon, Woodtusk III (Orem), Residences at Monte Vista (Orem), ICO Holbrook (Lehi).",
   "last_checked": "2026-12-04"
  },
  {
@@ -3084,13 +3084,13 @@
   "size_source": "",
   "website": "https://oakmontproperties.com/",
   "source_url": "https://www.utahbusiness.com/press-releases/2020/05/14/cbre-announces-sale-of-hardware-apartments/",
-  "other_sources": "https://slco.org/assessor/new/valuationInfoExpanded.cfm?parcel_id=08363760530000; https://slco.org/assessor/new/valuationInfoExpanded.cfm?parcel_id=08363310020000",
+  "other_sources": "https://slco.org/assessor/new/valuationInfoExpanded.cfm?parcel_id=08363760530000; https://slco.org/assessor/new/valuationInfoExpanded.cfm?parcel_id=08363310020000; https://www.utahcounty.gov/landrecords/Abstract.asp?av_serial=669100001",
   "found_by": "S9",
   "status": "Active",
   "parent_company": "",
   "verification": "Partial",
   "people_found": "None published",
-  "notes": "Bought Hardware Apartments 453u (2020). Assessor: Oakmont Properties-Hardware Village and Oakmont Properties-4th West (255 N 400 W, ~$186M) -> 2 SLC communities. HQ per search snippet.",
+  "notes": "Bought Hardware Apartments 453u (2020). Assessor: Oakmont Properties-Hardware Village and Oakmont Properties-4th West (255 N 400 W, ~$186M) -> 2 SLC communities. HQ per search snippet. | S9 Utah Co.: Sanctuary at Lehi Apartment Owner LLC (~$81M) mails to 4101 Innovator Dr Sacramento (= Oakmont office per own site) -> 3rd Utah asset.",
   "last_checked": "2026-12-04"
  },
  {

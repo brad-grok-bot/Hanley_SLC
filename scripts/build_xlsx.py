@@ -9,6 +9,7 @@ from openpyxl.utils import get_column_letter
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 DATE = sys.argv[1] if len(sys.argv) > 1 else '2026-12-04'
+VER = sys.argv[2] if len(sys.argv) > 2 else 'v1a'
 OUT = os.path.join(ROOT, 'output')
 os.makedirs(OUT, exist_ok=True)
 
@@ -70,7 +71,7 @@ nF = len(firms) + 1
 col = {f: get_column_letter(i + 1) for i, f in enumerate(FIRM_FIELDS)}
 B = Font(name='Arial', size=10, bold=True)
 lines = [
-    ('HCG SLC Multifamily Head of Asset Management - Target Firm List (v1.a, blind build)', None),
+    (f'HCG SLC Multifamily Head of Asset Management - Target Firm List ({VER}, blind build)', None),
     ('Client', 'Huntley Consulting Group (Hanley Holcomb)'),
     ('Date locked', DATE),
     ('What this is', 'Exhaustive list of firms whose people are targets for a Head of Asset Management, Multifamily, Salt Lake City area search. Built only from public web sources (no CRM, no LinkedIn, no paid data). Every Firms row has at least one opened source URL.'),
@@ -114,8 +115,8 @@ for i, (a, b) in enumerate(lines, 1):
 rm.column_dimensions['A'].width = 42
 rm.column_dimensions['B'].width = 120
 
-xlsx = os.path.join(OUT, f'HCG_SLC_Multifamily_AM_Firms_v1a_{DATE}.xlsx')
+xlsx = os.path.join(OUT, f'HCG_SLC_Multifamily_AM_Firms_{VER}_{DATE}.xlsx')
 wb.save(xlsx)
 master = {'locked': DATE, 'firms': firms, 'people': people, 'leads': leads, 'source_log': src, 'run_log': run}
-json.dump(master, open(os.path.join(OUT, f'HCG_SLC_Multifamily_AM_Firms_v1a_{DATE}.json'), 'w'), indent=1, ensure_ascii=False)
+json.dump(master, open(os.path.join(OUT, f'HCG_SLC_Multifamily_AM_Firms_{VER}_{DATE}.json'), 'w'), indent=1, ensure_ascii=False)
 print(xlsx)

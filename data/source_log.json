@@ -468,5 +468,35 @@
   "new_firms": "0",
   "notes": "Added Wasatch (John Olsen, SVP of Asset Management, WGC division). Bridge Alan Nelson / Holden Latimer only on third-party aggregators (not used). Cowboy Portfolio Leaders are property-ops roles (not recorded). Millburn titles only.",
   "date": "2026-12-04"
+ },
+ {
+  "channel": "S9",
+  "source_name": "Utah County apartment parcels (UGRC LIR, >=45k sf, >=$8M) + Utah County land-records abstracts (owner + mailing address)",
+  "url_or_query": "Parcels_Utah_LIR; utahcounty.gov/landrecords/Abstract.asp",
+  "pages_reviewed": "57 parcels",
+  "firms_found": "14",
+  "new_firms": "0",
+  "notes": "Mailing address is the key: matched owner LLCs to ICO (6 parcels), Woodbury (3), Oakmont (3rd UT asset), Cottonwood, Millburn, Wasatch Residential, PEG (2), Bach, NorthRock, Gelt, Orion. ~20 owners untraced (Leads row lists them). Utah Co. LIR apartment class misses some Lehi complexes.",
+  "date": "2026-12-04"
+ },
+ {
+  "channel": "S9",
+  "source_name": "Davis County apartment parcels (UGRC LIR) + Davis public parcel layer (mailing address only; owner names withheld)",
+  "url_or_query": "Parcels_Davis_LIR; gisportal-pro.daviscountyutah.gov Davis_County_Public_Parcels",
+  "pages_reviewed": "5 parcels (LIR apartment class sparse in Davis)",
+  "firms_found": "1",
+  "new_firms": "0",
+  "notes": "Low coverage: Davis classifies most apartments as Commercial; owner names not published in GIS. J. Fisher Layton asset confirmed via mailing address.",
+  "date": "2026-12-04"
+ },
+ {
+  "channel": "S9",
+  "source_name": "Weber County",
+  "url_or_query": "UGRC Parcels_Weber_LIR; webercountyutah.gov/parcelsearch",
+  "pages_reviewed": "0",
+  "firms_found": "0",
+  "new_firms": "0",
+  "notes": "Not done: Weber LIR has no apartment property class, and the parcel search is an interactive session form (robots noindex) - needs Claude in Chrome / manual step.",
+  "date": "2026-12-04"
  }
 ]

@@ -1137,10 +1137,10 @@
  },
  {
   "firm_name": "Unified Real Estate / Arcadia Development / Krohn Consortium / Grnobl",
-  "where": "https://www.sec.gov/Archives/edgar/data/1905180/000190518022000001/",
-  "found_by": "S5",
+  "where": "https://www.utahcounty.gov/landrecords/Abstract.asp?av_serial=405460001",
+  "found_by": "S5; S9",
   "reason": "Unconfirmed",
-  "notes": "Utah County / Davis real estate development funds; multifamily not confirmed (Grnobl = land/homebuilding).",
+  "notes": "S9: URE Fund 1 - Gallery LLC owns The Gallery (655 S 1200 W Springville, ~$23M), mail Lehi. | Form D: https://www.sec.gov/Archives/edgar/data/1905180/000190518022000001/",
   "last_checked": "2026-12-04"
  },
  {
@@ -1201,10 +1201,10 @@
  },
  {
   "firm_name": "Triton Investments",
-  "where": "https://www.tritonterrace.com/",
-  "found_by": "S5",
+  "where": "https://www.utahcounty.gov/landrecords/Abstract.asp?av_serial=535040001",
+  "found_by": "S5; S9",
   "reason": "Unconfirmed",
-  "notes": "Draper; Triton Terrace apts; Point of View JV partner per search snippet.",
+  "notes": "S9: Thorneberry Ltd (203 W Center St Pleasant Grove, ~$47M apt) mails to 14528 S Triton Quest Wy Draper (Triton office per search). With Point of View (Draper JV) = 2 assets; confirm on firm site.",
   "last_checked": "2026-12-04"
  },
  {
@@ -1338,10 +1338,10 @@
  {
   "firm_name": "Prospera",
   "aliases": "Prospera Growth Fund",
-  "where": "https://prospera.fund/axis/",
-  "found_by": "S5",
+  "where": "https://www.utahcounty.gov/landrecords/Abstract.asp?av_serial=418990001",
+  "found_by": "S5; S9",
   "reason": "Unconfirmed",
-  "notes": "Lehi fund; developed Axis (The Hub) 282u/1,044 beds Orem student/young-adult housing; also claims affordable MF. Student-heavy -> Adjacent if confirmed.",
+  "notes": "S9: Hub Apartments Owner LLC (1435 W 800 S Orem, ~$91M) mails to 1633 W Innovation Way Lehi.",
   "last_checked": "2026-12-04"
  },
  {
@@ -1758,6 +1758,14 @@
   "found_by": "S2",
   "reason": "Unconfirmed",
   "notes": "Was SLC-099 TBD. Sponsor refinanced 6 garden properties in Utah and Tennessee (2017, older than 5-yr window). Confirm current Utah holdings/HQ. | Utah holdings only from 2017 refi; not confirmed in 2021+.",
+  "last_checked": "2026-12-04"
+ },
+ {
+  "firm_name": "S9 Utah/Davis untraced owners (sample)",
+  "where": "data/s9_utahco_apartment_parcel_owners.json",
+  "found_by": "S9",
+  "reason": "Could not identify",
+  "notes": "Untraced: Delaware LSA I (Vineyard 355 N Mill Rd, $94M; mail 4544 Holladay Blvd), SK5-Wolverine Crossing (Orem $93M; mail Layton), Lindsay Land & Livestock + CP Provo (2 Provo assets; Colorado Springs), Parkway Lofts (Orem $76M; mail 2319 S Foothill Dr SLC), Villas at Aspen Meadows (AF, 2 parcels; mail Traverse Mtn Blvd Lehi), Rollermills Apartments (Lehi $70M; mail Draper), Rivulet Apartment Holdings (AF; Logan), Traverse Mountain Commercial Venture (Lehi; Idaho Falls - Ball Ventures?), Glenwood Owner (Provo; LA), MR Phase I SPV (Provo; Farmington), MK III Holdings (Orem; Reno), Timpanogos Towers (Provo; Jackson WY), Boulevard ICG (Orem; Seattle), American Fork Investors (5 parcels; Newport Beach), Ridgeline Park Plaza I-II (Spanish Fork). Davis: Syracuse 1699 W 1700 S ($45M), Clearfield 444 S State (mail 338 E South Temple SLC), Clearfield Main St (Beverly Hills owners).",
   "last_checked": "2026-12-04"
  }
 ]

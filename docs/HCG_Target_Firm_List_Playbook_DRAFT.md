@@ -44,7 +44,8 @@ Keep the checkpoint after Phase 1 even with these defaults set; Hanley may adjus
 | Parcel pipeline (see section 4) | UGRC LIR parcels (apartment class, ≥100k sf) → county assessor owner page | Owner LLC names confirm holdings. |
 | Site crawl | Home page plus team/about/portfolio links, then common team paths | Feeds verification, size/AUM and People. |
 | `build_xlsx.py` | Workbook (Read Me counts as formulas) + master JSON | Run `recalc.py` after building. |
-| Headless Playwright (preinstalled) | Render JavaScript team pages | Not used in v1.a; this is the main gap. |
+| `pw_team.js` + `people_parse.py` | Headless Chromium render of team pages, then name/title parsing (handles UPPER-CASE names and title-above-name layouts) | v1.c: 71 firms rendered, only +6 people. Most small firms publish no AM title, so JavaScript was not the main blocker. Stops at the first 403 or bot wall. |
+| County parcel owner lookup | SL County assessor page (owner); Utah County land-records abstract (owner + **mailing address**); Davis public parcel layer (mailing address only) | **The owner's mailing address identifies the sponsor.** Match it to firm-site footers and Form D issuer addresses (e.g., 3401 N Center St Lehi = ICO; 2733 E Parleys Way = Woodbury fund; 4101 Innovator Dr Sacramento = Oakmont). Weber needs an interactive search. |
 
 ## 3. Phase plan and time budget (about 6 hours for 120 firms)
 
@@ -99,6 +100,9 @@ Saturation pattern: search sweeps produced roughly 1 new firm per 3–5 queries 
   - Tier 2 firms: list the regional head if one is published, otherwise the national head (noted as national).
 
 ## 6. Known failure modes
+
+- **People yield is capped by what firms publish.** Expect about 35% of firms to have a named AM head or stand-in. Rendering adds only a little. Bios behind click-to-open modals and individual bio pages are the next lever.
+- **County data:** the apartment property class is reliable in SL and Utah counties, sparse in Davis, and absent in Weber.
 
 - Domain guessing gives false positives (e.g., manifest.com, crisco.com). Accept a guessed domain only when the page title or text names the firm.
 - Many small sites are JavaScript-only or Wix with blank text. Render them headless; don't guess.
