@@ -498,5 +498,15 @@
   "new_firms": "0",
   "notes": "Not done: Weber LIR has no apartment property class, and the parcel search is an interactive session form (robots noindex) - needs Claude in Chrome / manual step.",
   "date": "2026-12-04"
+ },
+ {
+  "channel": "S9",
+  "source_name": "Utah Division of Corporations entity search (headless, sandbox)",
+  "url_or_query": "https://businessregistration.utah.gov/EntitySearch/OnlineEntitySearch",
+  "pages_reviewed": "1 (probe)",
+  "firms_found": "0",
+  "new_firms": "0",
+  "notes": "BLOCKED: Cloudflare bot verification (403, Just a moment) on first load from headless Chromium. Stopped, no retry. Prepared handoff/entity_trace_queue.csv (prioritized LLC list) + instructions for Claude in Chrome / manual step.",
+  "date": "2026-12-04"
  }
 ]
