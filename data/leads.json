@@ -1,13 +1,5 @@
 [
  {
-  "firm_name": "Gardner Group",
-  "where": "https://buildingsaltlake.com/planners-back-16-story-gem-tower-in-sugar-house-including-drive-thru/",
-  "found_by": "S1",
-  "reason": "Unconfirmed",
-  "notes": "SLC developer (Gardner Company); BSL shows hotel/short-term rental tower and land sold to DR Horton; no confirmed apartment holdings yet.",
-  "last_checked": "2026-12-04"
- },
- {
   "firm_name": "Ivory Homes / Ivory Development",
   "where": "https://buildingsaltlake.com/liberty-wells-creates-new-housing-concept-for-lds-church-property-once-home-to-the-wells-ward/",
   "found_by": "S1",
@@ -368,14 +360,6 @@
   "last_checked": "2026-12-04"
  },
  {
-  "firm_name": "Colrich",
-  "where": "https://rebusinessonline.com/colrich-sells-96-unit-mountain-view-multifamily-property-near-salt-lake-city-to-clear-capital/; https://www.connectcre.com/?p=448321",
-  "found_by": "S2",
-  "reason": "Unconfirmed",
-  "notes": "Seller of 96-unit Mountain View WVC (2021). Remaining Utah MF not confirmed.",
-  "last_checked": "2026-12-04"
- },
- {
   "firm_name": "Investor Capital Group",
   "where": "https://rebusinessonline.com/investor-capital-group-divests-of-288-unit-the-falls-at-canyon-rim-apartments-in-ogden-utah/",
   "found_by": "S2",
@@ -497,10 +481,10 @@
  },
  {
   "firm_name": "Wadsworth Multifamily",
-  "where": "https://www.utahbusiness.com/press-releases/2021/07/14/db-capital-acquisition",
-  "found_by": "S2",
+  "where": "https://www.utahbusiness.com/press-releases/2021/07/14/db-capital-acquisition; https://wadsworthmultifamily.com/",
+  "found_by": "S2; S5",
   "reason": "Out: broker",
-  "notes": "Jason Wadsworth, apartment broker.",
+  "notes": "SLC multifamily brokerage.",
   "last_checked": "2026-12-04"
  },
  {
@@ -725,14 +709,6 @@
   "found_by": "S1",
   "reason": "Out: below Tier 3 bar (single Utah asset)",
   "notes": "Was SLC-063 Tier 3. Owns Esplanade Apartments properties near North Temple. Re-promote if a 2nd Utah MF asset or a local office is found.",
-  "last_checked": "2026-12-04"
- },
- {
-  "firm_name": "Starwood Capital Group",
-  "where": "https://rebusinessonline.com/magna-investment-divests-of-264-unit-apartment-community-in-salt-lake-valley/",
-  "found_by": "S2",
-  "reason": "Out: below Tier 3 bar (single Utah asset)",
-  "notes": "Was SLC-064 Tier 3. Bought Icon 9700, Sandy, 264 units (2021). Re-promote if a 2nd Utah MF asset or a local office is found.",
   "last_checked": "2026-12-04"
  },
  {
@@ -1144,14 +1120,6 @@
   "last_checked": "2026-12-04"
  },
  {
-  "firm_name": "Triview Apartment Partners",
-  "where": "https://www.sec.gov/Archives/edgar/data/1847407/000184740721000001/",
-  "found_by": "S5",
-  "reason": "Could not identify",
-  "notes": "Draper apartment LLC (2021).",
-  "last_checked": "2026-12-04"
- },
- {
   "firm_name": "Slate Apartments, LLC / Rio @ 1604 (Draper)",
   "where": "https://www.sec.gov/Archives/edgar/data/1873292/000132241021000090/",
   "found_by": "S5",
@@ -1245,6 +1213,263 @@
   "found_by": "S5",
   "reason": "Out: no multifamily",
   "notes": "Park City rent-tech VC.",
+  "last_checked": "2026-12-04"
+ },
+ {
+  "firm_name": "Foulger-Pratt",
+  "where": "https://www.foulgerpratt.com/berkadia-announces-44m-in-financing-for-multifamily-development/",
+  "found_by": "S5",
+  "reason": "Out: below Tier 3 bar (single Utah asset)",
+  "notes": "MD developer; Point of View Apartments Draper (JV). JV partner reportedly Triton Investments (Draper) - not named on page.",
+  "last_checked": "2026-12-04"
+ },
+ {
+  "firm_name": "Triton Investments",
+  "where": "https://www.tritonterrace.com/",
+  "found_by": "S5",
+  "reason": "Unconfirmed",
+  "notes": "Draper; Triton Terrace apts; Point of View JV partner per search snippet.",
+  "last_checked": "2026-12-04"
+ },
+ {
+  "firm_name": "Canyon Partners",
+  "where": "https://www.canyonpartners.com/canyon-partners-cjm-and-hensel-phelps-invest-in-multifamily-project-near-salt-lake-city-secure-construction-loan-led-by-cibc-bank-usa/",
+  "found_by": "S5",
+  "reason": "Out: below Tier 3 bar (single Utah asset)",
+  "notes": "LA; preferred equity in Draper MF JV with CJM.",
+  "last_checked": "2026-12-04"
+ },
+ {
+  "firm_name": "Kensington Stern",
+  "where": "https://familyofficelist.com/lists/utah-family-office-list/",
+  "found_by": "S5",
+  "reason": "Unconfirmed",
+  "notes": "SLC single-family office investing in real estate (directory snippet).",
+  "last_checked": "2026-12-04"
+ },
+ {
+  "firm_name": "Anderson Development",
+  "where": "https://and-dev.com/portfolio/",
+  "found_by": "S5",
+  "reason": "Unconfirmed",
+  "notes": "Sandy land/commercial developer; Sunset Ridge Apartments 240u West Jordan in project list. Hold vs land-only unclear.",
+  "last_checked": "2026-12-04"
+ },
+ {
+  "firm_name": "Barr, Co.",
+  "where": "https://www.utahcdmag.com/multi-family-m-a-n-i-a",
+  "found_by": "S5",
+  "reason": "Unconfirmed",
+  "notes": "Clinton (Davis Co.) developer; MF/townhome projects planned (2023 article).",
+  "last_checked": "2026-12-04"
+ },
+ {
+  "firm_name": "Mavrilo Properties",
+  "where": "https://millcreektowers1.managebuilding.com/Resident/public/custom/20",
+  "found_by": "S5",
+  "reason": "Unconfirmed",
+  "notes": "Owner/manager of Millcreek Towers; small.",
+  "last_checked": "2026-12-04"
+ },
+ {
+  "firm_name": "Steward Land",
+  "where": "https://www.stewardland.com/portfolio",
+  "found_by": "S5",
+  "reason": "Out: no multifamily",
+  "notes": "Land developer (entitles apartment sites, e.g., West Haven 137 potential units); not an owner.",
+  "last_checked": "2026-12-04"
+ },
+ {
+  "firm_name": "Urban Land Holdings",
+  "where": "https://www.thinkaec.com/portfolio/terrazza/",
+  "found_by": "S5",
+  "reason": "Unconfirmed",
+  "notes": "Terrazza multifamily near Weber State, South Ogden (architect page).",
+  "last_checked": "2026-12-04"
+ },
+ {
+  "firm_name": "Pearl Properties Group",
+  "where": "https://www.utah.gov/pmn/files/1330661.pdf",
+  "found_by": "S5",
+  "reason": "Unconfirmed",
+  "notes": "Clearfield development agreement (townhomes?).",
+  "last_checked": "2026-12-04"
+ },
+ {
+  "firm_name": "Sandy 110, LLC",
+  "where": "https://www.thinkaec.com/portfolio/sandy-110-apartments/",
+  "found_by": "S5",
+  "reason": "Could not identify",
+  "notes": "265-unit Sandy MF project 2025-28; sponsor unknown.",
+  "last_checked": "2026-12-04"
+ },
+ {
+  "firm_name": "Community Housing Services",
+  "where": "https://en.uslowcosthousing.com/section8-housing/ut/syracuse/ut-syracuse-clearfield-hills",
+  "found_by": "S5",
+  "reason": "Unconfirmed",
+  "notes": "Nonprofit owner of Clearfield Hills 51u. Rule 1 low priority.",
+  "last_checked": "2026-12-04"
+ },
+ {
+  "firm_name": "EPC Real Estate Group",
+  "where": "https://epcrealestate.com/p/block-e/",
+  "found_by": "S5",
+  "reason": "Out: below Tier 3 bar (single Utah asset)",
+  "notes": "Block E 170u Holladay Hills with Woodbury (permitting; 2028).",
+  "last_checked": "2026-12-04"
+ },
+ {
+  "firm_name": "Millrock Capital",
+  "where": "https://buildingsaltlake.com/another-one-a-fifth-trader-joes-is-slated-for-salt-lake-county/",
+  "found_by": "S5",
+  "reason": "Unconfirmed",
+  "notes": "Holladay Hills co-developer with Woodbury and Ball Ventures.",
+  "last_checked": "2026-12-04"
+ },
+ {
+  "firm_name": "Edge Homes",
+  "where": "https://boardwalkai.com/development/utah/salt-lake/",
+  "found_by": "S5",
+  "reason": "Unconfirmed",
+  "notes": "Homebuilder; 316-unit Taylorsville residential seeking approval (rental vs for-sale unknown). Own-knowledge candidate.",
+  "last_checked": "2026-12-04"
+ },
+ {
+  "firm_name": "High Return Real Estate",
+  "where": "https://highreturnrealestate.com/",
+  "found_by": "S5",
+  "reason": "Out: no multifamily",
+  "notes": "Turnkey single-family rental sales.",
+  "last_checked": "2026-12-04"
+ },
+ {
+  "firm_name": "Nelson Partners",
+  "where": "https://equitymd.com/directory",
+  "found_by": "S5",
+  "reason": "Unconfirmed",
+  "notes": "Student housing sponsor listed under SLC in directory; site did not load. Student-only -> Adjacent if confirmed.",
+  "last_checked": "2026-12-04"
+ },
+ {
+  "firm_name": "Millstream Partners",
+  "where": "https://www.millstreampartners.com/",
+  "found_by": "S5",
+  "reason": "Unconfirmed",
+  "notes": "Farmington; sponsor of ~$1.5B CRE incl. multifamily and affordable since 2017 (directory). Site 403.",
+  "last_checked": "2026-12-04"
+ },
+ {
+  "firm_name": "Prospera",
+  "aliases": "Prospera Growth Fund",
+  "where": "https://prospera.fund/axis/",
+  "found_by": "S5",
+  "reason": "Unconfirmed",
+  "notes": "Lehi fund; developed Axis (The Hub) 282u/1,044 beds Orem student/young-adult housing; also claims affordable MF. Student-heavy -> Adjacent if confirmed.",
+  "last_checked": "2026-12-04"
+ },
+ {
+  "firm_name": "DAI",
+  "where": "https://www.daiutah.com/",
+  "found_by": "S5",
+  "reason": "Unconfirmed",
+  "notes": "Utah land developer; snippet says now focused on for-rent townhome communities (BTR). Site confirms MF projects only.",
+  "last_checked": "2026-12-04"
+ },
+ {
+  "firm_name": "JCX Partners",
+  "where": "https://www.jcxpartners.com/",
+  "found_by": "S5",
+  "reason": "Unconfirmed",
+  "notes": "SLC real estate buyer; related to Unreasonable Capital Form D (Park City). Site bot-blocked.",
+  "last_checked": "2026-12-04"
+ },
+ {
+  "firm_name": "Property Reserve, Inc.",
+  "where": "https://kutv.com/news/utahs-growing-pains/build-to-rent-communities-popping-up-across-wasatch-front-real-estate-lease-home-ownership",
+  "found_by": "S5",
+  "reason": "Unconfirmed",
+  "notes": "LDS Church real estate arm; owns Viviano at Riverton BTR (per search). Utah MF holdings to check. Adjacent (BTR) candidate.",
+  "last_checked": "2026-12-04"
+ },
+ {
+  "firm_name": "AMH",
+  "where": "https://www.builderonline.com/land/development/echo-names-four-builders-for-1260-lot-utah-community/",
+  "found_by": "S5",
+  "reason": "Unconfirmed",
+  "notes": "National SFR REIT; BTR at ECHO (Erda, Tooele Co. - out of scope). Adjacent candidate only.",
+  "last_checked": "2026-12-04"
+ },
+ {
+  "firm_name": "Alpha Wave Investors",
+  "where": "https://yieldpro.com/2018/07/alpha-wave-investors-llc-expands-presence-in-salt-lake-city-metro-with-acquisition-of-94-unit-multifamily-community/",
+  "found_by": "S5",
+  "reason": "Unconfirmed",
+  "notes": "West Coast value-add PE; bought Park Station 94u Midvale 2018 (later sold to Peak). Current Utah holdings unknown.",
+  "last_checked": "2026-12-04"
+ },
+ {
+  "firm_name": "PEG Property Group / Halladay Living",
+  "where": "https://www.halladayliving.com/",
+  "found_by": "S5",
+  "reason": "Unconfirmed",
+  "notes": "Provo PM of Provo/Orem student & apartments; relation to PEG Companies unclear.",
+  "last_checked": "2026-12-04"
+ },
+ {
+  "firm_name": "Blue Compass Capital",
+  "where": "https://bluecompasscapital.com/investment-opportunities",
+  "found_by": "S5",
+  "reason": "Unconfirmed",
+  "notes": "Syndicator; Westmont 27-unit value-add offering in Ogden. HQ unknown; small.",
+  "last_checked": "2026-12-04"
+ },
+ {
+  "firm_name": "Avenue5 Residential",
+  "where": "https://www.avenue5.com/",
+  "found_by": "S5",
+  "reason": "Unconfirmed",
+  "notes": "Seattle third-party PM; Utah office not confirmed (Adjacent if so).",
+  "last_checked": "2026-12-04"
+ },
+ {
+  "firm_name": "Draper and Kramer",
+  "where": "https://draperandkramer.com/news-and-insights/tag/acquisitions/",
+  "found_by": "S5",
+  "reason": "Out: no Utah link",
+  "notes": "Chicago; name collision with Draper UT.",
+  "last_checked": "2026-12-04"
+ },
+ {
+  "firm_name": "Placemakr",
+  "where": "https://www.utahbusiness.com/press-releases/2025/04/15/placemakr-salt-lake-city-new-location-utah/",
+  "found_by": "S5",
+  "reason": "Unconfirmed",
+  "notes": "Flex hospitality/MF operator; first SLC property 2025 (145 units). Single asset.",
+  "last_checked": "2026-12-04"
+ },
+ {
+  "firm_name": "Trez Capital",
+  "where": "https://www.utahbusiness.com/press-releases/2024/05/14/trez-capital-salt-lake-multifamily-development/",
+  "found_by": "S5",
+  "reason": "Unconfirmed",
+  "notes": "Lender on SLC MF phase two; local office unknown (Adjacent if so).",
+  "last_checked": "2026-12-04"
+ },
+ {
+  "firm_name": "Realberry (Lattice asset manager)",
+  "where": "https://www.realberry.com/portfolio/asset/lattice/",
+  "found_by": "S5",
+  "reason": "Unconfirmed",
+  "notes": "Lists Lattice Apartments (640 S West Temple, 388u) as asset under management. Site blocked (429).",
+  "last_checked": "2026-12-04"
+ },
+ {
+  "firm_name": "Unnamed SLC MF developer (Macdonald & Co. search)",
+  "where": "https://www.macdonaldandcompany.com/jobs/managing-director-of-development-multifamily-52875/",
+  "found_by": "S7",
+  "reason": "Could not identify",
+  "notes": "Recruiter posting: SLC commercial & MF investor/developer building ground-up MF platform. Hiring signal; firm unnamed.",
   "last_checked": "2026-12-04"
  }
 ]

@@ -188,5 +188,75 @@
   "new_firms": "2",
   "notes": "New: Milar Capital, Restore Utah; Highland Partners resolved to Ogden HQ (Tier 1). Leads: IPG (Park City), RET Ventures/Trion out.",
   "date": "2026-12-04"
+ },
+ {
+  "channel": "S5",
+  "source_name": "Web search: city-rotated sponsor queries round 2 (Draper; South Jordan/Holladay/Murray; Provo; Utah family offices)",
+  "url_or_query": "4 queries",
+  "pages_reviewed": "40 results; 9 sites opened",
+  "firms_found": "9",
+  "new_firms": "5",
+  "notes": "New: Blue Diamond Capital, Triago Ventures, CJM Development Group, Redstone Residential, Nxt PM (Adjacent). Triview Form D lead resolved to Triago.",
+  "date": "2026-12-04"
+ },
+ {
+  "channel": "S5",
+  "source_name": "Web search: city-rotated owner/developer queries (WJ/Riverton/Herriman; Saratoga/Eagle Mtn/Vineyard; Millcreek/Midvale/Murray; vertically integrated SLC)",
+  "url_or_query": "4 queries",
+  "pages_reviewed": "40 results; 10 sites opened",
+  "firms_found": "12",
+  "new_firms": "5",
+  "notes": "New: Boulder Ventures Dev, Gardner Group (lead promoted), Bach Homes, J Development, ColRich (lead promoted to Tier 3: 6 Utah communities). Saturation not reached.",
+  "date": "2026-12-04"
+ },
+ {
+  "channel": "S5",
+  "source_name": "Web search: city rotation round 3 (Ogden; Clearfield/Syracuse/Kaysville/Farmington; Spanish Fork/Springville/PG/Lindon; Orem/South Jordan/Sandy)",
+  "url_or_query": "4 queries",
+  "pages_reviewed": "38 results; 4 pages opened",
+  "firms_found": "9",
+  "new_firms": "1",
+  "notes": "New: Alpha Development. Mostly known firms (Summa Terra, J. Fisher, Lotus, Hamilton, Clear Capital, Woodbury, Olympus). Yield dropping.",
+  "date": "2026-12-04"
+ },
+ {
+  "channel": "S5",
+  "source_name": "Web search: city rotation round 4 (Taylorsville/WVC/SSL; Cottonwood Heights/Holladay; Bountiful/Centerville/Woods Cross/NSL; Utah syndication sponsors)",
+  "url_or_query": "4 queries",
+  "pages_reviewed": "40 results; 7 pages opened",
+  "firms_found": "8",
+  "new_firms": "0",
+  "notes": "All known firms or leads (EPC, Millrock, Edge Homes, Nelson Partners). Highland Partners Ogden office confirmed.",
+  "date": "2026-12-04"
+ },
+ {
+  "channel": "S5",
+  "source_name": "Web search: round 5 (Weber small cities; Kimball Jct/Park City; Wasatch value-add; Utah County student/MF; Midvale/West Jordan sponsors; Utah BTR)",
+  "url_or_query": "6 queries",
+  "pages_reviewed": "60 results; 8 pages opened",
+  "firms_found": "14",
+  "new_firms": "1",
+  "notes": "New: Spring Canyon Capital. Leads: Millstream, Prospera, DAI, JCX, Property Reserve, AMH, Alpha Wave, Halladay Living.",
+  "date": "2026-12-04"
+ },
+ {
+  "channel": "S5",
+  "source_name": "Web search: round 6 (SLC owner-operators UT/ID/NV; for-profit LIHTC developers; Utah OZ funds; Lehi/Draper firms buying TX/AZ)",
+  "url_or_query": "4 queries",
+  "pages_reviewed": "38 results; 2 pages opened",
+  "firms_found": "12",
+  "new_firms": "1",
+  "notes": "New: Mill Creek Residential (Tier 2, SLC regional office 2023). Others known (Alta Bay, Lotus, PEG, Roers, Helu, NorthRock, Weidner).",
+  "date": "2026-12-04"
+ },
+ {
+  "channel": "S5",
+  "source_name": "Web search: national firms with Utah offices (opens SLC office; Mountain West regional office; Utah division; REIT regional office)",
+  "url_or_query": "4 queries",
+  "pages_reviewed": "40 results; 6 pages opened",
+  "firms_found": "8",
+  "new_firms": "2",
+  "notes": "New: Alliance Residential (Tier 2, Partial). Starwood re-promoted to Tier 3 (Avida 400u via SREIT). Wood Partners may have a Utah team.",
+  "date": "2026-12-04"
  }
 ]
