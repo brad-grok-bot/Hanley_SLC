@@ -40,5 +40,26 @@
   "end": "2026-12-03 20:40 MST",
   "notes": "Resolved all 14 TBD tiers (HQ evidence from firm sites/search). Merged 3 duplicates (JF Capital->J. Fisher Companies; CW Urban->Cole West; BCG Holdings->Blaser Ventures). Moved Midtown Capital and Capital Growth Corp to Leads. Upgraded Wood Partners & Abstract to Tier 2 (local offices); Preserve Partners, Keller, Summa Terra, Rockworth, Catalyst to Tier 1. Websites found for 103/122 (19 have no discoverable firm site - noted). Size bands/AUM for 33 firms from own-site statements only (no estimates). Verification: 56 Verified / 66 Partial (Partial = some field from search snippet or unconfirmed).",
   "date": "2026-12-03"
+ },
+ {
+  "phase": "Phase 5 People",
+  "start": "2026-12-03 20:40 MST",
+  "end": "2026-12-03 21:15 MST",
+  "notes": "Fetched common team/leadership URLs for all firms with websites (~50 extra pages) and parsed name/title pairs with asset or portfolio management in the title; 6 targeted firm-site searches for JS-rendered team pages (Bridge, Cottonwood, Millburn, Sundance Bay, PEG, Wasatch). Result: 58 people at 34 firms (29 Head/One-down, 5 Stand-in only). 88 firms None published - many small firms have no AM title, and several team pages are JavaScript-rendered (Claude in Chrome not available in this session). Titles recorded as published; no contact details stored.",
+  "date": "2026-12-03"
+ },
+ {
+  "phase": "Phase 6 QA",
+  "start": "2026-12-03 21:15 MST",
+  "end": "2026-12-03 21:30 MST",
+  "notes": "Checks: required fields present on all 122 rows except website on 17 firms with no discoverable firm site (noted per row). 0 LinkedIn URLs; 0 emails/phone numbers stored. No duplicate names, websites or alias collisions; 3 leads that duplicated firms removed. Spot-check: 13 random rows (10.7%) re-opened - 13/13 sources load and name the firm; no errors found. Acquired-team-remains row (Bridge) supported by bridgeig.com team pages and 2026 SLC/Sandy AM job postings. All People rows cite firm-site URLs. Removed 1 other_sources link from bot-blocked sites that were never opened.",
+  "date": "2026-12-03"
+ },
+ {
+  "phase": "Phase 7 Lock v1.a",
+  "start": "2026-12-03 21:30 MST",
+  "end": "2026-12-03 21:45 MST",
+  "notes": "Built workbook (Read Me, Firms, People, Leads, Source Log, Run Log) and master JSON; run summary written. Total elapsed ~6.1 hours (15:38-21:45 MST Dec 3) excluding the pause for checkpoint review.",
+  "date": "2026-12-03"
  }
 ]
