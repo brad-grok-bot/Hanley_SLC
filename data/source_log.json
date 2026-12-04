@@ -258,5 +258,145 @@
   "new_firms": "2",
   "notes": "New: Alliance Residential (Tier 2, Partial). Starwood re-promoted to Tier 3 (Avida 400u via SREIT). Wood Partners may have a Utah team.",
   "date": "2026-12-04"
+ },
+ {
+  "channel": "S6",
+  "source_name": "Rental Housing Association of Utah (ex-Utah Apartment Association): board + 2025 Topaz Awards",
+  "url_or_query": "https://www.rhautah.org/board-of-directors; https://www.rhautah.org/topaz-awards",
+  "pages_reviewed": "2 pages (~25 board firms, ~30 award winners)",
+  "firms_found": "20",
+  "new_firms": "2",
+  "notes": "Mostly PMs. New: ICO Companies (Ivory MF arm), Mountain States Properties resolved (Tier 3). Greystar/Weidner show local Utah teams. Phone numbers on page not stored.",
+  "date": "2026-12-04"
+ },
+ {
+  "channel": "S6",
+  "source_name": "Ivory-Boyer Real Estate Center advisory board (U of U)",
+  "url_or_query": "https://eccles.utah.edu/ivory-boyer-real-estate-center/meet-advisory-board/",
+  "pages_reviewed": "1 page, 32 member firms",
+  "firms_found": "12",
+  "new_firms": "2",
+  "notes": "New: Castlewood Development, Taylor Derrick Capital (Adjacent lender). Others known (Boyer, LHM, Woodbury, Gardner, Cowboy, PEG, Cole West, Dakota Pacific, Wadsworth).",
+  "date": "2026-12-04"
+ },
+ {
+  "channel": "S6",
+  "source_name": "ULI Utah (sponsors, Trends 2026)",
+  "url_or_query": "https://utah.uli.org/ ; Trends 2026 event page",
+  "pages_reviewed": "search snippets only",
+  "firms_found": "0",
+  "new_firms": "0",
+  "notes": "BLOCKED: Cloudflare challenge on utah.uli.org. Sponsors visible in snippets are banks/title/brokers.",
+  "date": "2026-12-04"
+ },
+ {
+  "channel": "S6",
+  "source_name": "NAIOP Utah awards; IREM Utah; CCIM Utah",
+  "url_or_query": "web search NAIOP Utah awards multifamily; IREM Utah chapter",
+  "pages_reviewed": "20 results",
+  "firms_found": "0",
+  "new_firms": "0",
+  "notes": "No Utah chapter award/sponsor lists found online; CCIM site generic. Low yield.",
+  "date": "2026-12-04"
+ },
+ {
+  "channel": "S7",
+  "source_name": "Web search: job postings (asset manager multifamily SLC; Lehi/Draper/Sandy; Provo/Ogden/Park City; VP/Director AM Utah)",
+  "url_or_query": "4 queries; ZipRecruiter/Indeed/bebee/vaia pages",
+  "pages_reviewed": "40 results; 5 pages opened (Indeed 401, bebee 403)",
+  "firms_found": "9",
+  "new_firms": "1",
+  "notes": "Hiring signals for UHPF, Bridge, Lotus, PEG, LHM RE. New: Lincoln Property Company (Tier 2, SLC office). Aggregators mostly generic.",
+  "date": "2026-12-04"
+ },
+ {
+  "channel": "S7",
+  "source_name": "Web search: job postings round 2 (jobs.utah.gov/careers; portfolio mgr/AM analyst; A.CRE/acq associate; Ogden; Draper; South Jordan/Cottonwood Hts/Holladay; Park City/Lehi)",
+  "url_or_query": "7 queries",
+  "pages_reviewed": "70 results; 4 pages opened",
+  "firms_found": "12",
+  "new_firms": "0",
+  "notes": "Repeat signals: Bridge (Associate AM, Asset Manager, RE Investment Associate - Workday), UHPF, Lotus, LHM, Mountain States (Draper PM roles - Draper office!), ICO (Lehi), IPG (Park City HQ). No new firms.",
+  "date": "2026-12-04"
+ },
+ {
+  "channel": "S7",
+  "source_name": "Web search: job postings round 3 (Orem/AF/Layton; SLC LIHTC asset manager; director/head of AM Utah)",
+  "url_or_query": "3 queries",
+  "pages_reviewed": "30 results; 5 pages opened",
+  "firms_found": "9",
+  "new_firms": "0",
+  "notes": "No new firms; Wood Partners upgraded to Tier 2 (Provo office). S7 saturated: last 10 queries produced zero new firms.",
+  "date": "2026-12-04"
+ },
+ {
+  "channel": "S8",
+  "source_name": "SEC EDGAR full-text search: 10-Ks 2023-2026 mentioning Salt Lake City/Utah + apartment/multifamily, and 25 Wasatch Front city names + apartment",
+  "url_or_query": "efts.sec.gov FTS (28 queries); 12 10-Ks opened",
+  "pages_reviewed": "~120 FTS hits; 12 filings parsed",
+  "firms_found": "9",
+  "new_firms": "0",
+  "notes": "Starwood SREIT has 6-7 Utah MF assets (Tier 3 strengthened). Centerspace, MAA, Kennedy-Wilson single Utah asset (Leads). BREIT Utah rental-housing type unclear (Lead). Healthcare/retail/industrial REITs excluded. Bridge and Cottonwood 10-Ks confirm HQ.",
+  "date": "2026-12-04"
+ },
+ {
+  "channel": "S3",
+  "source_name": "SLC CRA / Housing Stability funding awards (HDLP FY25-26; 144 South RDA loan; NOFA)",
+  "url_or_query": "slc.gov releases 2025-01-08, 2025-11-03, 2026-03-11",
+  "pages_reviewed": "3 releases",
+  "firms_found": "6",
+  "new_firms": "0",
+  "notes": "Great Lakes (The Chicago 119u), CDCU+Blueline (Emeril), Chelsea (300 West), Road Home/First Step (PSH), Red Gate (144 South). No new firms.",
+  "date": "2026-12-04"
+ },
+ {
+  "channel": "S3",
+  "source_name": "Planning commission agendas/staff reports via Utah Public Notice (sample)",
+  "url_or_query": "4 utah.gov/pmn searches: Sandy/Draper/South Jordan; Lehi/Vineyard/Orem/Provo; WVC/West Jordan/Murray/Millcreek; Ogden/Layton/SSL",
+  "pages_reviewed": "40 agenda/staff-report hits (snippets) - SAMPLE only",
+  "firms_found": "7",
+  "new_firms": "0",
+  "notes": "Sample, not full review: full 2021-26 agenda sets for 16 cities not feasible in v1a. Confirms Alliance (Prose RiverPark, West Jordan), ICO (Draper), dbURBAN & Blaser (SSL). Applicants often individuals/LLCs. Recommend v2 automates PMN agenda scraping.",
+  "date": "2026-12-04"
+ },
+ {
+  "channel": "S3",
+  "source_name": "Building Salt Lake project pages",
+  "url_or_query": "buildingsaltlake.com full archive (mined in S1)",
+  "pages_reviewed": "1,272 posts (see S1)",
+  "firms_found": "0",
+  "new_firms": "0",
+  "notes": "Covered by S1 corpus mining.",
+  "date": "2026-12-04"
+ },
+ {
+  "channel": "S3",
+  "source_name": "Downtown Alliance development pipeline / Economic Benchmark",
+  "url_or_query": "https://downtownslc.org/building-downtown/development-projects",
+  "pages_reviewed": "1 page",
+  "firms_found": "1",
+  "new_firms": "0",
+  "notes": "Mostly aggregate stats; named Domain Companies. Map itself not text-accessible. Low yield.",
+  "date": "2026-12-04"
+ },
+ {
+  "channel": "S2",
+  "source_name": "Kem C. Gardner Policy Institute housing/multifamily reports",
+  "url_or_query": "gardner.utah.edu search multifamily; Housing, Construction & Real Estate pages",
+  "pages_reviewed": "1 search page, 7 report links",
+  "firms_found": "0",
+  "new_firms": "0",
+  "notes": "Aggregate market data (Ivory-Boyer construction database, price index); no owner/sponsor names. Low yield for firm discovery.",
+  "date": "2026-12-04"
+ },
+ {
+  "channel": "S9",
+  "source_name": "Salt Lake County parcels (UGRC LIR) + SLCo Assessor parcel owner pages (sample)",
+  "url_or_query": "UGRC Parcels_SaltLake_LIR query PROP_CLASS='Commercial - Apartment & Condo' AND BLDG_SQFT>=100000 (320 parcels); assessor owner lookup for top 170 by value",
+  "pages_reviewed": "170 parcel pages (162 apartment 99+ units)",
+  "firms_found": "34",
+  "new_firms": "3",
+  "notes": "~60% of owners traced by LLC name to listed firms (Starwood SREIT, KW, ICO, TruAmerica, Millburn, CW, Wasatch, Bridge, Roers, Weidner, ColRich, Cottonwood, PEG...). New: Oakmont Properties, Kennedy-Wilson (re-promoted, 4 KW LLCs), Property Reserve. Leads: NALS (3), Forum/Hen-Dev (2), PCCP/JSP (4). ~70 single-asset LLCs untraced (Utah entity search is JS-only; OpenCorporates not tried). Owner table saved to data/s9_slco_apartment_parcel_owners.json. Utah/Davis/Weber counties not done (time).",
+  "date": "2026-12-04"
  }
 ]

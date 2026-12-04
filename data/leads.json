@@ -626,9 +626,9 @@
  {
   "firm_name": "Centerspace",
   "where": "https://www.northmarq.com/transactions/sugarmont-apartments-sale-2025-06",
-  "found_by": "S2",
+  "found_by": "S2; S8",
   "reason": "Out: below Tier 3 bar (single Utah asset)",
-  "notes": "Was SLC-020 Tier 3. NYSE REIT; first Utah buy Sugarmont 341 units 2025 ($149M), Cottonwood retained as PM. Check 10-K for more Utah assets (S8). Re-promote if a 2nd Utah MF asset or a local office is found.",
+  "notes": "Was SLC-020 Tier 3. NYSE REIT; first Utah buy Sugarmont 341 units 2025 ($149M), Cottonwood retained as PM. Check 10-K for more Utah assets (S8). Re-promote if a 2nd Utah MF asset or a local office is found. | S8: 2025 10-K confirms Sugarmont 341 homes is its first and only Utah community; names SLC a target market.",
   "last_checked": "2026-12-04"
  },
  {
@@ -673,10 +673,10 @@
  },
  {
   "firm_name": "Chelsea Investment Corporation",
-  "where": "https://buildingsaltlake.com/slc-doles-out-8-1m-to-help-fund-nearly-600-affordable-units/",
-  "found_by": "S1",
+  "where": "https://buildingsaltlake.com/slc-doles-out-8-1m-to-help-fund-nearly-600-affordable-units/; https://www.slc.gov/mayor/2026/03/11/salt-lake-city-community-reinvestment-agency-approves-8-1-million-for-affordable-housing/",
+  "found_by": "S1; S3",
   "reason": "Out: below Tier 3 bar (single Utah asset)",
-  "notes": "Was SLC-047 Tier 3. 300 West Apartments 154 affordable units Ballpark (CRA funding 2026). Re-promote if a 2nd Utah MF asset or a local office is found.",
+  "notes": "S3 confirms 300 West Apartments CRA loan 2026.",
   "last_checked": "2026-12-04"
  },
  {
@@ -850,9 +850,9 @@
  {
   "firm_name": "Artemis Real Estate Partners",
   "where": "https://www.berkadia.com/news/enclave-at-redwood-west-valley-city-ut-sold-and-financed-by-berkadia-2024/",
-  "found_by": "S2",
+  "found_by": "S2; S9",
   "reason": "Out: below Tier 3 bar (single Utah asset)",
-  "notes": "Was SLC-118 Tier 3. JV with Preserve Partners bought 486-unit Enclave at Redwood (WVC, 2024). Single Utah asset found; meaningfulness to confirm. Re-promote if a 2nd Utah MF asset or a local office is found.",
+  "notes": "Was SLC-118 Tier 3. JV with Preserve Partners bought 486-unit Enclave at Redwood (WVC, 2024). Single Utah asset found; meaningfulness to confirm. Re-promote if a 2nd Utah MF asset or a local office is found. | S9: AP Enclave Owner LLC confirms holding (single asset).",
   "last_checked": "2026-12-04"
  },
  {
@@ -1009,10 +1009,10 @@
  },
  {
   "firm_name": "Red Gate Properties",
-  "where": "https://www.utah.gov/pmn/files/1339225.pdf",
-  "found_by": "S4",
+  "where": "https://www.utah.gov/pmn/files/1339225.pdf; https://www.slc.gov/mayor/2025/01/08/salt-lake-city-opens-another-110-new-affordable-housing-units/",
+  "found_by": "S4; S3",
   "reason": "Unconfirmed",
-  "notes": "144 South (500 East, SLC) OWHLF loan. Single project; HQ unknown.",
+  "notes": "144 South 110 affordable units (opened Jan 2025); developer Peter Corroon. Single project.",
   "last_checked": "2026-12-04"
  },
  {
@@ -1385,14 +1385,6 @@
   "last_checked": "2026-12-04"
  },
  {
-  "firm_name": "Property Reserve, Inc.",
-  "where": "https://kutv.com/news/utahs-growing-pains/build-to-rent-communities-popping-up-across-wasatch-front-real-estate-lease-home-ownership",
-  "found_by": "S5",
-  "reason": "Unconfirmed",
-  "notes": "LDS Church real estate arm; owns Viviano at Riverton BTR (per search). Utah MF holdings to check. Adjacent (BTR) candidate.",
-  "last_checked": "2026-12-04"
- },
- {
   "firm_name": "AMH",
   "where": "https://www.builderonline.com/land/development/echo-names-four-builders-for-1260-lot-utah-community/",
   "found_by": "S5",
@@ -1426,10 +1418,10 @@
  },
  {
   "firm_name": "Avenue5 Residential",
-  "where": "https://www.avenue5.com/",
-  "found_by": "S5",
+  "where": "https://www.avenue5.com/; https://www.rhautah.org/board-of-directors",
+  "found_by": "S5; S6",
   "reason": "Unconfirmed",
-  "notes": "Seattle third-party PM; Utah office not confirmed (Adjacent if so).",
+  "notes": "RHA board member with 801 number -> Utah office likely; 3rd-party PM -> Adjacent once confirmed.",
   "last_checked": "2026-12-04"
  },
  {
@@ -1470,6 +1462,214 @@
   "found_by": "S7",
   "reason": "Could not identify",
   "notes": "Recruiter posting: SLC commercial & MF investor/developer building ground-up MF platform. Hiring signal; firm unnamed.",
+  "last_checked": "2026-12-04"
+ },
+ {
+  "firm_name": "Olive West",
+  "where": "https://www.rhautah.org/topaz-awards",
+  "found_by": "S6",
+  "reason": "Unconfirmed",
+  "notes": "PM of Moda-branded communities (Moda Union, Bonneville, Sego...); Moda appears to be JF Capital brand - check if Olive West is JF affiliate (vertically integrated) or 3rd-party PM.",
+  "last_checked": "2026-12-04"
+ },
+ {
+  "firm_name": "ResCom Real Estate Management",
+  "where": "https://www.rhautah.org/board-of-directors",
+  "found_by": "S6",
+  "reason": "Unconfirmed",
+  "notes": "Ogden-area PM (RHA past chair).",
+  "last_checked": "2026-12-04"
+ },
+ {
+  "firm_name": "Concept Property Management",
+  "where": "https://www.rhautah.org/topaz-awards",
+  "found_by": "S6",
+  "reason": "Unconfirmed",
+  "notes": "Utah MF PM (Topaz winners).",
+  "last_checked": "2026-12-04"
+ },
+ {
+  "firm_name": "Core Communities & Investments",
+  "where": "https://www.rhautah.org/board-of-directors",
+  "found_by": "S6",
+  "reason": "Unconfirmed",
+  "notes": "RHA board member firm; owner/PM unknown.",
+  "last_checked": "2026-12-04"
+ },
+ {
+  "firm_name": "Pentalon",
+  "where": "https://www.rhautah.org/board-of-directors",
+  "found_by": "S6",
+  "reason": "Unconfirmed",
+  "notes": "Pentalon Construction/Management: Utah MF builder + manager; ownership unknown.",
+  "last_checked": "2026-12-04"
+ },
+ {
+  "firm_name": "New Earth Residential",
+  "where": "https://www.rhautah.org/topaz-awards",
+  "found_by": "S6",
+  "reason": "Unconfirmed",
+  "notes": "PM (Topaz 2025).",
+  "last_checked": "2026-12-04"
+ },
+ {
+  "firm_name": "Highmark Residential",
+  "where": "https://www.rhautah.org/board-of-directors",
+  "found_by": "S6",
+  "reason": "Unconfirmed",
+  "notes": "Dallas 3rd-party PM; Maisons Landing (Utah).",
+  "last_checked": "2026-12-04"
+ },
+ {
+  "firm_name": "Reeder Asset Management",
+  "where": "https://www.rhautah.org/board-of-directors",
+  "found_by": "S6",
+  "reason": "Out: no multifamily",
+  "notes": "Residential PM (mostly SFR) Logan/Ogden.",
+  "last_checked": "2026-12-04"
+ },
+ {
+  "firm_name": "Ridgeway Management",
+  "where": "https://www.indeed.com/viewjob?jk=2941694b5dee8245",
+  "found_by": "S7",
+  "reason": "Unconfirmed",
+  "notes": "Provo; Real Estate Asset Manager posting (~$70-80k). Portfolio type unclear. Indeed page requires auth (snippet only).",
+  "last_checked": "2026-12-04"
+ },
+ {
+  "firm_name": "Celle Asset Management",
+  "where": "https://www.celleassets.com/about-us",
+  "found_by": "S7",
+  "reason": "Unconfirmed",
+  "notes": "Property management firm; Utah link and ownership unclear.",
+  "last_checked": "2026-12-04"
+ },
+ {
+  "firm_name": "Asset Living",
+  "where": "https://www.ziprecruiter.com/Jobs/Apartment-Property-Manager/-in-Ogden,UT",
+  "found_by": "S7",
+  "reason": "Unconfirmed",
+  "notes": "National 3rd-party PM hiring in Ogden; Utah office unknown (Adjacent if confirmed).",
+  "last_checked": "2026-12-04"
+ },
+ {
+  "firm_name": "Burton Realty Group (Mountain Heights)",
+  "where": "https://www.mountainheightspropertymanagement.com/",
+  "found_by": "S7",
+  "reason": "Unconfirmed",
+  "notes": "Cottonwood Heights; MF core/value-add investing per database snippet; small PM. Site = PM.",
+  "last_checked": "2026-12-04"
+ },
+ {
+  "firm_name": "Catalyst (Cottonwood Heights)",
+  "where": "https://www.ziprecruiter.com/Jobs/Residential-Asset-Manager/-in-South-Jordan,UT",
+  "found_by": "S7",
+  "reason": "Unconfirmed",
+  "notes": "Hiring VP Real Estate Asset Management ($175-200k) - commercial, MF unclear. Identify firm.",
+  "last_checked": "2026-12-04"
+ },
+ {
+  "firm_name": "Reef Capital Partners",
+  "where": "https://www.reefcp.com/",
+  "found_by": "S7",
+  "reason": "Out: no multifamily",
+  "notes": "Lehi; resort/hospitality development (Black Desert, Marcella Park City).",
+  "last_checked": "2026-12-04"
+ },
+ {
+  "firm_name": "MAA (Mid-America Apartment Communities)",
+  "where": "https://www.indeed.com/q-multifamily-l-salt-lake-county,-ut-jobs.html; https://www.sec.gov/Archives/edgar/data/912595/000095017025016287/maa-20241231.htm",
+  "found_by": "S7; S8",
+  "reason": "Out: below Tier 3 bar (single Utah asset)",
+  "notes": "10-K 2024: Novel Daybreak 400u (South Jordan/SLC), JV development completed Q3 2024. Single Utah asset.",
+  "last_checked": "2026-12-04"
+ },
+ {
+  "firm_name": "Kiln",
+  "where": "https://www.ziprecruiter.com/Jobs/Asset-Management/--in-Utah",
+  "found_by": "S7",
+  "reason": "Out: no multifamily",
+  "notes": "Lehi flex office operator hiring Director of Property & Asset Management.",
+  "last_checked": "2026-12-04"
+ },
+ {
+  "firm_name": "Havenpark Communities",
+  "where": "https://havenpark.com/",
+  "found_by": "S7",
+  "reason": "Out: no multifamily",
+  "notes": "Orem; manufactured housing communities owner (asset manager posting).",
+  "last_checked": "2026-12-04"
+ },
+ {
+  "firm_name": "STYL Residential",
+  "where": "https://www.stylresidential.com/",
+  "found_by": "S7",
+  "reason": "Unconfirmed",
+  "notes": "National PM/owner; American Fork PM posting; Utah assets/office unconfirmed.",
+  "last_checked": "2026-12-04"
+ },
+ {
+  "firm_name": "Ivory Innovations",
+  "where": "https://www.sltrib.com/news/2026/11/15/new-affordable-units-emerge-slcs/",
+  "found_by": "S7",
+  "reason": "Unconfirmed",
+  "notes": "Nonprofit (Ivory family) with director of asset management and development; Innovation Park at Liberty Wells affordable units. Rule 1 low priority.",
+  "last_checked": "2026-12-04"
+ },
+ {
+  "firm_name": "Blackstone (BREIT)",
+  "where": "https://www.sec.gov/Archives/edgar/data/1662972/000166297223000030/breit-20221231.htm",
+  "found_by": "S8",
+  "reason": "Unconfirmed",
+  "notes": "BREIT 10-K: Wasatch 2-Pack (Midvale UT + Spring Valley CA, 350u, 2022); schedule lists rental-housing properties in SLC, Ogden (84) and Provo - property type (MF vs SFR/MH) unclear. Likely meets Tier 3 if MF confirmed.",
+  "last_checked": "2026-12-04"
+ },
+ {
+  "firm_name": "CNL Healthcare Properties",
+  "where": "https://www.sec.gov/Archives/edgar/data/1496454/000149645424000006/chth-20231231.htm",
+  "found_by": "S8",
+  "reason": "Out: below Tier 3 bar (single Utah asset)",
+  "notes": "Senior: Fairfield Village of Layton.",
+  "last_checked": "2026-12-04"
+ },
+ {
+  "firm_name": "Blueline, LLC",
+  "where": "https://www.slc.gov/mayor/2026/03/11/salt-lake-city-community-reinvestment-agency-approves-8-1-million-for-affordable-housing/",
+  "found_by": "S3",
+  "reason": "Unconfirmed",
+  "notes": "Co-developer with CDCU of Emeril Apartments (Fairpark).",
+  "last_checked": "2026-12-04"
+ },
+ {
+  "firm_name": "NALS Apartment Homes",
+  "where": "https://slco.org/assessor/new/valuationInfoExpanded.cfm?parcel_id=22273530040000",
+  "found_by": "S9",
+  "reason": "Unconfirmed",
+  "notes": "Pinnacle Highland (Cottonwood Hts, 522u), Pinnacle-Herriman, Pinnacle Highbury (WVC) owner LLCs; NALS (Santa Barbara) as owner per search snippet - nals.com blocked. 3 assets -> Tier 3 once confirmed.",
+  "last_checked": "2026-12-04"
+ },
+ {
+  "firm_name": "Forum Investment Group / Hen Development (FDG)",
+  "where": "https://slco.org/assessor/new/valuationInfoExpanded.cfm?parcel_id=08343320040000",
+  "found_by": "S9",
+  "reason": "Unconfirmed",
+  "notes": "FDG Hive SLC (Hyve 301u) and FDG Gauge SLC (111 N Cornell) owner LLCs; JV of Hen-Dev and Forum per snippets (sites blocked). 2 assets.",
+  "last_checked": "2026-12-04"
+ },
+ {
+  "firm_name": "PCCP / JSP (sponsor)",
+  "where": "https://slco.org/assessor/new/valuationInfoExpanded.cfm?parcel_id=22203760344002",
+  "found_by": "S9",
+  "reason": "Could not identify",
+  "notes": "PCCP JSP Springs (Midvale, 2 parcels), PCCP JSP Fairway (Taylorsville), JSP Farms II (Cottonwood Hts), JSP Ridge I (Midvale): JSP-branded owner with PCCP capital, ~4 communities. Identify JSP.",
+  "last_checked": "2026-12-04"
+ },
+ {
+  "firm_name": "S9 untraced owner LLCs (SL County sample)",
+  "where": "data/s9_slco_apartment_parcel_owners.json",
+  "found_by": "S9",
+  "reason": "Could not identify",
+  "notes": "~70 of 162 large apartment parcels owned by single-asset LLCs not traced (e.g., BB NAC Apartments, BWF Stay SV, JB1 Holdings, Villas at Millcreek, River Oaks on Riverside, Decker Lake QOZB, Sugarhouse Dixon, Zeller Owner, San Moritz/San Marino Apartments, MCP 122 E Sego Lily, WW Daybreak, PCC Sandy, HTC Apartments SPE, AI 4800 Lofts, East Village 3, Brickyard 32 QOZB, The Citizen, Day Dairy Holdings, Wilshire Place, Egate, Station at Gardner Mill, 47Seventy, Talavera at the Junction, Vista 9/11 Apartments, Sandy Slopes, GS AA Draper). Needs Utah entity search (v2).",
   "last_checked": "2026-12-04"
  }
 ]

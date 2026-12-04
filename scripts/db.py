@@ -45,6 +45,9 @@ def upsert_firm(rec):
     rows = load('firms')
     r = find_firm(rows, rec)
     if r is None:
+        if not rec.get('source_url') or not rec.get('tier'):
+            print('SKIP (not on Firms; new firm needs tier and source_url): ' + rec.get('firm_name', '?'))
+            return
         n = max([int(x['firm_id'].split('-')[1]) for x in rows] or [0]) + 1
         r = {f: '' for f in FIRM_FIELDS}; r['firm_id'] = f'SLC-{n:03d}'
         r['status'] = 'Active'; r['verification'] = 'Partial'; r['people_found'] = ''
