@@ -448,5 +448,25 @@
   "new_firms": "0",
   "notes": "Zero new firms. Sweeps C+D = 10 consecutive queries with zero new firms -> search-driven channels (S1/S2/S5) meet the saturation rule. KW Utah count (6 MF) noted.",
   "date": "2026-12-04"
+ },
+ {
+  "channel": "People",
+  "source_name": "Headless Chromium (Playwright) render of firm team/about pages",
+  "url_or_query": "scripts/pw_team.js on 72 firms lacking a published Head; then scripts/people_parse.py",
+  "pages_reviewed": "~270 rendered pages, 71 firms (1 blocked: Housing Connect 403 -> stopped)",
+  "firms_found": "5",
+  "new_firms": "0",
+  "notes": "Added 1 Head (Keller) and 4 Stand-ins (PEG, Cottonwood, Blue Field, Thrive). Most remaining firms publish executive titles only (CEO/President/Principal) with no AM title or AM language in bios -> genuinely None published. Rendering did not unlock hidden bios behind click-to-open modals (not attempted).",
+  "date": "2026-12-04"
+ },
+ {
+  "channel": "People",
+  "source_name": "Targeted searches for AM people at large local firms (Millburn, Bridge, Cowboy, Wasatch)",
+  "url_or_query": "4 queries; firm pages opened: wasatchgroup.com WGC division, cowboyproperties.com/team, bridgeig.com (404), millburncompany.com/about/our-team",
+  "pages_reviewed": "40 results; 4 firm pages",
+  "firms_found": "4",
+  "new_firms": "0",
+  "notes": "Added Wasatch (John Olsen, SVP of Asset Management, WGC division). Bridge Alan Nelson / Holden Latimer only on third-party aggregators (not used). Cowboy Portfolio Leaders are property-ops roles (not recorded). Millburn titles only.",
+  "date": "2026-12-04"
  }
 ]

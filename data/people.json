@@ -636,5 +636,71 @@
   "source_url": "https://sundancebay.com/who-we-are/",
   "notes": "Bio (search summary): oversees portfolio management and financing for multifamily assets.",
   "last_checked": "2026-12-04"
+ },
+ {
+  "firm_id": "SLC-070",
+  "firm_name": "Keller Investments",
+  "person_name": "Jeremy Hanks",
+  "title": "Asset Manager",
+  "level": "Head",
+  "location": "",
+  "source_url": "https://kellerinvestmentproperties.com/executive-team",
+  "notes": "Rendered with headless browser.",
+  "last_checked": "2026-12-04"
+ },
+ {
+  "firm_id": "SLC-009",
+  "firm_name": "PEG Companies",
+  "person_name": "Kyle Early",
+  "title": "Chief Investment Officer",
+  "level": "Stand-in",
+  "location": "",
+  "source_url": "https://www.pegcompanies.com/leadership/",
+  "notes": "Card title CIO; bio says Managing Director of Portfolio Management heading residential investment strategies (titles conflict on page).",
+  "last_checked": "2026-12-04"
+ },
+ {
+  "firm_id": "SLC-019",
+  "firm_name": "Cottonwood Communities",
+  "person_name": "Glenn Rand",
+  "title": "Chief Operating Officer",
+  "level": "Stand-in",
+  "location": "",
+  "source_url": "https://cottonwoodcommunities.com/leadership-team/",
+  "notes": "Bio: provides strategic guidance with respect to acquisitions and asset management.",
+  "last_checked": "2026-12-04"
+ },
+ {
+  "firm_id": "SLC-130",
+  "firm_name": "Blue Field Capital",
+  "person_name": "Brian Karren",
+  "title": "Chief Investment Officer",
+  "level": "Stand-in",
+  "location": "",
+  "source_url": "https://www.bluefieldfunds.com/aboutus",
+  "notes": "Bio: acquired and overseen operations of ~3,000 apartment units.",
+  "last_checked": "2026-12-04"
+ },
+ {
+  "firm_id": "SLC-026",
+  "firm_name": "Thrive Development",
+  "person_name": "Chas Johnson",
+  "title": "Co-Founder",
+  "level": "Stand-in",
+  "location": "",
+  "source_url": "https://thrivecorp.com/team/",
+  "notes": "Bio: oversees commercial development and asset management (commercial-heavy firm).",
+  "last_checked": "2026-12-04"
+ },
+ {
+  "firm_id": "SLC-067",
+  "firm_name": "The Wasatch Group",
+  "person_name": "John Olsen",
+  "title": "SVP of Asset Management",
+  "level": "Head",
+  "location": "",
+  "source_url": "https://www.wasatchgroup.com/divisions/wasatch-guaranty-capital/",
+  "notes": "Listed under Wasatch Guaranty Capital division page (title precedes name in page layout); division focus is guaranty/family-office capital - confirm MF scope.",
+  "last_checked": "2026-12-04"
  }
 ]
