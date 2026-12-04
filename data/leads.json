@@ -859,8 +859,8 @@
   "firm_name": "269 Brooklyn, LLC (Bumper House sponsor)",
   "where": "https://utahhousingcorp.org/pdf/federal_and_state_credit_awards_2023.pdf",
   "found_by": "S4",
-  "reason": "Could not identify",
-  "notes": "Bumper House 222u 4% bond deal, Ballpark; applicant address San Francisco. Trace sponsor in S9/S10.",
+  "reason": "Out: duplicate",
+  "notes": "Bumper House 222u 4% bond deal, Ballpark; applicant address San Francisco. Trace sponsor in S9/S10. | Resolved: Bumper House developer = 22 Communities (PAB notice https://www.utah.gov/pmn/files/1256583.pdf).",
   "last_checked": "2026-12-04"
  },
  {
@@ -1766,6 +1766,22 @@
   "found_by": "S1",
   "reason": "Could not identify",
   "notes": "Park City local developer; Engine House 123u (99 affordable) on Homestake Rd. Firm name unknown.",
+  "last_checked": "2026-12-04"
+ },
+ {
+  "firm_name": "Midtown Capital",
+  "where": "https://rebusinessonline.com/berkadia-secures-31-5m-bridge-loan-for-apartment-project-in-salt-lake-city/",
+  "found_by": "S2",
+  "reason": "Out: below Tier 3 bar (single Utah asset)",
+  "notes": "Was SLC-086 TBD. Sponsor of The Astoria 149 units Fairpark SLC; vertically integrated with offices in Miami and elsewhere - check for SLC office. | Miami HQ; single SLC asset (The Astoria 149u).",
+  "last_checked": "2026-12-04"
+ },
+ {
+  "firm_name": "Capital Growth Corporation",
+  "where": "https://www.walkerdunlop.com/news/walker-dunlop-arranges-49-4-million-in-loans-expanding-portfolio-with-repeat-client",
+  "found_by": "S2",
+  "reason": "Unconfirmed",
+  "notes": "Was SLC-099 TBD. Sponsor refinanced 6 garden properties in Utah and Tennessee (2017, older than 5-yr window). Confirm current Utah holdings/HQ. | Utah holdings only from 2017 refi; not confirmed in 2021+.",
   "last_checked": "2026-12-04"
  }
 ]

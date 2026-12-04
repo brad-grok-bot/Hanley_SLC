@@ -33,5 +33,12 @@
   "end": "2026-12-03 19:45 MST",
   "notes": "Crawled 89 firm websites (~500 pages): prior employers/JV partners mostly national or non-MF, 0 new firms, 2 leads. Final S1/S2/S5 sweeps A-D (20 queries): sweep B added Catalyst Opportunity Funds and Highmark Construction; sweeps C+D = 10 consecutive zero-new queries (saturation met). Fixed db.py alias-matching bug that renamed CW Urban (restored).",
   "date": "2026-12-03"
+ },
+ {
+  "phase": "Phase 4 Verify and fill",
+  "start": "2026-12-03 19:45 MST",
+  "end": "2026-12-03 20:40 MST",
+  "notes": "Resolved all 14 TBD tiers (HQ evidence from firm sites/search). Merged 3 duplicates (JF Capital->J. Fisher Companies; CW Urban->Cole West; BCG Holdings->Blaser Ventures). Moved Midtown Capital and Capital Growth Corp to Leads. Upgraded Wood Partners & Abstract to Tier 2 (local offices); Preserve Partners, Keller, Summa Terra, Rockworth, Catalyst to Tier 1. Websites found for 103/122 (19 have no discoverable firm site - noted). Size bands/AUM for 33 firms from own-site statements only (no estimates). Verification: 56 Verified / 66 Partial (Partial = some field from search snippet or unconfirmed).",
+  "date": "2026-12-03"
  }
 ]
