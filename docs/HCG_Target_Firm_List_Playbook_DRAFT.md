@@ -81,7 +81,7 @@ New firms per channel, by the channel that found each firm first:
 | S6 associations (RHA board, Ivory-Boyer board) | 3 | Board HTML hides firm names in modals: parse the raw HTML. |
 | S7 hiring signals | 1 | Low discovery, high qualification value (who is hiring AMs now). |
 | S8 EDGAR FTS 10-Ks (city + "apartment") | 0 new, 2 re-promotions | Use it to count REIT assets per market. |
-| S3 planning agendas (sample) | 0 | Low yield as run. Needs bulk scraping of public-notice PDFs to pay off. |
+| S3 planning agendas (sample in v1.a; full PMN agenda search in v1.c, see 4a) | 0 in v1.a | v1.c result: see Run Log. Mainly a recall check on developers. |
 | S10 bio and JV snowball | 0 | Past employers are mostly national firms and banks. Keep it cheap. |
 
 Saturation pattern: search sweeps produced roughly 1 new firm per 3–5 queries for a long time, then stopped. Budget about 40 sweep queries.
@@ -110,6 +110,19 @@ Saturation pattern: search sweeps produced roughly 1 new firm per 3–5 queries 
 - Indeed needs a login. Aggregators repeat the same listings.
 - The HUD LIHTC public file has no owner field. Use state agency award PDFs instead.
 - The state entity search is a JavaScript form. Do not automate it unless the run allows it and the site permits it; this needs a human-approved browser step.
+- Partial rows: most were Partial only because HQ came from a search snippet. One pass over each firm's contact or footer page upgraded 32 of 66. Do this inside the Verify phase, not after.
+
+## 4a. S3 planning agendas: how to run it (Utah Public Notice Website)
+
+- Public-body pages (`/pmn/sitemap/publicbody/<id>.html`) and `/pmn/list/notices.html?id=&page=` show **only the last 6 months**. Don't crawl them for history.
+- Use the site's own search form instead:
+  1. GET `https://www.utah.gov/pmn/search.html` with a cookie jar and read the `_csrf` hidden field.
+  2. POST the same URL with `agenda=<keyword>`, `startDate`, `endDate`, `startingRow=0,25,50…` (25 rows per page). `searchresult.html` returns nothing; page through `search.html`.
+  3. Keywords: `apartment`, `multi-family`, `multifamily`. Quarterly windows, 2023 → today. Results are statewide: filter the Entity column to municipalities and counties in the target counties.
+- Each notice page carries the agenda text inline. Applicants appear as "X LLC is requesting…", "Name of Firm", "received a request from Firm". There's no need to open PDFs for most items.
+- Pace: about 20 s per search page on their side; add a 1.5 s sleep. A full 2023–26 sweep is about 150 requests (about 1 hour in the background).
+- Notice pages contain staff emails and phone numbers: mask them before storing any text. Never store applicant individuals' names.
+- Expect mostly confirmations of known developers. Architects, builders and zoning codes dominate the raw name list; filter by hand.
 
 ## 7. QA checklist (all automated)
 
