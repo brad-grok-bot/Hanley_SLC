@@ -68,5 +68,12 @@
   "end": "2026-12-04",
   "notes": "Step 1: headless Chromium render of team pages for 72 firms (Housing Connect blocked -> stopped) + parser for upper-case names; +6 people (Keller Head; PEG, Cottonwood, Blue Field, Thrive stand-ins; Wasatch SVP of Asset Management). Lesson: most remaining firms publish only executive titles, so JS was not the main blocker. Step 2: Utah County 57 parcels with owner + mailing address (mailing address cluster -> sponsor is the key technique); Davis 5 parcels (names withheld, apartment class sparse); Weber skipped (no apartment class, interactive session search). No new firms; ~15 holdings confirmed (ICO, Woodbury, Oakmont 3rd asset, PEG, Cottonwood, Millburn, WRG, Bach, NorthRock, J. Fisher); ~20 owners added to Leads.",
   "date": "2026-12-04"
+ },
+ {
+  "phase": "v1.c step 3: Partial upgrade + S3 bulk agendas",
+  "start": "2026-12-04",
+  "end": "2026-12-04",
+  "notes": "Partial->Verified 32 firms from own-site HQ pages. S3 PMN agenda search: +3 Tier 1 (Overland, Wright, Flagship), Lake Union back to Tier 3 (2nd SLC asset: Unico), Edge Homes Adjacent; confirmations added to Woodbury, Six Ridge, Mountain States. 21 leads. Firms 127 (T1 70 / T2 10 / T3 26 / Adj 21).",
+  "date": "2026-12-04"
  }
 ]

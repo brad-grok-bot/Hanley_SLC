@@ -508,5 +508,15 @@
   "new_firms": "0",
   "notes": "BLOCKED: Cloudflare bot verification (403, Just a moment) on first load from headless Chromium. Stopped, no retry. Prepared handoff/entity_trace_queue.csv (prioritized LLC list) + instructions for Claude in Chrome / manual step.",
   "date": "2026-12-04"
+ },
+ {
+  "channel": "S3",
+  "source_name": "Utah Public Notice Website - agenda keyword search (apartment, multi-family), 2023-01 to 2026-12",
+  "url_or_query": "https://www.utah.gov/pmn/search.html (POST agenda=<kw>, quarterly windows, startingRow paging)",
+  "pages_reviewed": "~150 search pages; 1,146 notice pages (5 counties)",
+  "firms_found": "~30 existing firms named (recall check)",
+  "new_firms": "5 firms (Overland Group, Wright Development Group, The Flagship Companies, Lake Union re-promoted, Edge Homes -> Adjacent); 21 new leads; 10 LLCs added to entity-trace queue",
+  "notes": "2,086 statewide notices -> 1,146 in 5 counties -> 1,838 MF agenda items. Public-body pages show only 6 months; use search form. ~1 min per search page. Staff emails/phones masked; no individuals stored. Clutch blocked (403 Cloudflare) - stopped.",
+  "date": "2026-12-04"
  }
 ]

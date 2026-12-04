@@ -130,3 +130,13 @@ priority,entity_name,county,property_address,value_musd,parcel_url,owner_mailing
 129,PCCP JSP Springs LLC,(Form D cluster),,,https://slco.org/assessor/new/valuationInfoExpanded.cfm?parcel_id=22203760344002,Midvale; JSP-branded owner w/ PCCP capital (4 communities),,,,,,,129
 130,"Oakland Village Apartments, LLC",(Form D cluster),,,https://www.sec.gov/Archives/edgar/data/1893183/000189318321000001/,SLC apartment LLC buying in GA/NC,,,,,,,130
 131,Mariposa Partners (New Albany Apartments LLC),(Form D cluster),,,https://www.sec.gov/Archives/edgar/data/1932710/000193271022000001/,"1025 E Mansfield Ave, SLC",,,,,,,131
+132,"LIBERTY BALLPARK OWNER, LLC",Salt Lake,"1365 S Jefferson St, Salt Lake City (Ballpark Apartments, 115u) [S3 agenda applicant; parcel_url = agenda notice]",,https://www.utah.gov/pmn/sitemap/notice/835343.html,,,,,,,,132
+133,"TAG SLC, LLC",Salt Lake,"135-163 W Goltz Ave / 1036 S Jefferson St, Salt Lake City [S3 agenda applicant; parcel_url = agenda notice]",,https://www.utah.gov/pmn/sitemap/notice/828777.html,,,,,,,,133
+134,"PGM JORDAN BLUFFS, LLC",Salt Lake,"795 W Ivy Dr, Midvale (View 78 Apartments) [S3 agenda applicant; parcel_url = agenda notice]",,https://www.utah.gov/pmn/sitemap/notice/1037615.html,,,,,,,,134
+135,LAKESIDE DEVELOPMENT PARTNERS LLC,Davis,"325-375 S State St, Clearfield (Lakeside Apartments) [S3 agenda applicant; parcel_url = agenda notice]",,https://www.utah.gov/pmn/sitemap/notice/931933.html,,,,,,,,135
+136,"RIVERDALE CENTER NORTH, LLC",Weber,"4086 S 300 W, Riverdale (Riverdale Townhomes apartments) [S3 agenda applicant; parcel_url = agenda notice]",,https://www.utah.gov/pmn/sitemap/notice/810805.html,,,,,,,,136
+137,"OZ AF EAST, LLC",Utah,"High Pointe Apartments, American Fork [S3 agenda applicant; parcel_url = agenda notice]",,https://www.utah.gov/pmn/sitemap/notice/1086791.html,,,,,,,,137
+138,"PARALLEL ACQUISITIONS, LLC",Salt Lake,"2354 S State St, South Salt Lake [S3 agenda applicant; parcel_url = agenda notice]",,https://www.utah.gov/pmn/sitemap/notice/868231.html,,,,,,,,138
+139,"ALTA TERRA REAL ESTATE, LLC",Salt Lake,"675 E 500 S, Salt Lake City (Trolley North) [S3 agenda applicant; parcel_url = agenda notice]",,https://www.utah.gov/pmn/sitemap/notice/816879.html,,,,,,,,139
+140,144 SOUTH APARTMENTS LLC,Salt Lake,"144 S 500 E, Salt Lake City [S3 agenda applicant; parcel_url = agenda notice]",,https://www.utah.gov/pmn/sitemap/notice/912393.html,,,,,,,,140
+141,"RAVEN ONE, LLC",Salt Lake,"265 E 100 S, Salt Lake City (Silverado Development petitioner) [S3 agenda applicant; parcel_url = agenda notice]",,https://www.utah.gov/pmn/sitemap/notice/1029163.html,,,,,,,,141

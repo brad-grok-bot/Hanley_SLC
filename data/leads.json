@@ -24,14 +24,6 @@
   "last_checked": "2026-12-04"
  },
  {
-  "firm_name": "Wright Development Group",
-  "where": "https://buildingsaltlake.com/former-mobile-home-park-in-riverdale-now-slated-to-become-car-dealership/",
-  "found_by": "S1",
-  "reason": "Unconfirmed",
-  "notes": "Planned 152-unit Riverdale project never built; check other Utah MF holdings.",
-  "last_checked": "2026-12-04"
- },
- {
   "firm_name": "Sapa Investment Group",
   "where": "https://buildingsaltlake.com/residential-and-commercial-adaptive-reuse-project-on-900-south-gets-green-light-from-planning-commission/",
   "found_by": "S1",
@@ -188,7 +180,7 @@
   "where": "https://buildingsaltlake.com/owners-of-snowbird-look-to-rezone-downtown-property-for-new-high-rise/",
   "found_by": "S1",
   "reason": "Unconfirmed",
-  "notes": "Snowbird owner; Raven One LLC high-rise residential proposal 265 E 100 S with Silverado Management.",
+  "notes": "Snowbird owner; Raven One LLC high-rise residential proposal 265 E 100 S with Silverado Management. | v1.c S3: Silverado Development LLC petitioner for Raven One LLC rezone MU-8 -> D-1, 265 E 100 S SLC (2025-26) - https://www.utah.gov/pmn/sitemap/notice/1029163.html; https://www.utah.gov/pmn/sitemap/notice/1052491.html",
   "last_checked": "2026-12-04"
  },
  {
@@ -197,14 +189,6 @@
   "found_by": "S1",
   "reason": "Unconfirmed",
   "notes": "Owner of 343-unit Hardware District residential building (2022 plan). HQ unknown.",
-  "last_checked": "2026-12-04"
- },
- {
-  "firm_name": "Overland Development Corporation",
-  "where": "https://buildingsaltlake.com/builders-pitch-new-mid-rise-apartment-project-for-central-city/",
-  "found_by": "S1",
-  "reason": "Unconfirmed",
-  "notes": "Overland On Third 246 units proposal (2023).",
   "last_checked": "2026-12-04"
  },
  {
@@ -564,7 +548,7 @@
   "where": "https://www.redsign.com/blog/valley-grove-pleasant-grove-1-2b-transformation",
   "found_by": "S2",
   "reason": "Unconfirmed",
-  "notes": "Valley Grove (Pleasant Grove) mixed-use approved for up to 1,155 residential units; residential partner/owner not confirmed. Search snippet only.",
+  "notes": "Valley Grove (Pleasant Grove) mixed-use approved for up to 1,155 residential units; residential partner/owner not confirmed. Search snippet only. | v1.c S3: Valley Grove apartment applicant is Mountain States Property Management (Tier 3 SLC-100), not St. John; keep as land seller.",
   "last_checked": "2026-12-04"
  },
  {
@@ -589,14 +573,6 @@
   "found_by": "S1",
   "reason": "Out: below Tier 3 bar (single Utah asset)",
   "notes": "Was SLC-015 Tier 3. Chicago-based; owns The Worthington 359 units SLC. Re-promote if a 2nd Utah MF asset or a local office is found.",
-  "last_checked": "2026-12-04"
- },
- {
-  "firm_name": "Lake Union Partners",
-  "where": "https://buildingsaltlake.com/dont-blink-or-youll-miss-the-granary-come-to-life/",
-  "found_by": "S1",
-  "reason": "Out: below Tier 3 bar (single Utah asset)",
-  "notes": "Was SLC-016 Tier 3. Seattle-based; The Journeyman 184 units (Granary). Check for SLC office. Re-promote if a 2nd Utah MF asset or a local office is found.",
   "last_checked": "2026-12-04"
  },
  {
@@ -1304,14 +1280,6 @@
   "last_checked": "2026-12-04"
  },
  {
-  "firm_name": "Edge Homes",
-  "where": "https://boardwalkai.com/development/utah/salt-lake/",
-  "found_by": "S5",
-  "reason": "Unconfirmed",
-  "notes": "Homebuilder; 316-unit Taylorsville residential seeking approval (rental vs for-sale unknown). Own-knowledge candidate.",
-  "last_checked": "2026-12-04"
- },
- {
   "firm_name": "High Return Real Estate",
   "where": "https://highreturnrealestate.com/",
   "found_by": "S5",
@@ -1766,6 +1734,174 @@
   "found_by": "S9",
   "reason": "Could not identify",
   "notes": "Untraced: Delaware LSA I (Vineyard 355 N Mill Rd, $94M; mail 4544 Holladay Blvd), SK5-Wolverine Crossing (Orem $93M; mail Layton), Lindsay Land & Livestock + CP Provo (2 Provo assets; Colorado Springs), Parkway Lofts (Orem $76M; mail 2319 S Foothill Dr SLC), Villas at Aspen Meadows (AF, 2 parcels; mail Traverse Mtn Blvd Lehi), Rollermills Apartments (Lehi $70M; mail Draper), Rivulet Apartment Holdings (AF; Logan), Traverse Mountain Commercial Venture (Lehi; Idaho Falls - Ball Ventures?), Glenwood Owner (Provo; LA), MR Phase I SPV (Provo; Farmington), MK III Holdings (Orem; Reno), Timpanogos Towers (Provo; Jackson WY), Boulevard ICG (Orem; Seattle), American Fork Investors (5 parcels; Newport Beach), Ridgeline Park Plaza I-II (Spanish Fork). Davis: Syracuse 1699 W 1700 S ($45M), Clearfield 444 S State (mail 338 E South Temple SLC), Clearfield Main St (Beverly Hills owners).",
+  "last_checked": "2026-12-04"
+ },
+ {
+  "firm_name": "TAG SLC, LLC",
+  "where": "https://www.utah.gov/pmn/sitemap/notice/819823.html; https://www.utah.gov/pmn/sitemap/notice/820727.html",
+  "found_by": "S3",
+  "reason": "Unconfirmed",
+  "notes": "Ballpark Station rezones (135-163 W Goltz Ave, 1036 S Jefferson) to R-MU and Sawtooth TAG mixed-use (16 S 800 W), SLC 2023-24. Sponsor brand unknown. Source: Utah PMN agenda search (v1.c).",
+  "last_checked": "2026-12-04"
+ },
+ {
+  "firm_name": "Liberty Ballpark Owner, LLC",
+  "where": "https://www.utah.gov/pmn/sitemap/notice/828893.html; https://www.utah.gov/pmn/sitemap/notice/835343.html",
+  "found_by": "S3",
+  "reason": "Unconfirmed",
+  "notes": "Owner of Ballpark Apartments, 115 units, 1365 S Jefferson St SLC (2023). Sponsor not traced; candidate for entity search. Source: Utah PMN agenda search (v1.c).",
+  "last_checked": "2026-12-04"
+ },
+ {
+  "firm_name": "Lakeside Development Partners LLC",
+  "where": "https://www.utah.gov/pmn/sitemap/notice/931933.html",
+  "found_by": "S3",
+  "reason": "Unconfirmed",
+  "notes": "Lakeside Apartments mixed-use DA, 325-375 S State St, Clearfield (2024). Sponsor not traced (Lakeside Square client per 2021 plans: Cowley Real Estate Partners, snippet). Source: Utah PMN agenda search (v1.c).",
+  "last_checked": "2026-12-04"
+ },
+ {
+  "firm_name": "Neighborly Ventures",
+  "where": "https://www.utah.gov/pmn/sitemap/notice/878093.html; https://www.utah.gov/pmn/sitemap/notice/878907.html",
+  "found_by": "S3",
+  "reason": "Unconfirmed",
+  "notes": "The Kelton Apartments, ~240 units, 1000 W 300 S American Fork (public improvements accepted Dec 2023). HQ unknown. Source: Utah PMN agenda search (v1.c).",
+  "last_checked": "2026-12-04"
+ },
+ {
+  "firm_name": "DHI Communities (D.R. Horton rental arm)",
+  "where": "https://www.utah.gov/pmn/sitemap/notice/905883.html",
+  "found_by": "S3",
+  "reason": "Unconfirmed",
+  "notes": "Ascend at Skye concept plan, 302 apartment units, Lehi (2024). National BTR/MF arm of D.R. Horton (TX); single Utah asset found -> below Tier 3 bar. Source: Utah PMN agenda search (v1.c).",
+  "last_checked": "2026-12-04"
+ },
+ {
+  "firm_name": "McConkie Multifamily (Waters Edge Apartments LLC)",
+  "where": "https://www.utah.gov/pmn/sitemap/notice/1077871.html; https://www.utah.gov/pmn/sitemap/notice/815339.html",
+  "found_by": "S3",
+  "reason": "Unconfirmed",
+  "notes": "Apartments at 5083 Harrison Blvd, South Ogden; 2023 MDA expired, new MDA with Waters Edge Apartments LLC (Ord. 26-04, 2026). Single project, unbuilt. Source: Utah PMN agenda search (v1.c).",
+  "last_checked": "2026-12-04"
+ },
+ {
+  "firm_name": "Altus Development",
+  "where": "https://www.utah.gov/pmn/sitemap/notice/815353.html; https://www.utah.gov/pmn/sitemap/notice/821361.html",
+  "found_by": "S3",
+  "reason": "Unconfirmed",
+  "notes": "Woodland Commons, 20 rowhouse MF units, 2435 S 500 E SLC (2023). Small. Source: Utah PMN agenda search (v1.c).",
+  "last_checked": "2026-12-04"
+ },
+ {
+  "firm_name": "Forza Development",
+  "where": "https://www.utah.gov/pmn/sitemap/notice/969465.html",
+  "found_by": "S3",
+  "reason": "Unconfirmed",
+  "notes": "Riverside Flats apartments, 667 W 4400 S Riverdale (2025 plat extension) - same site as Wright Development Group. Source: Utah PMN agenda search (v1.c).",
+  "last_checked": "2026-12-04"
+ },
+ {
+  "firm_name": "L.H. Perry Investments LLC",
+  "where": "https://www.utah.gov/pmn/sitemap/notice/1006395.html; https://www.utah.gov/pmn/sitemap/notice/1007775.html",
+  "found_by": "S3",
+  "reason": "Unconfirmed",
+  "notes": "Centrum Apartments, 14676 S Porter Rockwell Blvd, Bluffdale: +5th story/+66 units (2025). Holdings/HQ unknown. Source: Utah PMN agenda search (v1.c).",
+  "last_checked": "2026-12-04"
+ },
+ {
+  "firm_name": "RD Management",
+  "where": "https://www.utah.gov/pmn/sitemap/notice/835945.html; https://www.utah.gov/pmn/sitemap/notice/840997.html",
+  "found_by": "S3",
+  "reason": "Unconfirmed",
+  "notes": "\"Property owner and management company\" for 9th East mixed-use MF, 400 S / 900 E SLC (2023). Possibly NY-based RD Management (retail) - unconfirmed. Source: Utah PMN agenda search (v1.c).",
+  "last_checked": "2026-12-04"
+ },
+ {
+  "firm_name": "Castle Creek Homes",
+  "where": "https://www.utah.gov/pmn/sitemap/notice/841869.html",
+  "found_by": "S3",
+  "reason": "Unconfirmed",
+  "notes": "Everly Apartments final site plan, 1180 Park Lane, Farmington (2023). Homebuilder; rental hold unknown. Source: Utah PMN agenda search (v1.c).",
+  "last_checked": "2026-12-04"
+ },
+ {
+  "firm_name": "AE Urbia",
+  "where": "https://www.utah.gov/pmn/sitemap/notice/855345.html; https://www.utah.gov/pmn/sitemap/notice/991531.html",
+  "found_by": "S3",
+  "reason": "Unconfirmed",
+  "notes": "1518 Main Street Apartments, 245 units, 1518-1546 S Main SLC (2023, 2025). Sponsor role vs. design firm unclear. Source: Utah PMN agenda search (v1.c).",
+  "last_checked": "2026-12-04"
+ },
+ {
+  "firm_name": "Sixth South Residential (161 W 600 S tower)",
+  "where": "https://www.utah.gov/pmn/sitemap/notice/805591.html; https://www.utah.gov/pmn/sitemap/notice/808119.html",
+  "found_by": "S3",
+  "reason": "Unconfirmed",
+  "notes": "334-unit, ~380 ft tower, Red Lion block master plan, SLC (2023). Developer not named in agendas. Source: Utah PMN agenda search (v1.c).",
+  "last_checked": "2026-12-04"
+ },
+ {
+  "firm_name": "Riverdale Center North, LLC",
+  "where": "https://www.utah.gov/pmn/sitemap/notice/810805.html; https://www.utah.gov/pmn/sitemap/notice/825778.html",
+  "found_by": "S3",
+  "reason": "Unconfirmed",
+  "notes": "Riverdale Townhomes apartments final site plan, 4086 S 300 W Riverdale (2023). Sponsor not traced. Source: Utah PMN agenda search (v1.c).",
+  "last_checked": "2026-12-04"
+ },
+ {
+  "firm_name": "Miller General Contractors LLC",
+  "where": "https://www.utah.gov/pmn/sitemap/notice/805897.html",
+  "found_by": "S3",
+  "reason": "Unconfirmed",
+  "notes": "Rezone to DT1 for new apartment building, 466 S 100 W Provo (2023). Contractor-developer; single project. Source: Utah PMN agenda search (v1.c).",
+  "last_checked": "2026-12-04"
+ },
+ {
+  "firm_name": "PGM Jordan Bluffs, LLC",
+  "where": "https://www.utah.gov/pmn/sitemap/notice/1037615.html",
+  "found_by": "S3",
+  "reason": "Unconfirmed",
+  "notes": "Development agreement for View 78 Apartments Phases 1-2, 795 W Ivy Dr, Midvale (Nov 2025). Sponsor not traced. Source: Utah PMN agenda search (v1.c).",
+  "last_checked": "2026-12-04"
+ },
+ {
+  "firm_name": "Patriot Services Group (Pax Station Apartments LLC)",
+  "where": "https://www.utah.gov/pmn/sitemap/notice/1027553.html; https://www.utah.gov/pmn/sitemap/notice/1027919.html",
+  "found_by": "S3",
+  "reason": "Unconfirmed",
+  "notes": "Florida 501(c)(3) sole member of Pax Station Apartments LLC, 272-unit MF at 203 W Paxton Ave SLC, PFA bond financing (2025). Nonprofit bond-owner model -> Adjacent if confirmed. Source: Utah PMN agenda search (v1.c).",
+  "last_checked": "2026-12-04"
+ },
+ {
+  "firm_name": "OZ AF East, LLC",
+  "where": "https://www.utah.gov/pmn/sitemap/notice/1086791.html",
+  "found_by": "S3",
+  "reason": "Unconfirmed",
+  "notes": "High Pointe Apartments public ROW reimbursement, American Fork (2026). Opportunity-zone entity; sponsor not traced. Source: Utah PMN agenda search (v1.c).",
+  "last_checked": "2026-12-04"
+ },
+ {
+  "firm_name": "Parallel Acquisitions, LLC",
+  "where": "https://www.utah.gov/pmn/sitemap/notice/868231.html",
+  "found_by": "S3",
+  "reason": "Unconfirmed",
+  "notes": "Multi-family building plat, 2354 S State St, South Salt Lake (2023). Sponsor not traced. Source: Utah PMN agenda search (v1.c).",
+  "last_checked": "2026-12-04"
+ },
+ {
+  "firm_name": "Alta Terra Real Estate, LLC",
+  "where": "https://www.utah.gov/pmn/sitemap/notice/801875.html; https://www.utah.gov/pmn/sitemap/notice/816879.html",
+  "found_by": "S3",
+  "reason": "Unconfirmed",
+  "notes": "Trolley North 8-story new construction, 675 E 500 S SLC (2023). Sponsor not traced. Source: Utah PMN agenda search (v1.c).",
+  "last_checked": "2026-12-04"
+ },
+ {
+  "firm_name": "144 South Apartments LLC",
+  "where": "https://www.utah.gov/pmn/sitemap/notice/912393.html",
+  "found_by": "S3",
+  "reason": "Unconfirmed",
+  "notes": "144 S 500 E apartments PD modifications, SLC (2024). Sponsor not traced. Source: Utah PMN agenda search (v1.c).",
   "last_checked": "2026-12-04"
  }
 ]

@@ -19,3 +19,16 @@ Ordered by expected value per hour. Each step names the method and the permissio
 3. Step 4.
 4. Decide on step 7.
 5. Run v1.b, then lock the playbook.
+
+## Status (2026-12-04, end of v1.c step 3)
+
+| # | Status | Result |
+|---|---|---|
+| 1 | Done | Headless People pass: 71 firms rendered, +6 people (most firms publish no AM title). |
+| 2 | **Waiting on Hanley** | Entity trace in Chrome / by hand. Queue: `handoff/entity_trace_queue.csv` (141 rows; rows 132–141 are agenda applicant LLCs). |
+| 3 | Done (SL, Utah, Davis); Weber blocked (interactive) | Utah County mailing-address method tied several LLCs to known sponsors. |
+| 4 | Open | Leads triage (238 rows). |
+| 5 | Done | 32 of 66 Partial rows upgraded; 34 Partial remain where the firm site doesn't show HQ. |
+| 6 | Done | PMN agenda search 2023–26: Overland Group, Wright Development Group, The Flagship Companies (Tier 1); Lake Union back to Tier 3; Edge Homes Adjacent; 21 leads. |
+| 7 | Open | Policy decision on blocked trade press. |
+| 8 | Open | v1.b CRM comparison. |

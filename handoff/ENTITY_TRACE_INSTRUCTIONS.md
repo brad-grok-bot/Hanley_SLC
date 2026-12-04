@@ -2,7 +2,7 @@
 
 **Why this exists.** The Utah Division of Corporations entity search (businessregistration.utah.gov) puts a Cloudflare bot check in front of the headless browser in the cloud sandbox. We treat that as a block. The step therefore runs in a real browser: Claude in Chrome on Hanley's machine, or Hanley by hand.
 
-**Input:** `handoff/entity_trace_queue.csv`. It holds the owner LLCs of large apartment parcels in Salt Lake and Utah counties, plus representative issuers from the untraced Form D clusters. Rows are sorted by property value, highest first.
+**Input:** `handoff/entity_trace_queue.csv`. It holds the owner LLCs of large apartment parcels in Salt Lake and Utah counties, plus representative issuers from the untraced Form D clusters. Rows are sorted by property value, highest first. Rows 132–141 (added in v1.c) are applicant LLCs from planning agendas: there `parcel_url` links the agenda notice, not a parcel.
 
 **Goal:** for each LLC, find the firm (sponsor) behind it. Work in priority order; the top ~40 rows carry most of the value.
 

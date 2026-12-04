@@ -81,7 +81,7 @@ New firms per channel, by the channel that found each firm first:
 | S6 associations (RHA board, Ivory-Boyer board) | 3 | Board HTML hides firm names in modals: parse the raw HTML. |
 | S7 hiring signals | 1 | Low discovery, high qualification value (who is hiring AMs now). |
 | S8 EDGAR FTS 10-Ks (city + "apartment") | 0 new, 2 re-promotions | Use it to count REIT assets per market. |
-| S3 planning agendas (sample in v1.a; full PMN agenda search in v1.c, see 4a) | 0 in v1.a | v1.c result: see Run Log. Mainly a recall check on developers. |
+| S3 planning agendas (v1.a sample; v1.c full PMN agenda search, see 4a) | 0 in v1.a; v1.c: 3 Tier 1 + 1 Tier 3 re-promotion + 1 Adjacent, 21 leads | Strong for **developers and merchant builders** (applicants named in agendas) and for confirming known firms (~30 named). Weak for pure owners/syndicators. Run it after S1/S2 as a developer sweep; about 1 hour in the background. |
 | S10 bio and JV snowball | 0 | Past employers are mostly national firms and banks. Keep it cheap. |
 
 Saturation pattern: search sweeps produced roughly 1 new firm per 3–5 queries for a long time, then stopped. Budget about 40 sweep queries.
