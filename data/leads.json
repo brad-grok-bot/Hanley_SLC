@@ -120,14 +120,6 @@
   "last_checked": "2026-12-04"
  },
  {
-  "firm_name": "Abstract Development Group",
-  "where": "https://buildingsaltlake.com/salt-lake-city-approves-7-million-in-loans-for-housing-retail-in-ballpark-liberty-wells/",
-  "found_by": "S1",
-  "reason": "Unconfirmed",
-  "notes": "Ballpark mixed-use with CRA loan.",
-  "last_checked": "2026-12-04"
- },
- {
   "firm_name": "BlueLine Development",
   "where": "https://buildingsaltlake.com/slc-doles-out-8-1m-to-help-fund-nearly-600-affordable-units/",
   "found_by": "S1",
@@ -168,27 +160,11 @@
   "last_checked": "2026-12-04"
  },
  {
-  "firm_name": "Rockworth Companies",
-  "where": "https://buildingsaltlake.com/murrays-new-zoning-leads-to-plans-for-new-housing-and-mixed-use/",
-  "found_by": "S1",
-  "reason": "Unconfirmed",
-  "notes": "Murray land owner; 140-unit plan.",
-  "last_checked": "2026-12-04"
- },
- {
-  "firm_name": "Timberlane Partners",
-  "where": "https://buildingsaltlake.com/strong-winds-turn-worthington-tower-into-the-worlds-tallest-whistle/",
-  "found_by": "S1",
-  "reason": "Unconfirmed",
-  "notes": "Named with Convexity/High Boy re Worthington; role unclear.",
-  "last_checked": "2026-12-04"
- },
- {
   "firm_name": "Castlewood Development",
-  "where": "https://buildingsaltlake.com/townhomes-pitched-for-former-site-of-lds-wells-ward-in-liberty-wells/",
-  "found_by": "S1",
+  "where": "https://buildingsaltlake.com/townhomes-pitched-for-former-site-of-lds-wells-ward-in-liberty-wells/; https://rebusinessonline.com/ipa-negotiates-sale-of-138-unit-via-apartment-building-in-south-salt-lake-utah/",
+  "found_by": "S1; S2",
   "reason": "Unconfirmed",
-  "notes": "Townhome project; rental vs for-sale unclear.",
+  "notes": "Co-seller (with Mountain Capital Partners/Dekel Capital) of ViA 138 units; current holdings/HQ unknown.",
   "last_checked": "2026-12-04"
  },
  {
@@ -205,14 +181,6 @@
   "found_by": "S1",
   "reason": "Unconfirmed",
   "notes": "Idaho Falls; partner on Utopia 187 units.",
-  "last_checked": "2026-12-04"
- },
- {
-  "firm_name": "Eight Bay Advisors",
-  "where": "https://buildingsaltlake.com/sugar-alley-suffers-massive-overnight-fire-it-sought-to-extend-sugar-house-retail-and-housing-space/",
-  "found_by": "S1",
-  "reason": "Unconfirmed",
-  "notes": "Lender on Sugar Alley ($60.3M); local office unknown (Adjacent if found).",
   "last_checked": "2026-12-04"
  },
  {
@@ -261,14 +229,6 @@
   "found_by": "S1",
   "reason": "Unconfirmed",
   "notes": "Owner (Clayton Damnrom) of former Gateway Inn site, 260 units; likely same project as Argyll Gateway Living.",
-  "last_checked": "2026-12-04"
- },
- {
-  "firm_name": "Magna Investment and Development",
-  "where": "https://buildingsaltlake.com/federal-judge-says-sandys-rejection-of-196-unit-mixed-use-project-was-illegal/",
-  "found_by": "S1",
-  "reason": "Unconfirmed",
-  "notes": "196-unit Sandy project; pipeline only.",
   "last_checked": "2026-12-04"
  },
  {
@@ -360,14 +320,6 @@
   "last_checked": "2026-12-04"
  },
  {
-  "firm_name": "Wood Partners",
-  "where": "https://buildingsaltlake.com/in-pictures-downtown-construction-update-see-the-latest-from-the-air-and-the-street/",
-  "found_by": "S1",
-  "reason": "Unconfirmed",
-  "notes": "Developed Gateway 505 (277 units) then sold; check current Utah activity/office.",
-  "last_checked": "2026-12-04"
- },
- {
   "firm_name": "Stack Real Estate",
   "where": "https://buildingsaltlake.com/here-are-the-big-changes-proposed-for-all-new-buildings-in-the-greater-downtown-area/",
   "found_by": "S1",
@@ -405,6 +357,270 @@
   "found_by": "S1",
   "reason": "Unconfirmed",
   "notes": "Partner in Industry SLC/Makers Line (office + garage, defaulted loan).",
+  "last_checked": "2026-12-04"
+ },
+ {
+  "firm_name": "Mountain Capital Partners",
+  "where": "https://rebusinessonline.com/ipa-negotiates-sale-of-138-unit-via-apartment-building-in-south-salt-lake-utah/; https://rebusinessonline.com/?p=264370",
+  "found_by": "S2",
+  "reason": "Unconfirmed",
+  "notes": "With Dekel Capital, sold Alloy at Geneva (324u Vineyard) and ViA (138u SSL); developer-sellers; HQ and remaining holdings unknown.",
+  "last_checked": "2026-12-04"
+ },
+ {
+  "firm_name": "Colrich",
+  "where": "https://rebusinessonline.com/colrich-sells-96-unit-mountain-view-multifamily-property-near-salt-lake-city-to-clear-capital/; https://www.connectcre.com/?p=448321",
+  "found_by": "S2",
+  "reason": "Unconfirmed",
+  "notes": "Seller of 96-unit Mountain View WVC (2021). Remaining Utah MF not confirmed.",
+  "last_checked": "2026-12-04"
+ },
+ {
+  "firm_name": "Investor Capital Group",
+  "where": "https://rebusinessonline.com/investor-capital-group-divests-of-288-unit-the-falls-at-canyon-rim-apartments-in-ogden-utah/",
+  "found_by": "S2",
+  "reason": "Unconfirmed",
+  "notes": "Sold Falls at Canyon Rim 288 units 2024; remaining Utah holdings unknown.",
+  "last_checked": "2026-12-04"
+ },
+ {
+  "firm_name": "Buchanan Street Partners",
+  "where": "https://rebusinessonline.com/buchanan-street-partners-sells-incline-at-anthem-active-adult-community-in-herriman-utah/",
+  "found_by": "S2",
+  "reason": "Unconfirmed",
+  "notes": "Sold 298-unit 55+ Incline at Anthem Herriman (2021).",
+  "last_checked": "2026-12-04"
+ },
+ {
+  "firm_name": "Ridan",
+  "where": "https://rebusinessonline.com/buchanan-street-partners-sells-incline-at-anthem-active-adult-community-in-herriman-utah/",
+  "found_by": "S2",
+  "reason": "Could not identify",
+  "notes": "Bought 298-unit 55+ community Herriman; identify firm.",
+  "last_checked": "2026-12-04"
+ },
+ {
+  "firm_name": "Canterbury Partners",
+  "where": "https://rebusinessonline.com/canterbury-partners-completes-affordable-seniors-housing-community-in-ogden-utah/",
+  "found_by": "S2",
+  "reason": "Unconfirmed",
+  "notes": "Developer Senior Living on Washington (Ogden affordable seniors). HQ unknown.",
+  "last_checked": "2026-12-04"
+ },
+ {
+  "firm_name": "Walton Street Capital",
+  "where": "https://rebusinessonline.com/watt-investment-partners-walton-street-capital-sell-252-unit-harvest-apartments-in-salt-lake-city/",
+  "found_by": "S2",
+  "reason": "Unconfirmed",
+  "notes": "Chicago; sold Harvest 2022; no remaining Utah MF confirmed.",
+  "last_checked": "2026-12-04"
+ },
+ {
+  "firm_name": "Nella Invest",
+  "where": "https://rebusinessonline.com/nella-invest-brinkman-real-estate-buy-onyx-apartments-in-midvale-utah/",
+  "found_by": "S2",
+  "reason": "Unconfirmed",
+  "notes": "Co-buyer Onyx 48 units Midvale with Brinkman.",
+  "last_checked": "2026-12-04"
+ },
+ {
+  "firm_name": "Tablerock Capital",
+  "where": "https://rebusinessonline.com/tablerock-capital-sells-96-unit-meridian-heights-multifamily-property-in-sandy-utah/",
+  "found_by": "S2",
+  "reason": "Unconfirmed",
+  "notes": "Sold Meridian Heights 96 units Sandy 2024.",
+  "last_checked": "2026-12-04"
+ },
+ {
+  "firm_name": "Benedict Canyon Equities",
+  "where": "https://rebusinessonline.com/peak-capital-partners-acquires-96-unit-park-station-apartments-in-midvale-utah/",
+  "found_by": "S2",
+  "reason": "Unconfirmed",
+  "notes": "Sold Park Station 96 units Midvale 2023.",
+  "last_checked": "2026-12-04"
+ },
+ {
+  "firm_name": "Cirrus Group",
+  "where": "https://rebusinessonline.com/gelt-venture-partners-buys-142-unit-apartment-community-in-american-fork-utah/",
+  "found_by": "S2",
+  "reason": "Unconfirmed",
+  "notes": "JV seller of Alvera at the Meadows (American Fork).",
+  "last_checked": "2026-12-04"
+ },
+ {
+  "firm_name": "CRG",
+  "where": "https://rebusinessonline.com/crg-cole-west-break-ground-on-693-bed-student-housing-property-near-the-university-of-utah/",
+  "found_by": "S2",
+  "reason": "Unconfirmed",
+  "notes": "St. Louis; Chapter SLC student housing (Adjacent if added).",
+  "last_checked": "2026-12-04"
+ },
+ {
+  "firm_name": "1031 Crowdfunding",
+  "where": "https://rebusinessonline.com/1031-crowdfunding-buys-178-unit-seniors-housing-portfolio-in-utah/",
+  "found_by": "S2",
+  "reason": "Out: no multifamily",
+  "notes": "Assisted living/memory care (Lindon) - healthcare senior, not MF.",
+  "last_checked": "2026-12-04"
+ },
+ {
+  "firm_name": "Starwood / New York Life / PGIM / PCCP / Square Mile / Dwight Capital / KeyBank / Safehold (debt providers)",
+  "where": "https://rebusinessonline.com/",
+  "found_by": "S2",
+  "reason": "Unconfirmed",
+  "notes": "Lenders on Utah deals with no Utah office found; Adjacent only if a local office is found.",
+  "last_checked": "2026-12-04"
+ },
+ {
+  "firm_name": "Lehi Tech apartments borrower (Bryan R. Wrigley, principal)",
+  "where": "https://www.greystone.com/news/greystone-provides-62-7-million-in-fannie-mae-dus-financing-for-multifamily-property-in-salt-lake-city-utah",
+  "found_by": "S2",
+  "reason": "Could not identify",
+  "notes": "330-unit Lehi Tech mid-rise, $62.7M Fannie refi 2022; principal named, firm not.",
+  "last_checked": "2026-12-04"
+ },
+ {
+  "firm_name": "Altair at Riverwalk borrower",
+  "where": "https://www.northmarq.com/transactions/altair-riverwalk-bridge-loan-debt-equity-2025-03",
+  "found_by": "S2",
+  "reason": "Could not identify",
+  "notes": "378 units West Haven; borrower unnamed; Sundance Bay mezz lender.",
+  "last_checked": "2026-12-04"
+ },
+ {
+  "firm_name": "Colony Partners",
+  "where": "https://www.connectcre.com/?p=448321",
+  "found_by": "S2",
+  "reason": "Unconfirmed",
+  "notes": "Developer/seller of Sage Gate at Haynes Landing WVC (snippet only).",
+  "last_checked": "2026-12-04"
+ },
+ {
+  "firm_name": "Wadsworth Multifamily",
+  "where": "https://www.utahbusiness.com/press-releases/2021/07/14/db-capital-acquisition",
+  "found_by": "S2",
+  "reason": "Out: broker",
+  "notes": "Jason Wadsworth, apartment broker.",
+  "last_checked": "2026-12-04"
+ },
+ {
+  "firm_name": "29th Street Capital",
+  "where": "https://rebusinessonline.com/29th-street-capital-acquires-43-unit-multifamily-property-in-layton-utah/",
+  "found_by": "S2",
+  "reason": "Unconfirmed",
+  "notes": "Bought Twin Trees 43u Layton then sold to DB Capital; no remaining Utah MF confirmed.",
+  "last_checked": "2026-12-04"
+ },
+ {
+  "firm_name": "Security National Real Estate",
+  "where": "https://www.multihousingnews.com/post/top-10-largest-deals-in-salt-lake-city/; https://www.securitynational.com/",
+  "found_by": "S2; S1",
+  "reason": "Unconfirmed",
+  "notes": "SLC HQ; site 403. Confirm MF holdings in Phase 2.",
+  "last_checked": "2026-12-04"
+ },
+ {
+  "firm_name": "Jackson Square Partners",
+  "where": "https://www.multihousingnews.com/truamerica-acquires-greater-salt-lake-city-multifamily-portfolio-for-102m/",
+  "found_by": "S2",
+  "reason": "Unconfirmed",
+  "notes": "SF; sold Southwillow/Somerset Village to TruAmerica (snippet).",
+  "last_checked": "2026-12-04"
+ },
+ {
+  "firm_name": "KBS",
+  "where": "https://rebusinessonline.com/kbs-development-completes-sells-453-unit-hardware-apartments-in-salt-lake-city/",
+  "found_by": "S1",
+  "reason": "Unconfirmed",
+  "notes": "Developed and sold 453-unit Hardware Apartments; sold Salt Lake Hardware Building 2026. No remaining Utah MF confirmed.",
+  "last_checked": "2026-12-04"
+ },
+ {
+  "firm_name": "The Korda Group",
+  "where": "https://www.connectcre.com/stories/utah-multifamily-asset-sells-53m/",
+  "found_by": "S1",
+  "reason": "Unconfirmed",
+  "notes": "Snippet: bought Lex 204 units Tooele ($53.9M) from Zenith Partners. Tooele is edge-of-scope; source blocked.",
+  "last_checked": "2026-12-04"
+ },
+ {
+  "firm_name": "Garn Development",
+  "where": "https://www.jacobsenconstruction.com/newsroom/utah-ccim-honors-the-west-quarter-phase-1-as-the-project-of-the-year",
+  "found_by": "S1",
+  "reason": "Unconfirmed",
+  "notes": "Co-developer of West Quarter with Ritchie Group (snippet); confirm residential role.",
+  "last_checked": "2026-12-04"
+ },
+ {
+  "firm_name": "Keyrenter Property Management",
+  "where": "https://www.franchising.com/news/20200813_keyrenter_property_management_named_to_prestigious_inc_5000_list.html",
+  "found_by": "S1",
+  "reason": "Out: no multifamily",
+  "notes": "Midvale SFR property management franchise.",
+  "last_checked": "2026-12-04"
+ },
+ {
+  "firm_name": "Dakota Pacific Real Estate",
+  "where": "https://www.parkrecord.com/2024/11/01/dakota-pacific-outlines-development-plans-ahead-of-public-hearing/",
+  "found_by": "S1",
+  "reason": "Unconfirmed",
+  "notes": "Master developer of Kimball Junction Tech Center mixed-use (proposed housing incl. affordable). HQ and owned MF not confirmed.",
+  "last_checked": "2026-12-04"
+ },
+ {
+  "firm_name": "Singerman Real Estate",
+  "where": "https://www.parkrecord.com/2026/04/03/developers-hope-to-build-more-than-200-affordable-housing-units-as-part-of-junction-commons-redevelopment/",
+  "found_by": "S1",
+  "reason": "Unconfirmed",
+  "notes": "Chicago-based; Junction Commons (Kimball Jct) redevelopment proposes 200+ affordable units. No owned Utah MF confirmed.",
+  "last_checked": "2026-12-04"
+ },
+ {
+  "firm_name": "Columbus Pacific Development",
+  "where": "https://www.parkrecord.com/2026/07/16/crossroads-at-silver-creek-proposal-moves-to-summit-county-council-for-approval/",
+  "found_by": "S1",
+  "reason": "Unconfirmed",
+  "notes": "Crossroads at Silver Creek proposal (Summit County). Proposed only.",
+  "last_checked": "2026-12-04"
+ },
+ {
+  "firm_name": "Security Properties",
+  "where": "https://www.parkrecord.com/2023/05/02/affordable-apartment-complex-could-be-revitalized-as-part-of-2-million-project/",
+  "found_by": "S1",
+  "reason": "Unconfirmed",
+  "notes": "Seattle-based; sold Park City affordable complex 2023. Other Utah holdings unknown.",
+  "last_checked": "2026-12-04"
+ },
+ {
+  "firm_name": "St. John Properties",
+  "where": "https://www.redsign.com/blog/valley-grove-pleasant-grove-1-2b-transformation",
+  "found_by": "S2",
+  "reason": "Unconfirmed",
+  "notes": "Valley Grove (Pleasant Grove) mixed-use approved for up to 1,155 residential units; residential partner/owner not confirmed. Search snippet only.",
+  "last_checked": "2026-12-04"
+ },
+ {
+  "firm_name": "Housing Connect",
+  "where": "https://housingconnect.org/",
+  "found_by": "S1",
+  "reason": "Unconfirmed",
+  "notes": "Salt Lake County housing authority; site returned 403. Confirm in Phase 2.",
+  "last_checked": "2026-12-04"
+ },
+ {
+  "firm_name": "Prowswood",
+  "where": "https://prowswood.com/",
+  "found_by": "S1",
+  "reason": "Unconfirmed",
+  "notes": "SLC apartment developer (known). Not found in S1/S2 corpora; site did not load. Confirm in Phase 2.",
+  "last_checked": "2026-12-04"
+ },
+ {
+  "firm_name": "NeighborWorks Salt Lake",
+  "where": "https://buildingsaltlake.com/salt-lake-city-approves-2-million-for-affordable-family-size-housing-on-the-westside/",
+  "found_by": "S1",
+  "reason": "Unconfirmed",
+  "notes": "Nonprofit affordable housing developer; mostly for-sale homes. Rental ownership not confirmed.",
   "last_checked": "2026-12-04"
  }
 ]

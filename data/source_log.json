@@ -8,5 +8,125 @@
   "new_firms": "53",
   "notes": "Highest-yield SLC source. SLC-centric; thin on Utah County/Davis/Weber. Many pipeline-only developers sent to Leads.",
   "date": "2026-12-04"
+ },
+ {
+  "channel": "S2",
+  "source_name": "REBusiness Online (Western Real Estate Business) - Utah deal reports",
+  "url_or_query": "WP API search: Utah, Salt Lake, Ogden, Provo, Lehi, Orem, Park City, Sandy, Draper, Layton; posts 2021+",
+  "pages_reviewed": "2,769 search hits filtered to 132 Utah housing posts; ~70 read",
+  "firms_found": "52",
+  "new_firms": "31",
+  "notes": "Strong for buyer/seller/borrower names; many out-of-state Tier 3 buyers. Also S1 trade press.",
+  "date": "2026-12-04"
+ },
+ {
+  "channel": "S2",
+  "source_name": "Northmarq transactions (Utah)",
+  "url_or_query": "site:northmarq.com transactions Utah multifamily; 8 pages opened",
+  "pages_reviewed": "19 results, 8 opened",
+  "firms_found": "9",
+  "new_firms": "3",
+  "notes": "Borrowers often anonymized (LLC). Useful for SLC/Ogden/Orem.",
+  "date": "2026-12-04"
+ },
+ {
+  "channel": "S2",
+  "source_name": "Institutional Property Advisors (Marcus & Millichap) news",
+  "url_or_query": "IPA Utah apartment sale Zylstra Shin",
+  "pages_reviewed": "17 results; IPA site pages JS-rendered (no text via fetch); used REBusiness/Utah Business mirrors",
+  "firms_found": "10",
+  "new_firms": "1",
+  "notes": "IPA site needs a browser; mirrors cover it.",
+  "date": "2026-12-04"
+ },
+ {
+  "channel": "S2",
+  "source_name": "Walker & Dunlop / Greystone / Lument loan releases",
+  "url_or_query": "W&D Utah multifamily loan; Greystone/Lument/Arbor Fannie Freddie Provo Orem Lehi",
+  "pages_reviewed": "33 results, 5 opened",
+  "firms_found": "5",
+  "new_firms": "3",
+  "notes": "Borrower names often withheld.",
+  "date": "2026-12-04"
+ },
+ {
+  "channel": "S1",
+  "source_name": "Multi-Housing News / Connect CRE",
+  "url_or_query": "multihousingnews.com Utah; connectcre Utah multifamily",
+  "pages_reviewed": "27 results; article pages return Cloudflare 403",
+  "firms_found": "6",
+  "new_firms": "0",
+  "notes": "BLOCKED (Cloudflare bot check). Snippets only; firms needing these as sole source left on Leads.",
+  "date": "2026-12-04"
+ },
+ {
+  "channel": "S1; S2",
+  "source_name": "Utah Business press releases",
+  "url_or_query": "utahbusiness.com press release apartment community acquired Utah County multifamily; Berkadia/CBRE/Colliers/Cushman Utah sale",
+  "pages_reviewed": "38 results, 8 opened",
+  "firms_found": "9",
+  "new_firms": "6",
+  "notes": "Good free mirror of broker/lender releases.",
+  "date": "2026-12-04"
+ },
+ {
+  "channel": "S1; S2",
+  "source_name": "Web search city rotation (deals and groundbreakings)",
+  "url_or_query": "Ogden; Provo/Orem; Layton/Kaysville/Clearfield/Syracuse; West Jordan/South Jordan/Herriman/Riverton; Park City/Kimball Junction; Murray/Midvale/Millcreek/Holladay; Draper/Sandy/Cottonwood Heights; Lehi/American Fork/Saratoga Springs/Eagle Mountain",
+  "pages_reviewed": "8 queries, ~145 results, 25 pages opened",
+  "firms_found": "24",
+  "new_firms": "14",
+  "notes": "Suburban city names surface out-of-state buyers and small local developers. Crexi/LoopNet listings ignored. CoStar, MHN, Connect CRE, citybiz blocked/paywalled.",
+  "date": "2026-12-04"
+ },
+ {
+  "channel": "S1",
+  "source_name": "NMHC 50 (2026 Top Owners, Managers, Developers, Builders, Syndicators)",
+  "url_or_query": "https://www.nmhc.org/research-insight/the-nmhc-50/top-50-lists/2026-top-owners/ (+managers, developers, builders, syndicators)",
+  "pages_reviewed": "5 lists, 160 rows",
+  "firms_found": "7",
+  "new_firms": "0",
+  "notes": "Only Utah-HQ firms: Bridge Investment Group (Sandy) and AMC (Cottonwood Heights). Other Utah-portfolio names already on list. Utah office of national firms not shown in lists.",
+  "date": "2026-12-04"
+ },
+ {
+  "channel": "S1",
+  "source_name": "Utah Business Fast 50 (2023, 2025, 2026) and Inc. 5000 Utah",
+  "url_or_query": "Utah Business Fast 50 lists; Inc 5000 Utah real estate multifamily",
+  "pages_reviewed": "3 Fast 50 lists read; Inc 5000 search 16 results",
+  "firms_found": "3",
+  "new_firms": "1",
+  "notes": "Fast 50: Peak Capital, PEG (2023), Cole West (2026). Inc. 5000 search yielded no Utah MF investors (only Keyrenter PM).",
+  "date": "2026-12-04"
+ },
+ {
+  "channel": "S1",
+  "source_name": "Awards (Utah Business CRE, CCIM, AGC, CoStar Impact)",
+  "url_or_query": "Utah Business CRE awards multifamily project of the year",
+  "pages_reviewed": "16 results",
+  "firms_found": "3",
+  "new_firms": "0",
+  "notes": "Utah Business CRE awards not found online for 2025-26; CoStar award pages paywalled.",
+  "date": "2026-12-04"
+ },
+ {
+  "channel": "S1",
+  "source_name": "Park Record (WP API)",
+  "url_or_query": "parkrecord.com wp-json search: apartments, multifamily, workforce housing, affordable housing developer (2021+)",
+  "pages_reviewed": "1041 posts mined",
+  "firms_found": "14",
+  "new_firms": "1",
+  "notes": "Most Summit County firms already found via BSL/REBusiness (Cowboy, Crandall, Brinshore, Six Ridge, J. Fisher, Colmena, PEG, LHM). New: Mountainlands. 4 leads (proposal-stage developers). Wasatch County (Heber) items out of geography.",
+  "date": "2026-12-04"
+ },
+ {
+  "channel": "S2",
+  "source_name": "Web search city rotation, round 2",
+  "url_or_query": "Apartment sale/acquisition queries: South Salt Lake; West Valley City; Taylorsville; Vineyard; Spanish Fork/Springville; Bountiful/Woods Cross/Centerville; Farmington/Kaysville/Layton; Roy/Riverdale/South Ogden; Pleasant Grove/Lindon/American Fork; Bluffdale/Herriman/Riverton; Kimball Junction/Park City; 2026 Salt Lake Freddie Mac acquisitions",
+  "pages_reviewed": "12 queries, ~115 results; 4 pages opened (REBusiness, Berkadia, Utah Business, Park Record)",
+  "firms_found": "9",
+  "new_firms": "3",
+  "notes": "New: Clear Capital, Artemis, Preserve Partners (all WVC). After WVC, 10 consecutive queries produced no new firm. Saturation rule met for city rotation. Results dominated by consumer listing sites; trade press in results (MHN, Connect CRE) blocked.",
+  "date": "2026-12-04"
  }
 ]

@@ -5,5 +5,12 @@
   "end": "2026-12-03 15:45 MST",
   "notes": "Created repo structure, JSON master store (data/*.json), helper script. Direct curl blocked by session network policy (403 on all non-allowlisted hosts); page fetches done via web-fetch tool, search via built-in web search. Firecrawl MCP is connected in this session but excluded per spec rule 2.3; not used.",
   "date": "2026-12-03"
+ },
+ {
+  "phase": "Phase 1 S1+S2",
+  "start": "2026-12-03 15:45 MST",
+  "end": "2026-12-03 17:40 MST",
+  "notes": "S1/S2 complete to checkpoint. Network: session environment moved to unrestricted network (user-approved) so curl/WP REST APIs could be used; worker restarted once, data intact. Blocked: MHN, Connect CRE, citybiz (Cloudflare 403); IPA JS-only; Tribune/KSL/Standard/Herald no open API. Judgment calls listed in checkpoint_sample.md. Mercy Housing moved Tier 2 to Tier 3 (no Utah office confirmed). Paused for human review.",
+  "date": "2026-12-03"
  }
 ]
