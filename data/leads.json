@@ -481,10 +481,10 @@
  },
  {
   "firm_name": "Dakota Pacific Real Estate",
-  "where": "https://www.parkrecord.com/2024/11/01/dakota-pacific-outlines-development-plans-ahead-of-public-hearing/",
+  "where": "https://www.parkrecord.com/2024/11/01/dakota-pacific-outlines-development-plans-ahead-of-public-hearing/; https://www.selectleaders.com/job/149799/managing-director-multifamily-investment-development",
   "found_by": "S1",
-  "reason": "Out: duplicate",
-  "notes": "Master developer of Kimball Junction Tech Center mixed-use (proposed housing incl. affordable). HQ and owned MF not confirmed. | Triage v1.c: Same firm as Six Ridge Partners (formerly Dakota Pacific) - on Firms",
+  "reason": "Unconfirmed",
+  "notes": "Master developer of Kimball Junction Tech Center mixed-use (proposed housing incl. affordable). HQ and owned MF not confirmed. | Triage v1.c: Same firm as Six Ridge Partners (formerly Dakota Pacific) - on Firms | Reopened: SelectLeaders posting (opened) - SLC-based Dakota Pacific Real Estate was hiring an MD, Multifamily Investment & Development to build a ground-up + value-add MF program in the Inter-Mountain West. Six Ridge Partners (Tier 1, \"formerly Dakota Pacific\") appears to be that program spun out; confirm whether Dakota Pacific still invests in MF.",
   "last_checked": "2026-12-04"
  },
  {
@@ -925,14 +925,6 @@
   "found_by": "S5",
   "reason": "Unconfirmed",
   "notes": "Draper; ~32 Form D property LLCs (TRC Bradley Pointe, Steele Creek, Hanover, Arrowood, Knoxville Two...). Out-of-state; asset class not confirmed.",
-  "last_checked": "2026-12-04"
- },
- {
-  "firm_name": "168-series sponsor (Lehi)",
-  "where": "https://www.sec.gov/Archives/edgar/data/2030145/000203014524000001/",
-  "found_by": "S5",
-  "reason": "Could not identify",
-  "notes": "~19 Form D LLCs (Abilene Multifamily 2 Pack 168, Ridgmar Canyon 2 Pack, Newport Village, Pepper Tree Amarillo) at 3333 N Digital Dr / 3451 N Triumph Blvd Lehi. Texas MF syndicator.",
   "last_checked": "2026-12-04"
  },
  {
@@ -1870,6 +1862,22 @@
   "found_by": "ADV",
   "reason": "Unconfirmed",
   "notes": "SEC adviser roster (Dec 2026): Utah main office, $908M gross private-fund assets, 1 real estate fund. Orem RIA (1510 E 840 N); RE fund strategy unknown. Check Form ADV brochure for property type.",
+  "last_checked": "2026-12-05"
+ },
+ {
+  "firm_name": "Eephus Capital Group",
+  "where": "https://event.webinarjam.com/register/44/5wlmli38",
+  "found_by": "S7",
+  "reason": "Unconfirmed",
+  "notes": "Provo; Eephus Capital Growth Fund (Class B/C multifamily value-add, per webinar page); hiring a Real Estate Asset Management & Acquisitions Analyst in Provo (posted May 2026, career.com - human check, snippet). Holdings/locations unconfirmed.",
+  "last_checked": "2026-12-05"
+ },
+ {
+  "firm_name": "Kettler",
+  "where": "https://careers-kettler.icims.com/jobs/7467/community-manager/job",
+  "found_by": "S7",
+  "reason": "Unconfirmed",
+  "notes": "Virginia MF developer/manager hiring lease-up community managers for a Salt Lake City property (2026). Owner vs third-party manager role in Utah unconfirmed.",
   "last_checked": "2026-12-05"
  }
 ]

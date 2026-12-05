@@ -548,5 +548,25 @@
   "new_firms": "Resolved Logan group = The Wasatch Group (HQ Logan; moved to Tier 2) with 5 assets; Prosper RED = My Prosper Team; 2 new leads (Cynosure Group, Sandlot Partners)",
   "notes": "Also tested: LinkedIn via search snippets (near-zero yield; LinkedIn login-walled, automation against ToS); CMBS 424B2 (no sponsors for Utah MF loans); conference speaker pages (Bisnow, Informa: Cloudflare - stopped). See docs/alt_sources_assessment.md.",
   "date": "2026-12-05"
+ },
+ {
+  "channel": "S7",
+  "source_name": "Job-posting sweep (6 queries: AM titles x Utah markets; SelectLeaders, CareerBuilder, Greenhouse/Lever boards, Teal, Jooble, career.com)",
+  "url_or_query": "\"asset manager\"/\"Director of Asset Management\"/\"VP of Asset Management\"/\"asset management analyst\" + multifamily + SLC/Lehi/Provo/Draper/Park City/Ogden/Sandy",
+  "pages_reviewed": "~110 results; 4 postings opened (2 career.com human-check)",
+  "firms_found": "Lotus, Preserve, Bridge, Restore Utah, Redstone, Cottonwood, Roers (on list) - hiring signals recorded",
+  "new_firms": "Silver Lands Management (Tier 1; = 168-series Form D sponsor via suite match); leads Eephus Capital, Kettler; Dakota Pacific reopened",
+  "notes": "Most AM postings are at firms already on the list - qualification signal, little discovery. Preserve AUM ~$845M from posting.",
+  "date": "2026-12-05"
+ },
+ {
+  "channel": "Directory",
+  "source_name": "Directory/HQ sweep for firms with missing or snippet-only HQ (Levelset, NAICS list, Clutch, MapQuest, Superpages; SEC adviser roster by name)",
+  "url_or_query": "Clearwater Homes, Urban Alfandre, Spring Canyon Capital, The Flagship Companies, Wright Development Group, Eight Bay Advisors",
+  "pages_reviewed": "6 searches + roster name match",
+  "firms_found": "1 HQ filled (Clearwater Homes: SLC)",
+  "new_firms": "0",
+  "notes": "Low yield: small private developers have thin directory footprints; none are SEC-registered advisers. Remaining HQ gaps need the firm itself or the state registry.",
+  "date": "2026-12-05"
  }
 ]

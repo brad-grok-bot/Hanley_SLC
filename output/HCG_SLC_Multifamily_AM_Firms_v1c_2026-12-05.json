@@ -347,7 +347,7 @@
    "firm_type": "Developer",
    "asset_class": "Multifamily; For-sale residential",
    "multifamily_focus": "Secondary",
-   "hq_city": "",
+   "hq_city": "Salt Lake City",
    "hq_state": "UT",
    "utah_presence": "HQ",
    "utah_locations": "",
@@ -362,8 +362,8 @@
    "parent_company": "",
    "verification": "Partial",
    "people_found": "None published",
-   "notes": "Homebuilder that co-developed The Zephyr 138 units with WATT Investment Partners. Confirm rental holdings.",
-   "last_checked": "2026-12-04"
+   "notes": "Homebuilder that co-developed The Zephyr 138 units with WATT Investment Partners. Confirm rental holdings. | Directory sweep: Clearwater Homes LLC, 336 W Broadway Ste 110, Salt Lake City (Levelset/NAICS directory snippets; also described as single-family builder).",
+   "last_checked": "2026-12-05"
   },
   {
    "firm_id": "SLC-115",
@@ -960,8 +960,8 @@
    "parent_company": "",
    "verification": "Verified",
    "people_found": "Yes",
-   "notes": "~500 apartment units in Ogden; Lotus Gallacher 69 units Sugar House.  in Phase 4 | UHC 2024: Lotus Lincoln 149u, Lotus Citywalk 99u | S7: Manager, Asset Management (multifamily/affordable), downtown SLC posting 2026 (aggregator, page 403) | v1.c: HQ confirmed on own site (https://www.lotuscompany.com/).",
-   "last_checked": "2026-12-04"
+   "notes": "~500 apartment units in Ogden; Lotus Gallacher 69 units Sugar House.  in Phase 4 | UHC 2024: Lotus Lincoln 149u, Lotus Citywalk 99u | S7: Manager, Asset Management (multifamily/affordable), downtown SLC posting 2026 (aggregator, page 403) | v1.c: HQ confirmed on own site (https://www.lotuscompany.com/). | S7 hiring signal (job-posting sweep Dec 2026): Director of Asset Management (SLC, posted Mar 2026, 8-12+ yrs MF AM), Senior Director AM - Multifamily Portfolio, Manager AM, affordable-housing Asset Manager (Jan 2026). Actively building AM team.",
+   "last_checked": "2026-12-05"
   },
   {
    "firm_id": "SLC-002",
@@ -1288,18 +1288,18 @@
    "utah_presence": "HQ",
    "utah_locations": "West Valley City",
    "size_band_units": "Unknown",
-   "aum": "",
-   "size_source": "",
+   "aum": "~$845M AUM (2025-26 job posting)",
+   "size_source": "SelectLeaders VP of Asset Management posting (firm self-description)",
    "website": "https://www.preservepartners.com/",
    "source_url": "https://www.berkadia.com/news/enclave-at-redwood-west-valley-city-ut-sold-and-financed-by-berkadia-2024/",
-   "other_sources": "https://www.preservepartners.com/portfolio",
+   "other_sources": "https://www.preservepartners.com/portfolio; https://www.selectleaders.com/job/292188/vp-of-asset-management/",
    "found_by": "S2",
    "status": "Active",
    "parent_company": "",
    "verification": "Verified",
    "people_found": "Yes",
-   "notes": "Operating partner with Artemis on 486-unit Enclave at Redwood (2024) | Own site: founded 2015, investment firm headquartered in Salt Lake City (also SF, Park City addresses). TBD -> Tier 1 | v1.c: HQ confirmed on own site (https://www.preservepartners.com/portfolio).",
-   "last_checked": "2026-12-04"
+   "notes": "Operating partner with Artemis on 486-unit Enclave at Redwood (2024) | Own site: founded 2015, investment firm headquartered in Salt Lake City (also SF, Park City addresses). TBD -> Tier 1 | v1.c: HQ confirmed on own site (https://www.preservepartners.com/portfolio). | S7 hiring signal (job-posting sweep Dec 2026): VP of Asset Management (SLC preferred, $175-200k, 7+ yrs MF AM; portfolio in SLC, Columbus, San Antonio), AM Associate (affordable, $125-150k), AM Analyst. Founded 2015, SLC HQ, primary multifamily focus.",
+   "last_checked": "2026-12-05"
   },
   {
    "firm_id": "SLC-157",
@@ -1428,8 +1428,8 @@
    "parent_company": "",
    "verification": "Verified",
    "people_found": "None published",
-   "notes": "Wasatch Front fund/operator: 12 MF communities 600+ units and 500+ SFR ($190M invested); e.g., Westwood Apartments (Murray). Institutional/bank backed.",
-   "last_checked": "2026-12-04"
+   "notes": "Wasatch Front fund/operator: 12 MF communities 600+ units and 500+ SFR ($190M invested); e.g., Westwood Apartments (Murray). Institutional/bank backed. | S7 hiring signal (job-posting sweep Dec 2026): Multifamily Acquisition & Asset Management Analyst (SLC, 2025).",
+   "last_checked": "2026-12-05"
   },
   {
    "firm_id": "SLC-079",
@@ -1508,6 +1508,32 @@
    "people_found": "None published",
    "notes": "BSL: prominent local developer specializing in affordable units; owns parcel next to Fleet Block.",
    "last_checked": "2026-12-04"
+  },
+  {
+   "firm_id": "SLC-175",
+   "firm_name": "Silver Lands Management",
+   "aliases": "168-series sponsor (Lehi)",
+   "tier": "Tier 1",
+   "firm_type": "Syndicator; Owner-Operator",
+   "asset_class": "Multifamily; Manufactured housing",
+   "multifamily_focus": "Partial",
+   "hq_city": "Lehi",
+   "hq_state": "UT",
+   "utah_presence": "HQ",
+   "utah_locations": "Lehi",
+   "size_band_units": "Unknown",
+   "aum": "",
+   "size_source": "",
+   "website": "",
+   "source_url": "https://mhvillage.com/dealers/ut/lehi/silver-lands-management/41292",
+   "other_sources": "https://www.sec.gov/Archives/edgar/data/2030145/000203014524000001/",
+   "found_by": "S5; S7",
+   "status": "Active",
+   "parent_company": "",
+   "verification": "Partial",
+   "people_found": "None published",
+   "notes": "v1.c: Lehi firm (MHVillage dealer page, 3333 N Digital Dr Ste 260). SEC Form D data: FIRCREST 168 LLC at the same suite; later \"168\" issuers (Abilene Multifamily 2 Pack 168, Ridgmar Canyon 2 Pack, Newport Village 168, Sun Valley Portfolio 168, Elk River, Grove, Sunset Vista Estates) at 3451 N Triumph Blvd Ste 105 Lehi -> ~19+ property LLCs, mostly Texas MF and manufactured-housing communities. Job posting (2025): real estate analyst for its multifamily portfolio. Utah-HQ investing out of state = Tier 1 per checkpoint.",
+   "last_checked": "2026-12-05"
   },
   {
    "firm_id": "SLC-042",
@@ -2052,8 +2078,8 @@
    "parent_company": "Apollo Global Management",
    "verification": "Verified",
    "people_found": "Stand-in",
-   "notes": "Sandy-based; acquired by Apollo 2025 per spec example; Post District partner. Tier 2 per spec 4.1 (acquired, local team remains) - confirm team remains in Phase 4. | NMHC 2026: #17 owner (59,451 units), Bridge Property Management #26 manager (64,652); HQ Sandy UT; CEO Matt DeGraw. | ~45 Form D issuers at 111 E Sego Lily Dr, Sandy (Bridge Multifamily Fund V, Multifamily Living Fund VI, Workforce & Affordable Housing Fund II, Seniors Housing). | S7: Asset Manager posting (SLC/Sandy office, national MF portfolio, 2026).",
-   "last_checked": "2026-12-04"
+   "notes": "Sandy-based; acquired by Apollo 2025 per spec example; Post District partner. Tier 2 per spec 4.1 (acquired, local team remains) - confirm team remains in Phase 4. | NMHC 2026: #17 owner (59,451 units), Bridge Property Management #26 manager (64,652); HQ Sandy UT; CEO Matt DeGraw. | ~45 Form D issuers at 111 E Sego Lily Dr, Sandy (Bridge Multifamily Fund V, Multifamily Living Fund VI, Workforce & Affordable Housing Fund II, Seniors Housing). | S7: Asset Manager posting (SLC/Sandy office, national MF portfolio, 2026). | S7 hiring signal (job-posting sweep Dec 2026): Asset Manager (Sandy/SLC, national institutional MF portfolio, 4-7 yrs) and Associate, Asset Management postings.",
+   "last_checked": "2026-12-05"
   },
   {
    "firm_id": "SLC-062",
@@ -4376,14 +4402,6 @@
  ],
  "leads": [
   {
-   "firm_name": "168-series sponsor (Lehi)",
-   "where": "https://www.sec.gov/Archives/edgar/data/2030145/000203014524000001/",
-   "found_by": "S5",
-   "reason": "Could not identify",
-   "notes": "~19 Form D LLCs (Abilene Multifamily 2 Pack 168, Ridgmar Canyon 2 Pack, Newport Village, Pepper Tree Amarillo) at 3333 N Digital Dr / 3451 N Triumph Blvd Lehi. Texas MF syndicator.",
-   "last_checked": "2026-12-04"
-  },
-  {
    "firm_name": "ALS Gateway Farms (Denver-area investor)",
    "where": "https://slco.org/assessor/new/valuationInfoExpanded.cfm?parcel_id=15011080330000",
    "found_by": "S9",
@@ -5021,14 +5039,6 @@
    "found_by": "S4",
    "reason": "Out: duplicate",
    "notes": "Resolved: The Knowlton Group project.",
-   "last_checked": "2026-12-04"
-  },
-  {
-   "firm_name": "Dakota Pacific Real Estate",
-   "where": "https://www.parkrecord.com/2024/11/01/dakota-pacific-outlines-development-plans-ahead-of-public-hearing/",
-   "found_by": "S1",
-   "reason": "Out: duplicate",
-   "notes": "Master developer of Kimball Junction Tech Center mixed-use (proposed housing incl. affordable). HQ and owned MF not confirmed. | Triage v1.c: Same firm as Six Ridge Partners (formerly Dakota Pacific) - on Firms",
    "last_checked": "2026-12-04"
   },
   {
@@ -5848,6 +5858,14 @@
    "last_checked": "2026-12-04"
   },
   {
+   "firm_name": "Dakota Pacific Real Estate",
+   "where": "https://www.parkrecord.com/2024/11/01/dakota-pacific-outlines-development-plans-ahead-of-public-hearing/; https://www.selectleaders.com/job/149799/managing-director-multifamily-investment-development",
+   "found_by": "S1",
+   "reason": "Unconfirmed",
+   "notes": "Master developer of Kimball Junction Tech Center mixed-use (proposed housing incl. affordable). HQ and owned MF not confirmed. | Triage v1.c: Same firm as Six Ridge Partners (formerly Dakota Pacific) - on Firms | Reopened: SelectLeaders posting (opened) - SLC-based Dakota Pacific Real Estate was hiring an MD, Multifamily Investment & Development to build a ground-up + value-add MF program in the Inter-Mountain West. Six Ridge Partners (Tier 1, \"formerly Dakota Pacific\") appears to be that program spun out; confirm whether Dakota Pacific still invests in MF.",
+   "last_checked": "2026-12-04"
+  },
+  {
    "firm_name": "Defy Development",
    "where": "https://www.sec.gov/Archives/edgar/data/1931335/000193133524000002/",
    "found_by": "S5",
@@ -5862,6 +5880,14 @@
    "reason": "Unconfirmed",
    "notes": "Ascend at Skye concept plan, 302 apartment units, Lehi (2024). National BTR/MF arm of D.R. Horton (TX); single Utah asset found -> below Tier 3 bar. Source: Utah PMN agenda search (v1.c).",
    "last_checked": "2026-12-04"
+  },
+  {
+   "firm_name": "Eephus Capital Group",
+   "where": "https://event.webinarjam.com/register/44/5wlmli38",
+   "found_by": "S7",
+   "reason": "Unconfirmed",
+   "notes": "Provo; Eephus Capital Growth Fund (Class B/C multifamily value-add, per webinar page); hiring a Real Estate Asset Management & Acquisitions Analyst in Provo (posted May 2026, career.com - human check, snippet). Holdings/locations unconfirmed.",
+   "last_checked": "2026-12-05"
   },
   {
    "firm_name": "EGATE Partners",
@@ -5974,6 +6000,14 @@
    "reason": "Unconfirmed",
    "notes": "Wildcat Square / Harrison Heights student housing Ogden. Student-only = Adjacent if confirmed.",
    "last_checked": "2026-12-04"
+  },
+  {
+   "firm_name": "Kettler",
+   "where": "https://careers-kettler.icims.com/jobs/7467/community-manager/job",
+   "found_by": "S7",
+   "reason": "Unconfirmed",
+   "notes": "Virginia MF developer/manager hiring lease-up community managers for a Salt Lake City property (2026). Owner vs third-party manager role in Utah unconfirmed.",
+   "last_checked": "2026-12-05"
   },
   {
    "firm_name": "L.H. Perry Investments LLC",
@@ -6798,6 +6832,26 @@
    "firms_found": "12 Utah RE fund advisers (6 already on list)",
    "new_firms": "Resolved Logan group = The Wasatch Group (HQ Logan; moved to Tier 2) with 5 assets; Prosper RED = My Prosper Team; 2 new leads (Cynosure Group, Sandlot Partners)",
    "notes": "Also tested: LinkedIn via search snippets (near-zero yield; LinkedIn login-walled, automation against ToS); CMBS 424B2 (no sponsors for Utah MF loans); conference speaker pages (Bisnow, Informa: Cloudflare - stopped). See docs/alt_sources_assessment.md.",
+   "date": "2026-12-05"
+  },
+  {
+   "channel": "S7",
+   "source_name": "Job-posting sweep (6 queries: AM titles x Utah markets; SelectLeaders, CareerBuilder, Greenhouse/Lever boards, Teal, Jooble, career.com)",
+   "url_or_query": "\"asset manager\"/\"Director of Asset Management\"/\"VP of Asset Management\"/\"asset management analyst\" + multifamily + SLC/Lehi/Provo/Draper/Park City/Ogden/Sandy",
+   "pages_reviewed": "~110 results; 4 postings opened (2 career.com human-check)",
+   "firms_found": "Lotus, Preserve, Bridge, Restore Utah, Redstone, Cottonwood, Roers (on list) - hiring signals recorded",
+   "new_firms": "Silver Lands Management (Tier 1; = 168-series Form D sponsor via suite match); leads Eephus Capital, Kettler; Dakota Pacific reopened",
+   "notes": "Most AM postings are at firms already on the list - qualification signal, little discovery. Preserve AUM ~$845M from posting.",
+   "date": "2026-12-05"
+  },
+  {
+   "channel": "Directory",
+   "source_name": "Directory/HQ sweep for firms with missing or snippet-only HQ (Levelset, NAICS list, Clutch, MapQuest, Superpages; SEC adviser roster by name)",
+   "url_or_query": "Clearwater Homes, Urban Alfandre, Spring Canyon Capital, The Flagship Companies, Wright Development Group, Eight Bay Advisors",
+   "pages_reviewed": "6 searches + roster name match",
+   "firms_found": "1 HQ filled (Clearwater Homes: SLC)",
+   "new_firms": "0",
+   "notes": "Low yield: small private developers have thin directory footprints; none are SEC-registered advisers. Remaining HQ gaps need the firm itself or the state registry.",
    "date": "2026-12-05"
   }
  ],
