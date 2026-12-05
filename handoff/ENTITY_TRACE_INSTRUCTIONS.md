@@ -29,3 +29,44 @@
 
 ## Time estimate
 About 2–3 minutes per entity, so roughly 2 hours for the top 40 and 5 hours for all.
+
+---
+
+## Run 2 (after rows 1–40)
+
+**Input:** `handoff/entity_trace_run2.csv`, already in working order (`run2_order`). Same columns as before, plus a `run2_priority_why` column. Return it as `handoff/entity_trace_results_run2.csv`.
+
+- **Priority A, 50 rows** (about 2–2.5 hours):
+  - 32 parcels worth $63–76M (queue rows 42–75)
+  - 9 Form D syndicator entities (rows 122–131)
+  - 9 planning-agenda applicant LLCs (rows 132–140)
+- **Priority B, 22 rows:** parcels worth $47–62M. Only if time allows.
+
+**Skipped on purpose (already attributed or a duplicate of another row):**
+- 41 and 55: West Quarter, which is The Ritchie Group.
+- 58: Utopia (dbURBAN).
+- 81: Brickyard31 (Woodbury/Cottonwood block).
+- 85: Rivulet (the Logan group).
+- 94: 210 Rio (dbURBAN/Hamilton).
+- 101: 6th & Main (Lowe).
+- 78, 83, 87 and 103: pair duplicates of South Station, Vista, FIC Brighton and Gladstone.
+- 106–121: Utah County parcels under $31M, mostly Provo student housing.
+- 126: Lionel, already named.
+- 141: Raven One (Silverado/Cumming).
+
+**Known office addresses.** If a registry record shows one of these, write the firm in `RESULT_sponsor_firm`:
+
+| Office address | Firm |
+|---|---|
+| 15 W South Temple Ste 640, SLC | Millburn & Company |
+| 300 Park Blvd Ste 201, Itasca IL | Hamilton Partners |
+| 3401 N Center St, Lehi | ICO Companies (Ivory) |
+| 2733 E Parleys Way Ste 300, SLC | Woodbury Corporation |
+| 1245 Brickyard Rd, SLC | Cottonwood Communities |
+| 9757 NE Juanita Dr, Kirkland WA | Weidner |
+| 5404 Wisconsin Ave Ste 1000, Chevy Chase MD | Artemis Real Estate Partners |
+| 920 Garden St, Santa Barbara CA | NALS |
+| 595 S Riverwoods Pkwy Ste 400, Logan | Logan group (unnamed). Please try to get the company name. |
+| 500 N Marketplace Dr Ste 101, Centerville | Centerville group (unnamed) |
+
+Same privacy rules as run 1: record individuals only as `individual`, and never record a home address.

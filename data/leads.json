@@ -1569,14 +1569,6 @@
   "last_checked": "2026-12-04"
  },
  {
-  "firm_name": "NALS Apartment Homes",
-  "where": "https://slco.org/assessor/new/valuationInfoExpanded.cfm?parcel_id=22273530040000; https://slco.org/assessor/new/valuationInfoExpanded.cfm?parcel_id=08343030220000",
-  "found_by": "S9",
-  "reason": "Unconfirmed",
-  "notes": "Entity trace rows 1-40 (Dec 2026): N/A Pinnacle Highland-80 LP (Cottonwood Hts 522u, ~$119M) GP = NALS Utah LLC; Nevins/Adams-40 LP (1876 W North Temple SLC, ~$82M) GP = NALS Opportunity III LLC; both 920 Garden St Santa Barbara CA. NALS = Nevins, Adams, Lewbel, Schell. 2 registry-confirmed + Pinnacle-Herriman/Highbury (snippet) -> meets Tier 3 bar. HOLD: every openable page naming NALS is bot-walled (nals.com, apartmentsearch, rentcafe, forrent 403) - promote on Hanley OK or one open source.",
-  "last_checked": "2026-12-04"
- },
- {
   "firm_name": "Forum Investment Group / Hen Development (FDG)",
   "where": "https://slco.org/assessor/new/valuationInfoExpanded.cfm?parcel_id=08343320040000",
   "found_by": "S9",

@@ -3326,5 +3326,31 @@
   "people_found": "",
   "notes": "JV with Preserve Partners bought 486-unit Enclave at Redwood (WVC, 2024). Single Utah asset found; meaningfulness to confirm. | v1.c re-promoted: Entity trace (Utah registry, Claude-in-Chrome run, rows 1-40, Dec 2026) ties 12588 S Pony Express Rd Owner LLC (Draper, ~$110M) and AI 4800 Lofts Owner LLC (Murray, ~$89M) to Artemis entities at 5404 Wisconsin Ave Ste 1000, Chevy Chase MD -> 3 Utah assets. New assets evidenced by registry only (no press found).",
   "last_checked": "2026-12-05"
+ },
+ {
+  "firm_id": "SLC-164",
+  "firm_name": "NALS Apartment Homes",
+  "aliases": "NALS; Nevins, Adams, Lewbel, Schell",
+  "tier": "Tier 3",
+  "firm_type": "Owner-Operator",
+  "asset_class": "Multifamily",
+  "multifamily_focus": "Primary",
+  "hq_city": "Santa Barbara",
+  "hq_state": "CA",
+  "utah_presence": "Portfolio only",
+  "utah_locations": "",
+  "size_band_units": "Unknown",
+  "aum": "",
+  "size_source": "",
+  "website": "",
+  "source_url": "https://slco.org/assessor/new/valuationInfoExpanded.cfm?parcel_id=22273530040000",
+  "other_sources": "https://slco.org/assessor/new/valuationInfoExpanded.cfm?parcel_id=08343030220000",
+  "found_by": "S9",
+  "status": "Active",
+  "parent_company": "",
+  "verification": "Partial",
+  "people_found": "None published",
+  "notes": "Promoted v1.c on registry evidence (Hanley OK to use judgment): Utah entity registry (Chrome trace, Dec 2026) shows NALS Utah LLC as GP of N/A Pinnacle Highland-80 LP (Pinnacle Highland, Cottonwood Heights, 522 units, ~$119M) and NALS Opportunity III LLC as GP of Nevins/Adams-40 LP (1876 W North Temple SLC, ~$82M); both at 920 Garden St, Santa Barbara CA. Parcel pages opened show the owner LPs; NALS name comes from the registry record. Pinnacle-Herriman / Pinnacle Highbury (WVC) per search snippet. Firm website and all listing pages naming NALS are bot-walled (nals.com, apartmentsearch, rentcafe, forrent: 403) - not opened.",
+  "last_checked": "2026-12-05"
  }
 ]
