@@ -1,0 +1,89 @@
+# Source Memory Handoff: Target-Firm List Builds
+
+**Purpose:** pass to the next agent at the start of any HCG target-firm build. It records every source tried on the first run and what each was worth there.
+
+**Origin:** SLC Multifamily Head of AM (v1.a–v1.c, Dec 2026).
+
+**Rule for new metros:** do not rule anything out because of SLC results.
+- Verdicts below are **SLC-specific**.
+- A source that was blocked, thin or missing in Utah may be open and strong elsewhere.
+- Every new metro will have its own sources. Spend the first 30 minutes of a new metro scouting local equivalents (section 3) before running the list.
+
+---
+
+## 1. SLC results by source
+
+Yield = firms first found by the source. Confirmations = existing firms whose Utah assets or HQ it verified.
+
+### Strong in SLC
+| Source | SLC yield | Why it worked | How to reuse elsewhere |
+|---|---|---|---|
+| Local CRE news archive via WordPress REST API (Building Salt Lake, 1,272 posts) | 63 firms | Whole local deal/development archive in minutes; names developers and owners | Find the metro's equivalent local real estate news site. Test `/wp-json/wp/v2/posts?search=`. Business journals are usually paywalled; independent local sites often aren't. |
+| Regional trade feed via WP API (REBusinessOnline, Utah category) | 23 firms | Buyer/seller/lender names; strong for out-of-area owners (Tier 3) | Same site, change the state category. Also check regional equivalents (e.g., Texas Real Estate Business, Western Real Estate Business). |
+| SEC Form D bulk data, clustered by issuer street address | 22 firms | Finds syndicators with no press | Download quarterly data sets, filter state/zip, cluster by address, then search the shared address. Works in any state. |
+| SEC investment-adviser roster (monthly IA/ERA CSV) | Named 2 unknown sponsors; 2 leads; AUM | Office address + real estate fund flag + gross assets; resolves unnamed groups by address | Filter Main Office State + "Any Real Estate Funds". Run it in Phase 2 of every build. |
+| County parcel data (state GIS parcel layers) + assessor owner pages + **owner mailing address** | 3 new, ~30 confirmations | Owner LLC + mailing address usually reveal the sponsor | Coverage varies by county: some give owner + mailing, some only one, some need an interactive search. Check each county's open-data portal or ArcGIS REST first. |
+| Firm websites (contact pages/footers), curl + headless browser | 32 Partial→Verified; key to address matching | Authoritative HQ; addresses match registry and filing data | Universal. Render JS-only sites headless; never guess domains. |
+| Re-scan of already-downloaded corpora during Leads triage | 13 promotions | Free: reuses data already collected | Always grep stored corpora for every lead before new searching. |
+
+### Moderate in SLC
+| Source | SLC yield | Notes for elsewhere |
+|---|---|---|
+| State public-meeting notice site: planning-commission agendas (utah.gov/pmn search form) | 3 T1, 1 T3, 21 leads | Strong for developers. Many states/cities use different systems (Legistar, Granicus, CivicPlus). Some have searchable APIs that would be faster and stronger than Utah's. |
+| State housing-finance agency LIHTC award PDFs + state housing trust fund minutes | 7 firms | Affordable developers. Every state publishes awards; quality varies. |
+| Job-posting sweep (SelectLeaders, CareerBuilder, Greenhouse/Lever boards) | 1 firm + hiring signals | Best as a qualification signal (who is building an AM team now). |
+| City-rotated web searches (city × theme) | ~1 new firm per 3–5 queries, then saturates | Budget ~40 queries; stop after 10 with nothing new. |
+| State entity registry (manager/agent of owner LLCs) | 90 rows → 3 tier changes, ~22 confirmations | In Utah it needed a human CAPTCHA every visit and hours of manual work → **targeted use only** there. **Other states differ.** Some registries are open, have bulk data or APIs (check the state's open-data portal), which would make this a strong bulk channel. Test early. |
+
+### Low in SLC (re-test in new metros)
+| Source | SLC result | Why it might differ elsewhere |
+|---|---|---|
+| Association boards and award winners (apartment association, ULI, NAIOP, IREM) | 3 firms | Larger metros have bigger, open member directories and award lists. |
+| SEC 10-K full-text search | 0 new, 2 re-promotions | More useful in REIT-heavy markets for counting assets. |
+| Headless render of team pages for People | +6 people | Yield depends on firms publishing AM titles; better in institutional-heavy metros. |
+| Business directories (Superpages, MapQuest, Levelset) | Filled 1 of 6 HQs | Fine for HQ checks on small private firms. |
+| CMBS prospectuses (EDGAR 424B2) | No Utah MF sponsors named | Markets with large conduit-financed MF loans may name sponsors. |
+| Bio/JV snowball from team pages | 0 | Cheap; keep it cheap. |
+| LinkedIn via search-engine snippets | ~0 | LinkedIn needs a login, and automating an account breaks its terms. Use Hanley's LinkedIn Recruiter on the final firm list for People. |
+
+### Blocked, paywalled or unavailable in SLC (do not assume the same elsewhere)
+| Source | SLC status | Note |
+|---|---|---|
+| National trade press: Multi-Housing News, Connect CRE, citybiz, GlobeSt | Cloudflare / paywall | The policy decision (accept the gap vs. human browser) is still open. |
+| ULI district council pages, conference speaker lists (Bisnow, Informa) | Bot-walled | High value for People if a human pulls them. |
+| Apartment listing sites (apartments.com, rentcafe, forrent, apartmentsearch), BBB, Clutch, career.com | 403 / human check | Name owners or managers; could be pulled by a human. |
+| Indeed | Login | — |
+| Paid tools: CoStar, Yardi Matrix, MSCI/RCA, Preqin, PitchBook, Glassdoor | Excluded by spec | Revisit only if a future spec allows them. |
+| HUD LIHTC database | No owner field | Use state award PDFs instead. |
+| Weber County parcels | Interactive only | Other counties may have open REST layers. |
+| Davis County parcels | Apartment property class sparsely tagged | Check property-class coverage per county. |
+| Utah Business CRE awards | Not online | Other metros' business-journal award lists may be public. |
+
+---
+
+## 2. Methods that carried the most weight (metro-agnostic)
+1. **Bulk first, search second.** Archives, Form D, the adviser roster and parcel data beat search queries per minute.
+2. **Address matching settles unnamed owners.** Keep an address → firm table built from firm-site footers, Form D issuers, adviser offices and county mailing addresses. Match every owner/registry address against it. In SLC this resolved the Logan group (Wasatch), Lowe, Kimball, Bronstein, Hamilton, Millburn, ICO and Silver Lands.
+3. **Keep blocked-source evidence as Leads/Partial, never drop it.** Promote on a second opened source.
+4. **Tier rules and the Tier 3 bar (2+ assets)** drove most promote/demote decisions. Keep `demoted_tier3.json` so firms can come back.
+
+## 3. First 30 minutes in a new metro: source scouting checklist
+- [ ] Local CRE news site(s): WordPress API open? Archive depth?
+- [ ] Regional trade feed category for the state
+- [ ] County GIS parcel layers: owner + mailing address + property-class coverage, county by county
+- [ ] Assessor owner pages: plain HTML vs. interactive
+- [ ] **State entity registry: bulk data / API / open-data portal? CAPTCHA?** (Utah's was the bottleneck; others may be easy.)
+- [ ] State public-meeting/agenda system (Legistar, Granicus, state notice site): searchable?
+- [ ] State housing-finance agency award lists
+- [ ] Local apartment association, ULI, NAIOP, IREM: open member/board/award pages?
+- [ ] Local business-journal lists ("largest apartment owners/developers"): open or paywalled?
+- [ ] City/state open-data portals: building permits with applicant/owner names (not tested in SLC; potentially strong)
+- [ ] Run the SEC Form D and adviser-roster filters for the state on day 1
+
+## 4. Not yet tried anywhere (candidates for the next metro)
+- Building-permit open data (applicant/contractor/owner on new MF permits)
+- City-level open-data rental registries or rental licensing lists (some cities publish owner names)
+- HUD Multifamily Assistance & Section 8 contracts database (owner and management agent; affordable/Adjacent)
+- Freddie Mac K-deal offering circulars (sponsor names; may need free registration)
+- Local business-journal "largest owners" lists where they aren't paywalled
+- Human-in-browser pull of conference speaker lists (People)
