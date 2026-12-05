@@ -89,6 +89,12 @@ Saturation pattern: search sweeps produced roughly 1 new firm per 3–5 queries 
 
 ## 4b. Entity trace (state registry): what the first 40 rows taught
 
+**Policy (Hanley, Dec 2026): use sparingly.** It is manual: a human solves a CAPTCHA on every visit, and 90 rows took several hours for 2 tier changes. Use it only for targeted resolution:
+- (a) deciding a specific tier (e.g., proving a 2nd Utah asset for the Tier 3 bar), or
+- (b) the few largest untraced parcels (above $75M) after cheaper matching has failed.
+
+Always run the address match first: SEC adviser roster, Form D issuer addresses, firm-site footers and county mailing addresses. Keep batches to 15 rows or fewer.
+
 - Run it in a real browser (Claude in Chrome). Cloudflare checkbox challenges recur; a person clicks them, every time. Budget about 2–3 minutes per row.
 - Yield on the top 40 parcels by value:
   - About 25% confirmed firms already on the list.
