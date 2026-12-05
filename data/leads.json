@@ -3,40 +3,40 @@
   "firm_name": "Ivory Homes / Ivory Development",
   "where": "https://buildingsaltlake.com/liberty-wells-creates-new-housing-concept-for-lds-church-property-once-home-to-the-wells-ward/",
   "found_by": "S1",
-  "reason": "Unconfirmed",
-  "notes": "Homebuilder; nonprofit offshoot developing low-income rental apartments. Need source for Ivory Development rental holdings.",
+  "reason": "Out: duplicate",
+  "notes": "Homebuilder; nonprofit offshoot developing low-income rental apartments. Need source for Ivory Development rental holdings. | Triage v1.c: Ivory multifamily = ICO Companies (Tier 1); Ivory Innovations now Adjacent; Ivory Development builds for-sale.",
   "last_checked": "2026-12-04"
  },
  {
   "firm_name": "Go West Investments",
   "where": "https://buildingsaltlake.com/new-tsa-project-entitled-and-up-for-sale/",
   "found_by": "S1",
-  "reason": "Unconfirmed",
-  "notes": "Entitled multifamily site listed for sale; no confirmed holdings.",
+  "reason": "Out: proposal/land only",
+  "notes": "Entitled multifamily site listed for sale; no confirmed holdings. | Triage v1.c: Land seller only",
   "last_checked": "2026-12-04"
  },
  {
   "firm_name": "Harbor Bay Ventures",
   "where": "https://buildingsaltlake.com/sugar-house-is-teed-up-for-another-round-of-major-projects/",
   "found_by": "S1",
-  "reason": "Unconfirmed",
-  "notes": "Chicago-based; proposed Sugar House mid-rise; pipeline only.",
+  "reason": "Out: proposal/land only",
+  "notes": "Chicago-based; proposed Sugar House mid-rise; pipeline only. | Triage v1.c: Proposal only",
   "last_checked": "2026-12-04"
  },
  {
   "firm_name": "Sapa Investment Group",
   "where": "https://buildingsaltlake.com/residential-and-commercial-adaptive-reuse-project-on-900-south-gets-green-light-from-planning-commission/",
   "found_by": "S1",
-  "reason": "Unconfirmed",
-  "notes": "Former site owner; no MF holdings shown.",
+  "reason": "Out: proposal/land only",
+  "notes": "Former site owner; no MF holdings shown. | Triage v1.c: Former site owner only",
   "last_checked": "2026-12-04"
  },
  {
   "firm_name": "AltaTerra Real Estate",
   "where": "https://buildingsaltlake.com/developers-of-boarding-house-concept-get-thumbs-up-then-down-after-procedural-error-causes-do-over-at-planning-commission/",
   "found_by": "S1",
-  "reason": "Unconfirmed",
-  "notes": "Represented owners of shared-housing project.",
+  "reason": "Out: proposal/land only",
+  "notes": "Represented owners of shared-housing project. | Triage v1.c: Representative, not owner",
   "last_checked": "2026-12-04"
  },
  {
@@ -51,16 +51,16 @@
   "firm_name": "The Point Partners",
   "where": "https://buildingsaltlake.com/labor-costs-have-gotten-better-but-multifamily-developers-still-face-headwinds-in-utah/",
   "found_by": "S1",
-  "reason": "Unconfirmed",
-  "notes": "Master developer of The Point (Draper); housing planned with partners.",
+  "reason": "Out: proposal/land only",
+  "notes": "Master developer of The Point (Draper); housing planned with partners. | Triage v1.c: Master land developer; housing by partners",
   "last_checked": "2026-12-04"
  },
  {
   "firm_name": "Kairoi Residential",
   "where": "https://buildingsaltlake.com/salt-lake-city-has-undergone-a-luxury-tower-boom-will-renters-spend-10k-a-month-for-a-unit/",
   "found_by": "S1",
-  "reason": "Unconfirmed",
-  "notes": "Third-party PM of The Worthington; no Utah office confirmed (Adjacent if one found).",
+  "reason": "Parked: Adjacent type (not a focus)",
+  "notes": "Third-party PM of The Worthington; no Utah office confirmed (Adjacent if one found). | Triage v1.c: PM / lender / nonprofit / senior-only / LIHTC: Adjacent per checkpoint ruling; promote to Adjacent only if a client search targets it",
   "last_checked": "2026-12-04"
  },
  {
@@ -75,8 +75,8 @@
   "firm_name": "Dart Interests",
   "where": "https://buildingsaltlake.com/texas-developer-picks-up-data-center-in-east-downtown-with-plans-for-two-new-high-rises/",
   "found_by": "S1",
-  "reason": "Unconfirmed",
-  "notes": "Dallas; plans two high-rises on SLC data center site; pipeline only.",
+  "reason": "Out: proposal/land only",
+  "notes": "Dallas; plans two high-rises on SLC data center site; pipeline only. | Triage v1.c: Proposed high-rises only; no Utah MF held",
   "last_checked": "2026-12-04"
  },
  {
@@ -85,22 +85,6 @@
   "found_by": "S1",
   "reason": "Unconfirmed",
   "notes": "Gateway Living ~260 units, 805 W North Temple; HQ unknown.",
-  "last_checked": "2026-12-04"
- },
- {
-  "firm_name": "OZ Development",
-  "where": "https://buildingsaltlake.com/putting-the-incoming-explosive-growth-along-north-temple-into-perspective/",
-  "found_by": "S1",
-  "reason": "Unconfirmed",
-  "notes": "150 micro units 940 W North Temple (2020); HQ/sponsor unknown.",
-  "last_checked": "2026-12-04"
- },
- {
-  "firm_name": "Bronstein Properties",
-  "where": "https://buildingsaltlake.com/its-not-just-drive-thrus-south-salt-lake-is-also-getting-some-housing-in-its-new-downtown/",
-  "found_by": "S1",
-  "reason": "Unconfirmed",
-  "notes": "Owner of The Billboard (South Salt Lake). HQ unknown.",
   "last_checked": "2026-12-04"
  },
  {
@@ -115,8 +99,8 @@
   "firm_name": "Rocky Mountain Homes Fund",
   "where": "https://buildingsaltlake.com/giv-group-buys-downtowns-judge-building-setting-up-potential-for-affordable-housing-play/",
   "found_by": "S1",
-  "reason": "Unconfirmed",
-  "notes": "Co-buyer of HK Tower with Perpetual Housing Fund; sponsor unclear.",
+  "reason": "Parked: Adjacent type (not a focus)",
+  "notes": "Co-buyer of HK Tower with Perpetual Housing Fund; sponsor unclear. | Triage v1.c: PM / lender / nonprofit / senior-only / LIHTC: Adjacent per checkpoint ruling; promote to Adjacent only if a client search targets it",
   "last_checked": "2026-12-04"
  },
  {
@@ -131,32 +115,24 @@
   "firm_name": "Trinitas Ventures",
   "where": "https://buildingsaltlake.com/developer-backs-down-from-project-that-would-have-replaced-the-other-place/",
   "found_by": "S1",
-  "reason": "Unconfirmed",
-  "notes": "Indiana student housing; withdrew SLC project.",
+  "reason": "Out: proposal/land only",
+  "notes": "Indiana student housing; withdrew SLC project. | Triage v1.c: Withdrew SLC project",
   "last_checked": "2026-12-04"
  },
  {
   "firm_name": "Trolley Square Ventures",
   "where": "https://buildingsaltlake.com/could-trolley-square-south-soon-be-built-a-salt-lake-city-vote-might-pave-the-way/",
   "found_by": "S1",
-  "reason": "Unconfirmed",
-  "notes": "Trolley Square owner; residential pipeline only.",
+  "reason": "Out: proposal/land only",
+  "notes": "Trolley Square owner; residential pipeline only. | Triage v1.c: 350-unit plan stalled since 2017 (BSL).",
   "last_checked": "2026-12-04"
  },
  {
   "firm_name": "Alturas Capital Partners",
   "where": "https://buildingsaltlake.com/idaho-group-buys-14-acre-development-site-in-ogden/",
   "found_by": "S1",
-  "reason": "Unconfirmed",
-  "notes": "Boise; bought Ogden development land.",
-  "last_checked": "2026-12-04"
- },
- {
-  "firm_name": "Ball Ventures",
-  "where": "https://buildingsaltlake.com/south-salt-lake-planned-a-new-downtown-can-these-projects-breathe-life-into-it/",
-  "found_by": "S1",
-  "reason": "Unconfirmed",
-  "notes": "Idaho Falls; partner on Utopia 187 units.",
+  "reason": "Out: proposal/land only",
+  "notes": "Boise; bought Ogden development land. | Triage v1.c: Land purchase only",
   "last_checked": "2026-12-04"
  },
  {
@@ -203,8 +179,8 @@
   "firm_name": "Shamrock Communities",
   "where": "https://buildingsaltlake.com/apartment-building-momentum-on-north-temple-transit-corridor-continues-to-roll/",
   "found_by": "S1",
-  "reason": "Unconfirmed",
-  "notes": "Plainfield IN; 120-unit North Temple plan (2021); confirm built/owned.",
+  "reason": "Out: proposal/land only",
+  "notes": "Plainfield IN; 120-unit North Temple plan (2021); confirm built/owned. | Triage v1.c: 2021 plan; not confirmed built",
   "last_checked": "2026-12-04"
  },
  {
@@ -219,8 +195,8 @@
   "firm_name": "Q Factor",
   "where": "https://buildingsaltlake.com/foreclosed-industry-slc-rebrands-as-foundry43-under-lender-acore/",
   "found_by": "S1",
-  "reason": "Unconfirmed",
-  "notes": "Industry SLC developer; asset foreclosed by ACORE.",
+  "reason": "Out: defunct",
+  "notes": "Industry SLC developer; asset foreclosed by ACORE. | Triage v1.c: Collapsed with Makers Line (BSL 2023-24); Industry SLC foreclosed.",
   "last_checked": "2026-12-04"
  },
  {
@@ -243,8 +219,8 @@
   "firm_name": "Evergen Equity",
   "where": "https://buildingsaltlake.com/long-term-developers-buy-6-3-acres-on-the-300-west-corridor-in-ballpark/",
   "found_by": "S1",
-  "reason": "Unconfirmed",
-  "notes": "Part of buyer group for 6.3 acres Ballpark; long-term holder.",
+  "reason": "Out: no Utah MF",
+  "notes": "Part of buyer group for 6.3 acres Ballpark; long-term holder. | Triage v1.c: Austin industrial investor; Ballpark land co-buyer only.",
   "last_checked": "2026-12-04"
  },
  {
@@ -267,8 +243,8 @@
   "firm_name": "Ulysses Development Group",
   "where": "https://buildingsaltlake.com/salt-lake-city-to-consider-selling-12-2m-of-rio-grande-district-land-for-2-5m/",
   "found_by": "S1",
-  "reason": "Unconfirmed",
-  "notes": "Denver housing developer buying Rio Grande land.",
+  "reason": "Out: proposal/land only",
+  "notes": "Denver housing developer buying Rio Grande land. | Triage v1.c: Land purchase only",
   "last_checked": "2026-12-04"
  },
  {
@@ -291,8 +267,8 @@
   "firm_name": "Stack Real Estate",
   "where": "https://buildingsaltlake.com/here-are-the-big-changes-proposed-for-all-new-buildings-in-the-greater-downtown-area/",
   "found_by": "S1",
-  "reason": "Unconfirmed",
-  "notes": "Lehi-based; Depot district project; MF holdings to confirm.",
+  "reason": "Out: no multifamily",
+  "notes": "Lehi-based; Depot district project; MF holdings to confirm. | Triage v1.c: Lehi office/land developer (Younique HQ, Farmington North Station commercial); no MF found.",
   "last_checked": "2026-12-04"
  },
  {
@@ -323,48 +299,48 @@
   "firm_name": "Mountain Capital Partners",
   "where": "https://rebusinessonline.com/ipa-negotiates-sale-of-138-unit-via-apartment-building-in-south-salt-lake-utah/; https://rebusinessonline.com/?p=264370",
   "found_by": "S2",
-  "reason": "Unconfirmed",
-  "notes": "With Dekel Capital, sold Alloy at Geneva (324u Vineyard) and ViA (138u SSL); developer-sellers; HQ and remaining holdings unknown.",
+  "reason": "Out: exited Utah (seller)",
+  "notes": "With Dekel Capital, sold Alloy at Geneva (324u Vineyard) and ViA (138u SSL); developer-sellers; HQ and remaining holdings unknown. | Triage v1.c: Sold Alloy at Geneva (to Roundhouse) and ViA; no remaining Utah MF found.",
   "last_checked": "2026-12-04"
  },
  {
   "firm_name": "Investor Capital Group",
   "where": "https://rebusinessonline.com/investor-capital-group-divests-of-288-unit-the-falls-at-canyon-rim-apartments-in-ogden-utah/",
   "found_by": "S2",
-  "reason": "Unconfirmed",
-  "notes": "Sold Falls at Canyon Rim 288 units 2024; remaining Utah holdings unknown.",
+  "reason": "Out: exited Utah (seller)",
+  "notes": "Sold Falls at Canyon Rim 288 units 2024; remaining Utah holdings unknown. | Triage v1.c: Seller; no remaining Utah MF found",
   "last_checked": "2026-12-04"
  },
  {
   "firm_name": "Buchanan Street Partners",
   "where": "https://rebusinessonline.com/buchanan-street-partners-sells-incline-at-anthem-active-adult-community-in-herriman-utah/",
   "found_by": "S2",
-  "reason": "Unconfirmed",
-  "notes": "Sold 298-unit 55+ Incline at Anthem Herriman (2021).",
+  "reason": "Out: exited Utah (seller)",
+  "notes": "Sold 298-unit 55+ Incline at Anthem Herriman (2021). | Triage v1.c: Seller; no remaining Utah MF found",
   "last_checked": "2026-12-04"
  },
  {
   "firm_name": "Ridan",
   "where": "https://rebusinessonline.com/buchanan-street-partners-sells-incline-at-anthem-active-adult-community-in-herriman-utah/",
   "found_by": "S2",
-  "reason": "Could not identify",
-  "notes": "Bought 298-unit 55+ community Herriman; identify firm.",
+  "reason": "Parked: Adjacent type (not a focus)",
+  "notes": "Bought 298-unit 55+ community Herriman; identify firm. | Triage v1.c: PM / lender / nonprofit / senior-only / LIHTC: Adjacent per checkpoint ruling; promote to Adjacent only if a client search targets it",
   "last_checked": "2026-12-04"
  },
  {
   "firm_name": "Canterbury Partners",
   "where": "https://rebusinessonline.com/canterbury-partners-completes-affordable-seniors-housing-community-in-ogden-utah/",
   "found_by": "S2",
-  "reason": "Unconfirmed",
-  "notes": "Developer Senior Living on Washington (Ogden affordable seniors). HQ unknown.",
+  "reason": "Parked: Adjacent type (not a focus)",
+  "notes": "Developer Senior Living on Washington (Ogden affordable seniors). HQ unknown. | Triage v1.c: PM / lender / nonprofit / senior-only / LIHTC: Adjacent per checkpoint ruling; promote to Adjacent only if a client search targets it",
   "last_checked": "2026-12-04"
  },
  {
   "firm_name": "Walton Street Capital",
   "where": "https://rebusinessonline.com/watt-investment-partners-walton-street-capital-sell-252-unit-harvest-apartments-in-salt-lake-city/",
   "found_by": "S2",
-  "reason": "Unconfirmed",
-  "notes": "Chicago; sold Harvest 2022; no remaining Utah MF confirmed.",
+  "reason": "Out: exited Utah (seller)",
+  "notes": "Chicago; sold Harvest 2022; no remaining Utah MF confirmed. | Triage v1.c: Sold Harvest 2022; no Utah MF held",
   "last_checked": "2026-12-04"
  },
  {
@@ -379,16 +355,16 @@
   "firm_name": "Tablerock Capital",
   "where": "https://rebusinessonline.com/tablerock-capital-sells-96-unit-meridian-heights-multifamily-property-in-sandy-utah/",
   "found_by": "S2",
-  "reason": "Unconfirmed",
-  "notes": "Sold Meridian Heights 96 units Sandy 2024.",
+  "reason": "Out: exited Utah (seller)",
+  "notes": "Sold Meridian Heights 96 units Sandy 2024. | Triage v1.c: Seller of Meridian Heights 2024; no Utah MF held",
   "last_checked": "2026-12-04"
  },
  {
   "firm_name": "Benedict Canyon Equities",
   "where": "https://rebusinessonline.com/peak-capital-partners-acquires-96-unit-park-station-apartments-in-midvale-utah/",
   "found_by": "S2",
-  "reason": "Unconfirmed",
-  "notes": "Sold Park Station 96 units Midvale 2023.",
+  "reason": "Out: exited Utah (seller)",
+  "notes": "Sold Park Station 96 units Midvale 2023. | Triage v1.c: Seller of Park Station 2023; no Utah MF held",
   "last_checked": "2026-12-04"
  },
  {
@@ -419,8 +395,8 @@
   "firm_name": "Starwood / New York Life / PGIM / PCCP / Square Mile / Dwight Capital / KeyBank / Safehold (debt providers)",
   "where": "https://rebusinessonline.com/",
   "found_by": "S2",
-  "reason": "Unconfirmed",
-  "notes": "Lenders on Utah deals with no Utah office found; Adjacent only if a local office is found.",
+  "reason": "Parked: Adjacent type (not a focus)",
+  "notes": "Lenders on Utah deals with no Utah office found; Adjacent only if a local office is found. | Triage v1.c: PM / lender / nonprofit / senior-only / LIHTC: Adjacent per checkpoint ruling; promote to Adjacent only if a client search targets it",
   "last_checked": "2026-12-04"
  },
  {
@@ -467,24 +443,24 @@
   "firm_name": "Security National Real Estate",
   "where": "https://www.multihousingnews.com/post/top-10-largest-deals-in-salt-lake-city/; https://www.securitynational.com/",
   "found_by": "S2; S1",
-  "reason": "Unconfirmed",
-  "notes": "SLC HQ; site 403. Confirm MF holdings in Phase 2.",
+  "reason": "Out: no multifamily",
+  "notes": "SLC HQ; site 403. Confirm MF holdings in Phase 2. | Triage v1.c: SNFCA 10-Ks mention multifamily only 2014-16; Dry Creek (Sandy) sold. No current MF.",
   "last_checked": "2026-12-04"
  },
  {
   "firm_name": "Jackson Square Partners",
   "where": "https://www.multihousingnews.com/truamerica-acquires-greater-salt-lake-city-multifamily-portfolio-for-102m/",
   "found_by": "S2",
-  "reason": "Unconfirmed",
-  "notes": "SF; sold Southwillow/Somerset Village to TruAmerica (snippet).",
+  "reason": "Out: exited Utah (seller)",
+  "notes": "SF; sold Southwillow/Somerset Village to TruAmerica (snippet). | Triage v1.c: Seller to TruAmerica; no Utah MF held",
   "last_checked": "2026-12-04"
  },
  {
   "firm_name": "KBS",
   "where": "https://rebusinessonline.com/kbs-development-completes-sells-453-unit-hardware-apartments-in-salt-lake-city/",
   "found_by": "S1",
-  "reason": "Unconfirmed",
-  "notes": "Developed and sold 453-unit Hardware Apartments; sold Salt Lake Hardware Building 2026. No remaining Utah MF confirmed.",
+  "reason": "Out: exited Utah (seller)",
+  "notes": "Developed and sold 453-unit Hardware Apartments; sold Salt Lake Hardware Building 2026. No remaining Utah MF confirmed. | Triage v1.c: Sold Hardware Apartments and building; no Utah MF held",
   "last_checked": "2026-12-04"
  },
  {
@@ -493,14 +469,6 @@
   "found_by": "S1",
   "reason": "Unconfirmed",
   "notes": "Snippet: bought Lex 204 units Tooele ($53.9M) from Zenith Partners. Tooele is edge-of-scope; source blocked.",
-  "last_checked": "2026-12-04"
- },
- {
-  "firm_name": "Garn Development",
-  "where": "https://www.jacobsenconstruction.com/newsroom/utah-ccim-honors-the-west-quarter-phase-1-as-the-project-of-the-year",
-  "found_by": "S1",
-  "reason": "Unconfirmed",
-  "notes": "Co-developer of West Quarter with Ritchie Group (snippet); confirm residential role.",
   "last_checked": "2026-12-04"
  },
  {
@@ -515,32 +483,32 @@
   "firm_name": "Dakota Pacific Real Estate",
   "where": "https://www.parkrecord.com/2024/11/01/dakota-pacific-outlines-development-plans-ahead-of-public-hearing/",
   "found_by": "S1",
-  "reason": "Unconfirmed",
-  "notes": "Master developer of Kimball Junction Tech Center mixed-use (proposed housing incl. affordable). HQ and owned MF not confirmed.",
+  "reason": "Out: duplicate",
+  "notes": "Master developer of Kimball Junction Tech Center mixed-use (proposed housing incl. affordable). HQ and owned MF not confirmed. | Triage v1.c: Same firm as Six Ridge Partners (formerly Dakota Pacific) - on Firms",
   "last_checked": "2026-12-04"
  },
  {
   "firm_name": "Singerman Real Estate",
   "where": "https://www.parkrecord.com/2026/04/03/developers-hope-to-build-more-than-200-affordable-housing-units-as-part-of-junction-commons-redevelopment/",
   "found_by": "S1",
-  "reason": "Unconfirmed",
-  "notes": "Chicago-based; Junction Commons (Kimball Jct) redevelopment proposes 200+ affordable units. No owned Utah MF confirmed.",
+  "reason": "Out: proposal/land only",
+  "notes": "Chicago-based; Junction Commons (Kimball Jct) redevelopment proposes 200+ affordable units. No owned Utah MF confirmed. | Triage v1.c: Proposal only; no owned Utah MF",
   "last_checked": "2026-12-04"
  },
  {
   "firm_name": "Columbus Pacific Development",
   "where": "https://www.parkrecord.com/2026/07/16/crossroads-at-silver-creek-proposal-moves-to-summit-county-council-for-approval/",
   "found_by": "S1",
-  "reason": "Unconfirmed",
-  "notes": "Crossroads at Silver Creek proposal (Summit County). Proposed only.",
+  "reason": "Out: proposal/land only",
+  "notes": "Crossroads at Silver Creek proposal (Summit County). Proposed only. | Triage v1.c: Proposal only",
   "last_checked": "2026-12-04"
  },
  {
   "firm_name": "Security Properties",
   "where": "https://www.parkrecord.com/2023/05/02/affordable-apartment-complex-could-be-revitalized-as-part-of-2-million-project/",
   "found_by": "S1",
-  "reason": "Unconfirmed",
-  "notes": "Seattle-based; sold Park City affordable complex 2023. Other Utah holdings unknown.",
+  "reason": "Out: exited Utah (seller)",
+  "notes": "Seattle-based; sold Park City affordable complex 2023. Other Utah holdings unknown. | Triage v1.c: Sold Park City complex 2023; no other Utah MF found",
   "last_checked": "2026-12-04"
  },
  {
@@ -563,8 +531,8 @@
   "firm_name": "NeighborWorks Salt Lake",
   "where": "https://buildingsaltlake.com/salt-lake-city-approves-2-million-for-affordable-family-size-housing-on-the-westside/",
   "found_by": "S1",
-  "reason": "Unconfirmed",
-  "notes": "Nonprofit affordable housing developer; mostly for-sale homes. Rental ownership not confirmed.",
+  "reason": "Parked: Adjacent type (not a focus)",
+  "notes": "Nonprofit affordable housing developer; mostly for-sale homes. Rental ownership not confirmed. | Triage v1.c: PM / lender / nonprofit / senior-only / LIHTC: Adjacent per checkpoint ruling; promote to Adjacent only if a client search targets it",
   "last_checked": "2026-12-04"
  },
  {
@@ -580,7 +548,7 @@
   "where": "https://buildingsaltlake.com/astra-tower-penthouse-hits-the-market-with-record-shattering-price/",
   "found_by": "S1",
   "reason": "Out: below Tier 3 bar (single Utah asset)",
-  "notes": "Was SLC-017 Tier 3. Boston-based; owns Astra Tower SLC. Has SVP Real Estate Development quoted; check for local office. Re-promote if a 2nd Utah MF asset or a local office is found.",
+  "notes": "Was SLC-017 Tier 3. Boston-based; owns Astra Tower SLC. Has SVP Real Estate Development quoted; check for local office. Re-promote if a 2nd Utah MF asset or a local office is found. | Triage: KIC (Boston, Lewis family office) lists Salt Lake City as a focus market; BSL says it has \"more holdings around Downtown\" - only Astra Tower confirmed as MF. Strong Tier 3/2 candidate if a 2nd asset or SLC staff confirmed.",
   "last_checked": "2026-12-04"
  },
  {
@@ -589,14 +557,6 @@
   "found_by": "S2; S8",
   "reason": "Out: below Tier 3 bar (single Utah asset)",
   "notes": "Was SLC-020 Tier 3. NYSE REIT; first Utah buy Sugarmont 341 units 2025 ($149M), Cottonwood retained as PM. Check 10-K for more Utah assets (S8). Re-promote if a 2nd Utah MF asset or a local office is found. | S8: 2025 10-K confirms Sugarmont 341 homes is its first and only Utah community; names SLC a target market.",
-  "last_checked": "2026-12-04"
- },
- {
-  "firm_name": "Lincoln Avenue Communities",
-  "where": "https://buildingsaltlake.com/city-council-approves-nearly-18-million-in-affordable-housing-loans/",
-  "found_by": "S1",
-  "reason": "Out: below Tier 3 bar (single Utah asset)",
-  "notes": "Was SLC-031 Tier 3. California-based; Fairmont Heights 55 affordable units SLC (CRA loan). Re-promote if a 2nd Utah MF asset or a local office is found.",
   "last_checked": "2026-12-04"
  },
  {
@@ -621,14 +581,6 @@
   "found_by": "S1; S2",
   "reason": "Out: below Tier 3 bar (single Utah asset)",
   "notes": "Was SLC-045 Tier 3. Bought downtown SLC apartment building 2025 ($40.8M loan). Re-promote if a 2nd Utah MF asset or a local office is found.",
-  "last_checked": "2026-12-04"
- },
- {
-  "firm_name": "Endeavor Real Estate Group",
-  "where": "https://buildingsaltlake.com/western-governors-university-buys-9-6-acre-assemblage-in-downtown-slc/",
-  "found_by": "S1",
-  "reason": "Out: below Tier 3 bar (single Utah asset)",
-  "notes": "Was SLC-046 Tier 3. Developed Camber apartments (Hardware District); sold Sheraton site 2026. Check current Utah MF ownership. Re-promote if a 2nd Utah MF asset or a local office is found.",
   "last_checked": "2026-12-04"
  },
  {
@@ -899,8 +851,8 @@
   "firm_name": "Artspace (Bridge Projects LLC)",
   "where": "https://buildingsaltlake.com/rio-grande-neighborhood-receives-new-investment-as-artspace-shows-off-renovated-building/",
   "found_by": "S4",
-  "reason": "Unconfirmed",
-  "notes": "Norbridge Court 62u LIHTC; arts nonprofit housing. Rule 1 low priority.",
+  "reason": "Parked: Adjacent type (not a focus)",
+  "notes": "Norbridge Court 62u LIHTC; arts nonprofit housing. Rule 1 low priority. | Triage v1.c: PM / lender / nonprofit / senior-only / LIHTC: Adjacent per checkpoint ruling; promote to Adjacent only if a client search targets it",
   "last_checked": "2026-12-04"
  },
  {
@@ -931,16 +883,16 @@
   "firm_name": "Housing Management & Development Corporation (Ogden)",
   "where": "https://utahhousingcorp.org/pdf/2027_Credit_Round_Summary.pdf",
   "found_by": "S4",
-  "reason": "Unconfirmed",
-  "notes": "Ogden nonprofit/housing authority affiliate (Ogden PSH, Ogden Youth Housing). Rule 1 low priority.",
+  "reason": "Parked: Adjacent type (not a focus)",
+  "notes": "Ogden nonprofit/housing authority affiliate (Ogden PSH, Ogden Youth Housing). Rule 1 low priority. | Triage v1.c: PM / lender / nonprofit / senior-only / LIHTC: Adjacent per checkpoint ruling; promote to Adjacent only if a client search targets it",
   "last_checked": "2026-12-04"
  },
  {
   "firm_name": "Friends of the Weber Housing Authority",
   "where": "https://utahhousingcorp.org/pdf/federal_and_state_credit_awards_2023.pdf",
   "found_by": "S4",
-  "reason": "Unconfirmed",
-  "notes": "Meadowbrook Apartments 46u Ogden. Rule 1 low priority.",
+  "reason": "Parked: Adjacent type (not a focus)",
+  "notes": "Meadowbrook Apartments 46u Ogden. Rule 1 low priority. | Triage v1.c: PM / lender / nonprofit / senior-only / LIHTC: Adjacent per checkpoint ruling; promote to Adjacent only if a client search targets it",
   "last_checked": "2026-12-04"
  },
  {
@@ -957,14 +909,6 @@
   "found_by": "S4",
   "reason": "Could not identify",
   "notes": "OWHLF Jul 2025 developer of 1300 South Apartments (SE corner 1300 S & 400 W, PAB/4%) and Latitude (SLC). Likely = UT 1300 South LLC. Identify sponsor/HQ.",
-  "last_checked": "2026-12-04"
- },
- {
-  "firm_name": "Red Gate Properties",
-  "where": "https://www.utah.gov/pmn/files/1339225.pdf; https://www.slc.gov/mayor/2025/01/08/salt-lake-city-opens-another-110-new-affordable-housing-units/",
-  "found_by": "S4; S3",
-  "reason": "Unconfirmed",
-  "notes": "144 South 110 affordable units (opened Jan 2025); developer Peter Corroon. Single project.",
   "last_checked": "2026-12-04"
  },
  {
@@ -1016,14 +960,6 @@
   "last_checked": "2026-12-04"
  },
  {
-  "firm_name": "Lionel Partners",
-  "where": "https://www.sec.gov/Archives/edgar/data/1896111/000189611122000001/",
-  "found_by": "S5",
-  "reason": "Unconfirmed",
-  "notes": "Orem; LPRE Cypress Parc, LPRE Vue, LPRE Wylie, LP Roundhill. Website bot-blocked.",
-  "last_checked": "2026-12-04"
- },
- {
   "firm_name": "WRE (2672 S Filmore St, SLC)",
   "where": "https://www.sec.gov/Archives/edgar/data/1838657/000183865721000001/",
   "found_by": "S5",
@@ -1043,8 +979,8 @@
   "firm_name": "Sepio Capital",
   "where": "https://www.sec.gov/Archives/edgar/data/1873996/000110465921102465/",
   "found_by": "S5",
-  "reason": "Unconfirmed",
-  "notes": "SLC (Cottonwood Pkwy); Sepio Capital Real Estate Fund II; asset class not confirmed (site error).",
+  "reason": "Out: no multifamily",
+  "notes": "SLC (Cottonwood Pkwy); Sepio Capital Real Estate Fund II; asset class not confirmed (site error). | Triage v1.c: SEC-registered multifamily-office wealth advisor (Cottonwood Pkwy); small RE funds, holdings unconfirmed.",
   "last_checked": "2026-12-04"
  },
  {
@@ -1060,7 +996,7 @@
   "where": "https://www.sec.gov/Archives/edgar/data/1982304/000198230623000002/",
   "found_by": "S5",
   "reason": "Unconfirmed",
-  "notes": "Lehi; Axia Value Development Fund, Axia Talus Development, Distressed Opportunity Fund III.",
+  "notes": "Lehi; Axia Value Development Fund, Axia Talus Development, Distressed Opportunity Fund III. | Triage: Utah firm (Lehi) confirmed via EIN Presswire 2022 (Brandon Fugal joins); MF funds only on self-published page (404 now). Hold.",
   "last_checked": "2026-12-04"
  },
  {
@@ -1091,8 +1027,8 @@
   "firm_name": "TP (Holladay) senior living sponsor",
   "where": "https://www.sec.gov/Archives/edgar/data/1919273/000191927322000001/",
   "found_by": "S5",
-  "reason": "Could not identify",
-  "notes": "TP Senior Living Portfolio, TP Harvest Homes, TP Mankato. Senior-only -> Adjacent if identified.",
+  "reason": "Parked: Adjacent type (not a focus)",
+  "notes": "TP Senior Living Portfolio, TP Harvest Homes, TP Mankato. Senior-only -> Adjacent if identified. | Triage v1.c: PM / lender / nonprofit / senior-only / LIHTC: Adjacent per checkpoint ruling; promote to Adjacent only if a client search targets it",
   "last_checked": "2026-12-04"
  },
  {
@@ -1101,14 +1037,6 @@
   "found_by": "S5",
   "reason": "Could not identify",
   "notes": "SLC-addressed apartment LLCs buying out-of-state (GA/NC). Sponsor unknown.",
-  "last_checked": "2026-12-04"
- },
- {
-  "firm_name": "Unified Real Estate / Arcadia Development / Krohn Consortium / Grnobl",
-  "where": "https://www.utahcounty.gov/landrecords/Abstract.asp?av_serial=405460001",
-  "found_by": "S5; S9",
-  "reason": "Unconfirmed",
-  "notes": "S9: URE Fund 1 - Gallery LLC owns The Gallery (655 S 1200 W Springville, ~$23M), mail Lehi. | Form D: https://www.sec.gov/Archives/edgar/data/1905180/000190518022000001/",
   "last_checked": "2026-12-04"
  },
  {
@@ -1140,7 +1068,7 @@
   "where": "https://www.sec.gov/Archives/edgar/data/1869646/000186964621000001/",
   "found_by": "S5",
   "reason": "Unconfirmed",
-  "notes": "Park City (136 Heber Ave); Form D IPG Capital Mountain View / Green Acres; owns manufactured home, MF and RV communities nationally (directory). Website did not load.",
+  "notes": "Park City (136 Heber Ave); Form D IPG Capital Mountain View / Green Acres; owns manufactured home, MF and RV communities nationally (directory). Website did not load. | Triage: Park City HQ (136 Heber Ave) per directories; MF + manufactured housing + RV nationally; no Utah MF asset found and profiles 403. Hold.",
   "last_checked": "2026-12-04"
  },
  {
@@ -1168,14 +1096,6 @@
   "last_checked": "2026-12-04"
  },
  {
-  "firm_name": "Triton Investments",
-  "where": "https://www.utahcounty.gov/landrecords/Abstract.asp?av_serial=535040001",
-  "found_by": "S5; S9",
-  "reason": "Unconfirmed",
-  "notes": "S9: Thorneberry Ltd (203 W Center St Pleasant Grove, ~$47M apt) mails to 14528 S Triton Quest Wy Draper (Triton office per search). With Point of View (Draper JV) = 2 assets; confirm on firm site.",
-  "last_checked": "2026-12-04"
- },
- {
   "firm_name": "Canyon Partners",
   "where": "https://www.canyonpartners.com/canyon-partners-cjm-and-hensel-phelps-invest-in-multifamily-project-near-salt-lake-city-secure-construction-loan-led-by-cibc-bank-usa/",
   "found_by": "S5",
@@ -1187,8 +1107,8 @@
   "firm_name": "Kensington Stern",
   "where": "https://familyofficelist.com/lists/utah-family-office-list/",
   "found_by": "S5",
-  "reason": "Unconfirmed",
-  "notes": "SLC single-family office investing in real estate (directory snippet).",
+  "reason": "Out: no Utah link",
+  "notes": "SLC single-family office investing in real estate (directory snippet). | Triage v1.c: Single family office; no Utah holdings found.",
   "last_checked": "2026-12-04"
  },
  {
@@ -1203,8 +1123,8 @@
   "firm_name": "Barr, Co.",
   "where": "https://www.utahcdmag.com/multi-family-m-a-n-i-a",
   "found_by": "S5",
-  "reason": "Unconfirmed",
-  "notes": "Clinton (Davis Co.) developer; MF/townhome projects planned (2023 article).",
+  "reason": "Out: contractor",
+  "notes": "Clinton (Davis Co.) developer; MF/townhome projects planned (2023 article). | Triage v1.c: General contractor per BSL.",
   "last_checked": "2026-12-04"
  },
  {
@@ -1251,8 +1171,8 @@
   "firm_name": "Community Housing Services",
   "where": "https://en.uslowcosthousing.com/section8-housing/ut/syracuse/ut-syracuse-clearfield-hills",
   "found_by": "S5",
-  "reason": "Unconfirmed",
-  "notes": "Nonprofit owner of Clearfield Hills 51u. Rule 1 low priority.",
+  "reason": "Parked: Adjacent type (not a focus)",
+  "notes": "Nonprofit owner of Clearfield Hills 51u. Rule 1 low priority. | Triage v1.c: PM / lender / nonprofit / senior-only / LIHTC: Adjacent per checkpoint ruling; promote to Adjacent only if a client search targets it",
   "last_checked": "2026-12-04"
  },
  {
@@ -1283,16 +1203,8 @@
   "firm_name": "Nelson Partners",
   "where": "https://equitymd.com/directory",
   "found_by": "S5",
-  "reason": "Unconfirmed",
-  "notes": "Student housing sponsor listed under SLC in directory; site did not load. Student-only -> Adjacent if confirmed.",
-  "last_checked": "2026-12-04"
- },
- {
-  "firm_name": "Millstream Partners",
-  "where": "https://www.millstreampartners.com/",
-  "found_by": "S5",
-  "reason": "Unconfirmed",
-  "notes": "Farmington; sponsor of ~$1.5B CRE incl. multifamily and affordable since 2017 (directory). Site 403.",
+  "reason": "Parked: Adjacent type (not a focus)",
+  "notes": "Student housing sponsor listed under SLC in directory; site did not load. Student-only -> Adjacent if confirmed. | Triage v1.c: PM / lender / nonprofit / senior-only / LIHTC: Adjacent per checkpoint ruling; promote to Adjacent only if a client search targets it",
   "last_checked": "2026-12-04"
  },
  {
@@ -1324,8 +1236,8 @@
   "firm_name": "AMH",
   "where": "https://www.builderonline.com/land/development/echo-names-four-builders-for-1260-lot-utah-community/",
   "found_by": "S5",
-  "reason": "Unconfirmed",
-  "notes": "National SFR REIT; BTR at ECHO (Erda, Tooele Co. - out of scope). Adjacent candidate only.",
+  "reason": "Parked: Adjacent type (not a focus)",
+  "notes": "National SFR REIT; BTR at ECHO (Erda, Tooele Co. - out of scope). Adjacent candidate only. | Triage v1.c: PM / lender / nonprofit / senior-only / LIHTC: Adjacent per checkpoint ruling; promote to Adjacent only if a client search targets it",
   "last_checked": "2026-12-04"
  },
  {
@@ -1356,8 +1268,8 @@
   "firm_name": "Avenue5 Residential",
   "where": "https://www.avenue5.com/; https://www.rhautah.org/board-of-directors",
   "found_by": "S5; S6",
-  "reason": "Unconfirmed",
-  "notes": "RHA board member with 801 number -> Utah office likely; 3rd-party PM -> Adjacent once confirmed.",
+  "reason": "Parked: Adjacent type (not a focus)",
+  "notes": "RHA board member with 801 number -> Utah office likely; 3rd-party PM -> Adjacent once confirmed. | Triage v1.c: PM / lender / nonprofit / senior-only / LIHTC: Adjacent per checkpoint ruling; promote to Adjacent only if a client search targets it",
   "last_checked": "2026-12-04"
  },
  {
@@ -1380,16 +1292,16 @@
   "firm_name": "Trez Capital",
   "where": "https://www.utahbusiness.com/press-releases/2024/05/14/trez-capital-salt-lake-multifamily-development/",
   "found_by": "S5",
-  "reason": "Unconfirmed",
-  "notes": "Lender on SLC MF phase two; local office unknown (Adjacent if so).",
+  "reason": "Parked: Adjacent type (not a focus)",
+  "notes": "Lender on SLC MF phase two; local office unknown (Adjacent if so). | Triage v1.c: PM / lender / nonprofit / senior-only / LIHTC: Adjacent per checkpoint ruling; promote to Adjacent only if a client search targets it",
   "last_checked": "2026-12-04"
  },
  {
   "firm_name": "Realberry (Lattice asset manager)",
   "where": "https://www.realberry.com/portfolio/asset/lattice/",
   "found_by": "S5",
-  "reason": "Unconfirmed",
-  "notes": "Lists Lattice Apartments (640 S West Temple, 388u) as asset under management. Site blocked (429).",
+  "reason": "Parked: Adjacent type (not a focus)",
+  "notes": "Lists Lattice Apartments (640 S West Temple, 388u) as asset under management. Site blocked (429). | Triage v1.c: PM / lender / nonprofit / senior-only / LIHTC: Adjacent per checkpoint ruling; promote to Adjacent only if a client search targets it",
   "last_checked": "2026-12-04"
  },
  {
@@ -1412,16 +1324,16 @@
   "firm_name": "ResCom Real Estate Management",
   "where": "https://www.rhautah.org/board-of-directors",
   "found_by": "S6",
-  "reason": "Unconfirmed",
-  "notes": "Ogden-area PM (RHA past chair).",
+  "reason": "Parked: Adjacent type (not a focus)",
+  "notes": "Ogden-area PM (RHA past chair). | Triage v1.c: PM / lender / nonprofit / senior-only / LIHTC: Adjacent per checkpoint ruling; promote to Adjacent only if a client search targets it",
   "last_checked": "2026-12-04"
  },
  {
   "firm_name": "Concept Property Management",
   "where": "https://www.rhautah.org/topaz-awards",
   "found_by": "S6",
-  "reason": "Unconfirmed",
-  "notes": "Utah MF PM (Topaz winners).",
+  "reason": "Parked: Adjacent type (not a focus)",
+  "notes": "Utah MF PM (Topaz winners). | Triage v1.c: PM / lender / nonprofit / senior-only / LIHTC: Adjacent per checkpoint ruling; promote to Adjacent only if a client search targets it",
   "last_checked": "2026-12-04"
  },
  {
@@ -1436,24 +1348,24 @@
   "firm_name": "Pentalon",
   "where": "https://www.rhautah.org/board-of-directors",
   "found_by": "S6",
-  "reason": "Unconfirmed",
-  "notes": "Pentalon Construction/Management: Utah MF builder + manager; ownership unknown.",
+  "reason": "Out: contractor",
+  "notes": "Pentalon Construction/Management: Utah MF builder + manager; ownership unknown. | Triage v1.c: General contractor on Liberty Corner, The Trail, HASLC senior project (BSL); not an owner.",
   "last_checked": "2026-12-04"
  },
  {
   "firm_name": "New Earth Residential",
   "where": "https://www.rhautah.org/topaz-awards",
   "found_by": "S6",
-  "reason": "Unconfirmed",
-  "notes": "PM (Topaz 2025).",
+  "reason": "Parked: Adjacent type (not a focus)",
+  "notes": "PM (Topaz 2025). | Triage v1.c: PM / lender / nonprofit / senior-only / LIHTC: Adjacent per checkpoint ruling; promote to Adjacent only if a client search targets it",
   "last_checked": "2026-12-04"
  },
  {
   "firm_name": "Highmark Residential",
   "where": "https://www.rhautah.org/board-of-directors",
   "found_by": "S6",
-  "reason": "Unconfirmed",
-  "notes": "Dallas 3rd-party PM; Maisons Landing (Utah).",
+  "reason": "Parked: Adjacent type (not a focus)",
+  "notes": "Dallas 3rd-party PM; Maisons Landing (Utah). | Triage v1.c: PM / lender / nonprofit / senior-only / LIHTC: Adjacent per checkpoint ruling; promote to Adjacent only if a client search targets it",
   "last_checked": "2026-12-04"
  },
  {
@@ -1484,8 +1396,8 @@
   "firm_name": "Asset Living",
   "where": "https://www.ziprecruiter.com/Jobs/Apartment-Property-Manager/-in-Ogden,UT",
   "found_by": "S7",
-  "reason": "Unconfirmed",
-  "notes": "National 3rd-party PM hiring in Ogden; Utah office unknown (Adjacent if confirmed).",
+  "reason": "Parked: Adjacent type (not a focus)",
+  "notes": "National 3rd-party PM hiring in Ogden; Utah office unknown (Adjacent if confirmed). | Triage v1.c: PM / lender / nonprofit / senior-only / LIHTC: Adjacent per checkpoint ruling; promote to Adjacent only if a client search targets it",
   "last_checked": "2026-12-04"
  },
  {
@@ -1532,16 +1444,8 @@
   "firm_name": "STYL Residential",
   "where": "https://www.stylresidential.com/",
   "found_by": "S7",
-  "reason": "Unconfirmed",
-  "notes": "National PM/owner; American Fork PM posting; Utah assets/office unconfirmed.",
-  "last_checked": "2026-12-04"
- },
- {
-  "firm_name": "Ivory Innovations",
-  "where": "https://www.sltrib.com/news/2026/11/15/new-affordable-units-emerge-slcs/",
-  "found_by": "S7",
-  "reason": "Unconfirmed",
-  "notes": "Nonprofit (Ivory family) with director of asset management and development; Innovation Park at Liberty Wells affordable units. Rule 1 low priority.",
+  "reason": "Parked: Adjacent type (not a focus)",
+  "notes": "National PM/owner; American Fork PM posting; Utah assets/office unconfirmed. | Triage v1.c: PM / lender / nonprofit / senior-only / LIHTC: Adjacent per checkpoint ruling; promote to Adjacent only if a client search targets it",
   "last_checked": "2026-12-04"
  },
  {
@@ -1556,8 +1460,8 @@
   "firm_name": "CNL Healthcare Properties",
   "where": "https://www.sec.gov/Archives/edgar/data/1496454/000149645424000006/chth-20231231.htm",
   "found_by": "S8",
-  "reason": "Out: below Tier 3 bar (single Utah asset)",
-  "notes": "Senior: Fairfield Village of Layton.",
+  "reason": "Parked: Adjacent type (not a focus)",
+  "notes": "Senior: Fairfield Village of Layton. | Triage v1.c: PM / lender / nonprofit / senior-only / LIHTC: Adjacent per checkpoint ruling; promote to Adjacent only if a client search targets it",
   "last_checked": "2026-12-04"
  },
  {
@@ -1668,8 +1572,8 @@
   "firm_name": "Equity Real Estate (Property Management)",
   "where": "https://www.rhautah.org/board-of-directors",
   "found_by": "S5; S6",
-  "reason": "Unconfirmed",
-  "notes": "Sandy-HQ brokerage/PM (directory lists as REIT - unclear). Adjacent PM candidate.",
+  "reason": "Parked: Adjacent type (not a focus)",
+  "notes": "Sandy-HQ brokerage/PM (directory lists as REIT - unclear). Adjacent PM candidate. | Triage v1.c: PM / lender / nonprofit / senior-only / LIHTC: Adjacent per checkpoint ruling; promote to Adjacent only if a client search targets it",
   "last_checked": "2026-12-04"
  },
  {
@@ -1724,16 +1628,8 @@
   "firm_name": "TAG SLC, LLC",
   "where": "https://www.utah.gov/pmn/sitemap/notice/819823.html; https://www.utah.gov/pmn/sitemap/notice/820727.html",
   "found_by": "S3",
-  "reason": "Unconfirmed",
-  "notes": "Ballpark Station rezones (135-163 W Goltz Ave, 1036 S Jefferson) to R-MU and Sawtooth TAG mixed-use (16 S 800 W), SLC 2023-24. Sponsor brand unknown. Source: Utah PMN agenda search (v1.c).",
-  "last_checked": "2026-12-04"
- },
- {
-  "firm_name": "Liberty Ballpark Owner, LLC",
-  "where": "https://www.utah.gov/pmn/sitemap/notice/828893.html; https://www.utah.gov/pmn/sitemap/notice/835343.html",
-  "found_by": "S3",
-  "reason": "Unconfirmed",
-  "notes": "Owner of Ballpark Apartments, 115 units, 1365 S Jefferson St SLC (2023). Sponsor not traced; candidate for entity search. Source: Utah PMN agenda search (v1.c).",
+  "reason": "Out: for-sale builder",
+  "notes": "Ballpark Station rezones (135-163 W Goltz Ave, 1036 S Jefferson) to R-MU and Sawtooth TAG mixed-use (16 S 800 W), SLC 2023-24. Sponsor brand unknown. Source: Utah PMN agenda search (v1.c). | Triage v1.c: Prolific builder of for-sale townhomes (BSL); not a rental owner. Trace row 133 can be skipped.",
   "last_checked": "2026-12-04"
  },
  {
@@ -1820,8 +1716,8 @@
   "firm_name": "Sixth South Residential (161 W 600 S tower)",
   "where": "https://www.utah.gov/pmn/sitemap/notice/805591.html; https://www.utah.gov/pmn/sitemap/notice/808119.html",
   "found_by": "S3",
-  "reason": "Unconfirmed",
-  "notes": "334-unit, ~380 ft tower, Red Lion block master plan, SLC (2023). Developer not named in agendas. Source: Utah PMN agenda search (v1.c).",
+  "reason": "Out: proposal/land only",
+  "notes": "334-unit, ~380 ft tower, Red Lion block master plan, SLC (2023). Developer not named in agendas. Source: Utah PMN agenda search (v1.c). | Triage v1.c: Proposal only; developer unnamed",
   "last_checked": "2026-12-04"
  },
  {
@@ -1836,8 +1732,8 @@
   "firm_name": "Miller General Contractors LLC",
   "where": "https://www.utah.gov/pmn/sitemap/notice/805897.html",
   "found_by": "S3",
-  "reason": "Unconfirmed",
-  "notes": "Rezone to DT1 for new apartment building, 466 S 100 W Provo (2023). Contractor-developer; single project. Source: Utah PMN agenda search (v1.c).",
+  "reason": "Out: contractor",
+  "notes": "Rezone to DT1 for new apartment building, 466 S 100 W Provo (2023). Contractor-developer; single project. Source: Utah PMN agenda search (v1.c). | Triage v1.c: General contractor (Sugar House S-Line 77u per BSL); Provo rezone a single build.",
   "last_checked": "2026-12-04"
  },
  {
@@ -1852,8 +1748,8 @@
   "firm_name": "Patriot Services Group (Pax Station Apartments LLC)",
   "where": "https://www.utah.gov/pmn/sitemap/notice/1027553.html; https://www.utah.gov/pmn/sitemap/notice/1027919.html",
   "found_by": "S3",
-  "reason": "Unconfirmed",
-  "notes": "Florida 501(c)(3) sole member of Pax Station Apartments LLC, 272-unit MF at 203 W Paxton Ave SLC, PFA bond financing (2025). Nonprofit bond-owner model -> Adjacent if confirmed. Source: Utah PMN agenda search (v1.c).",
+  "reason": "Parked: Adjacent type (not a focus)",
+  "notes": "Florida 501(c)(3) sole member of Pax Station Apartments LLC, 272-unit MF at 203 W Paxton Ave SLC, PFA bond financing (2025). Nonprofit bond-owner model -> Adjacent if confirmed. Source: Utah PMN agenda search (v1.c). | Triage v1.c: PM / lender / nonprofit / senior-only / LIHTC: Adjacent per checkpoint ruling; promote to Adjacent only if a client search targets it",
   "last_checked": "2026-12-04"
  },
  {
@@ -1876,8 +1772,8 @@
   "firm_name": "Alta Terra Real Estate, LLC",
   "where": "https://www.utah.gov/pmn/sitemap/notice/801875.html; https://www.utah.gov/pmn/sitemap/notice/816879.html",
   "found_by": "S3",
-  "reason": "Unconfirmed",
-  "notes": "Trolley North 8-story new construction, 675 E 500 S SLC (2023). Sponsor not traced. Source: Utah PMN agenda search (v1.c).",
+  "reason": "Out: duplicate",
+  "notes": "Trolley North 8-story new construction, 675 E 500 S SLC (2023). Sponsor not traced. Source: Utah PMN agenda search (v1.c). | Triage v1.c: Same as AltaTerra Real Estate lead (Trolley North owner entity)",
   "last_checked": "2026-12-04"
  },
  {

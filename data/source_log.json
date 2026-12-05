@@ -528,5 +528,15 @@
   "new_firms": "Artemis re-promoted to Tier 3 (3 Utah assets); 10 new leads incl. unnamed Logan group (5 assets) and Centerville group (2)",
   "notes": "~10 of 40 rows individual-only (no company layer). Residential principal addresses scrubbed on import. NALS 2 assets registry-confirmed but every NALS page bot-walled -> held on Leads.",
   "date": "2026-12-05"
+ },
+ {
+  "channel": "Triage",
+  "source_name": "Leads triage: local press corpora (BSL/REBusinessOnline/Park Record, 5,082 posts) re-scan + targeted web search + firm/directory pages",
+  "url_or_query": "data/leads.json (219 open leads at start)",
+  "pages_reviewed": "~40 searches, ~30 pages opened (many 403)",
+  "firms_found": "13 promotions",
+  "new_firms": "Tier 1: Triton Investments, Millstream Partners, Lionel Partners, OZ Development, Garn Development, Red Gate Properties, Unified Real Estate; Tier 3: Bronstein, Ball Ventures, Lincoln Avenue (re), Endeavor (re); Adjacent: Ivory Innovations",
+  "notes": "Closed 36 (sellers, proposals, contractors, duplicates, defunct, no-MF) and parked 25 Adjacent-type. Many confirming pages bot-walled (Foulger-Pratt, BBB, apartments.com, newswire, utahstories, builtin).",
+  "date": "2026-12-05"
  }
 ]
