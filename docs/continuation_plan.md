@@ -25,7 +25,7 @@ Ordered by expected value per hour. Each step names the method and the permissio
 | # | Status | Result |
 |---|---|---|
 | 1 | Done | Headless People pass: 71 firms rendered, +6 people (most firms publish no AM title). |
-| 2 | Rows 1–40 done and imported (2026-12-05) | Artemis back to Tier 3; 9 firms confirmed; 10 leads (unnamed Logan group, 5 assets). Rows 41–141 open. NALS held on Leads (pages bot-walled). |
+| 2 | Run 1 (rows 1–40) and run 2 Priority A (50 rows) done and imported | Run 1: Artemis back to Tier 3, 9 confirmations; Logan group = Wasatch Group (via SEC adviser data). Run 2: Kimball Investment (Tier 1), MAXX back to Tier 3, 13 confirmations. Priority B (22 rows, $47–62M) not run; expected yield low. |
 | 3 | Done (SL, Utah, Davis); Weber blocked (interactive) | Utah County mailing-address method tied several LLCs to known sponsors. |
 | 4 | Open | Leads triage (238 rows). |
 | 5 | Done | 32 of 66 Partial rows upgraded; 34 Partial remain where the firm site doesn't show HQ. |

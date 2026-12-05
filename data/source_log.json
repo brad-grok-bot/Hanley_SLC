@@ -568,5 +568,15 @@
   "new_firms": "0",
   "notes": "Low yield: small private developers have thin directory footprints; none are SEC-registered advisers. Remaining HQ gaps need the firm itself or the state registry.",
   "date": "2026-12-05"
+ },
+ {
+  "channel": "S9",
+  "source_name": "Utah entity registry trace run 2, Priority A (50 rows: 32 parcels $63-76M, 9 Form D entities, 9 agenda LLCs) - Claude in Chrome, human-solved Cloudflare checks",
+  "url_or_query": "handoff/entity_trace_run2.csv -> handoff/entity_trace_results_run2.csv",
+  "pages_reviewed": "50 entity records",
+  "firms_found": "13 existing firms confirmed/strengthened (ICO x2, Lowe x2, Weidner, Hamilton, Triton, Gardner, Bronstein, Red Gate, Greystar, Wright/Block 44, WRG x2)",
+  "new_firms": "Kimball Investment Company (Tier 1, own site); MAXX Properties re-promoted Tier 3 (2nd asset); Soar Capital Group named (SCG); 10 new leads",
+  "notes": "~14 of 50 rows individual-only; 6 Form D/agenda entities not in Utah registry. Address matching to firm-site footers did most of the work (Lowe 2170 S McClelland, Kimball 1000 S Main, Bronstein Queens Blvd). Individual names and home addresses scrubbed on import. Priority B (22 rows) not run.",
+  "date": "2026-12-05"
  }
 ]

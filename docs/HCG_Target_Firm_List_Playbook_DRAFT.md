@@ -103,7 +103,9 @@ Saturation pattern: search sweeps produced roughly 1 new firm per 3–5 queries 
   
   Keep a running address → firm table (build it from Form D issuer addresses and firm-site footers) and check every trace row against it.
 - **Repeat offices with only individuals behind them** (e.g., one Logan suite tied to 5 assets) are high-value Leads. Name them through a county recorder or by asking the client; don't guess.
-- On import, blank out residential principal addresses for individual-only rows.
+- On import, blank out residential principal addresses for individual-only rows, and remove individuals' names the operator recorded.
+- Run 2 (50 rows, parcels $63–76M plus Form D and agenda entities): about 30% confirmed firms already on the list, 2 changed tiers (Kimball new, MAXX re-promoted), about 30% individual-only, and 12% not in the Utah registry (Delaware SPVs). Diminishing returns below about $60M per parcel.
+- After each run, check every principal office address against firm-site contact pages. That's how Lowe (2170 S McClelland), Kimball (1000 S Main) and Bronstein were resolved.
 
 ## 5. Tier and field rules learned
 

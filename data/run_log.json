@@ -96,5 +96,12 @@
   "end": "2026-12-05",
   "notes": "Wasatch Group resolved as Logan-suite owner of 5 traced assets; moved Tier 1 -> Tier 2 (corporate HQ Logan, residential HQ West Valley City). JB1 Holdings tied to Wasatch Residential Group by address. Firms 141 (T1 76 / T2 11 / T3 32 / Adj 22).",
   "date": "2026-12-05"
+ },
+ {
+  "phase": "v1.c step 2 import: entity trace run 2 (Priority A)",
+  "start": "2026-12-05",
+  "end": "2026-12-05",
+  "notes": "+1 Tier 1 (Kimball Investment), MAXX back to Tier 3; 13 firms strengthened; Wright/Cole West affiliation found (Block 44). Firms 144 (T1 78 / T2 11 / T3 33 / Adj 22); leads 244.",
+  "date": "2026-12-05"
  }
 ]
