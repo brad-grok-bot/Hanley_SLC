@@ -75,5 +75,12 @@
   "end": "2026-12-04",
   "notes": "Partial->Verified 32 firms from own-site HQ pages. S3 PMN agenda search: +3 Tier 1 (Overland, Wright, Flagship), Lake Union back to Tier 3 (2nd SLC asset: Unico), Edge Homes Adjacent; confirmations added to Woodbury, Six Ridge, Mountain States. 21 leads. Firms 127 (T1 70 / T2 10 / T3 26 / Adj 21).",
   "date": "2026-12-04"
+ },
+ {
+  "phase": "v1.c step 2 import: entity trace rows 1-40",
+  "start": "2026-12-05",
+  "end": "2026-12-05",
+  "notes": "Imported Chrome entity-trace results; agent-confirmed against firm sites/addresses. Artemis back to Tier 3; 9 confirmations; 10 leads. Firms 128 (T1 70 / T2 10 / T3 27 / Adj 21). Rows 41-141 untraced.",
+  "date": "2026-12-05"
  }
 ]

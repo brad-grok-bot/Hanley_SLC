@@ -16,14 +16,14 @@
   "size_source": "https://www.blaser-ventures.com/about-blaser-ventures",
   "website": "https://www.blaser-ventures.com/",
   "source_url": "https://buildingsaltlake.com/south-salt-lake-planned-a-new-downtown-can-these-projects-breathe-life-into-it/",
-  "other_sources": "https://buildingsaltlake.com/looking-ahead-2025-what-were-expecting-in-the-new-year/; https://www.walkerdunlop.com/news/170-million-salt-lake-city-financing; https://www.utah.gov/pmn/files/1426855.pdf; https://buildingsaltlake.com/here-are-the-details-for-a-rare-east-side-affordable-housing-project/; https://buildingsaltlake.com/will-it-be-affordable-yes-these-projects-promise-low-income-housing/; https://utahhousingcorp.org/pdf/2026_Credit_Awards.pdf",
+  "other_sources": "https://buildingsaltlake.com/looking-ahead-2025-what-were-expecting-in-the-new-year/; https://www.walkerdunlop.com/news/170-million-salt-lake-city-financing; https://www.utah.gov/pmn/files/1426855.pdf; https://buildingsaltlake.com/here-are-the-details-for-a-rare-east-side-affordable-housing-project/; https://buildingsaltlake.com/will-it-be-affordable-yes-these-projects-promise-low-income-housing/; https://utahhousingcorp.org/pdf/2026_Credit_Awards.pdf; https://slco.org/assessor/new/valuationInfoExpanded.cfm?parcel_id=15014510130000",
   "found_by": "S1; S2; S3; S4",
   "status": "Active",
   "parent_company": "",
   "verification": "Verified",
   "people_found": "None published",
-  "notes": "SLC-based developer; Market Center 478 affordable units (South Salt Lake); Silos with Lowe Property Group. Founder Brandon Blaser also owns BCG Holdings - check whether same AM team. | W&D 2025: SLC-based, 400+ affordable units in progress; Post District refi partner. | S3: Market Center (State St, SSL) incl. 255-unit building. | MERGED SLC-004 (BCG Holdings): BCG Holdings owned by Brandon Blaser (Blaser Ventures); single team. Prior notes: Owned by Brandon Blaser (see Blaser Ventures). Owner of Victory Heights 88-unit LIHTC conversion. Possible merge with Blaser Ventures in Phase 4. | UHC 2026: SSL Affordable Phase I 255u (applicant BCG ARC Fund).",
-  "last_checked": "2026-12-04"
+  "notes": "SLC-based developer; Market Center 478 affordable units (South Salt Lake); Silos with Lowe Property Group. Founder Brandon Blaser also owns BCG Holdings - check whether same AM team. | W&D 2025: SLC-based, 400+ affordable units in progress; Post District refi partner. | S3: Market Center (State St, SSL) incl. 255-unit building. | MERGED SLC-004 (BCG Holdings): BCG Holdings owned by Brandon Blaser (Blaser Ventures); single team. Prior notes: Owned by Brandon Blaser (see Blaser Ventures). Owner of Victory Heights 88-unit LIHTC conversion. Possible merge with Blaser Ventures in Phase 4. | UHC 2026: SSL Affordable Phase I 255u (applicant BCG ARC Fund). | Entity trace (Utah registry, Claude-in-Chrome run, rows 1-40, Dec 2026): BB NAC Apartments LLC (550-570 S 300 W, ~$183M, Post District block) - principal office 386 W 500 S Ste 100 on same block; trace operator matched manager to Blaser. Likely Post District Residences (BCG/Blaser with Bridge). Tentative.",
+  "last_checked": "2026-12-05"
  },
  {
   "firm_id": "SLC-002",
@@ -354,14 +354,14 @@
   "size_source": "",
   "website": "https://www.cottonwoodcommunities.com/",
   "source_url": "https://www.northmarq.com/transactions/sugarmont-apartments-sale-2025-06",
-  "other_sources": "https://buildingsaltlake.com/millcreek-town-center-update-in-pictures/; https://www.sec.gov/Archives/edgar/data/1692951/000169295126000004/",
+  "other_sources": "https://buildingsaltlake.com/millcreek-town-center-update-in-pictures/; https://www.sec.gov/Archives/edgar/data/1692951/000169295126000004/; https://slco.org/assessor/new/valuationInfoExpanded.cfm?parcel_id=16294280180000",
   "found_by": "S1; S2; S5; S6; S9",
   "status": "Active",
   "parent_company": "",
   "verification": "Verified",
   "people_found": "Stand-in",
-  "notes": "Non-listed REIT HQ SLC; sold Sugarmont (341 units) to Centerspace 2025 and retained as PM; Richmond Apartments Millcreek. | S9 Utah Co.: AF III QOZB LLC (800 E 620 S American Fork, ~$74M) mails to 1245 Brickyard Rd (Cottonwood HQ).",
-  "last_checked": "2026-12-04"
+  "notes": "Non-listed REIT HQ SLC; sold Sugarmont (341 units) to Centerspace 2025 and retained as PM; Richmond Apartments Millcreek. | S9 Utah Co.: AF III QOZB LLC (800 E 620 S American Fork, ~$74M) mails to 1245 Brickyard Rd (Cottonwood HQ). | Entity trace (Utah registry, Claude-in-Chrome run, rows 1-40, Dec 2026): Villas at Millcreek LLC (~$111M) manager = Cottonwood Richmond at Millcreek QOF LLC, 1245 Brickyard Rd.",
+  "last_checked": "2026-12-05"
  },
  {
   "firm_id": "SLC-021",
@@ -588,14 +588,14 @@
   "size_source": "",
   "website": "https://woodburycorp.com/",
   "source_url": "https://buildingsaltlake.com/woodbury-moves-forward-with-1200-units-in-south-salt-lakes-new-downtown/",
-  "other_sources": "https://buildingsaltlake.com/looking-ahead-2025-what-were-expecting-in-the-new-year/; https://rebusinessonline.com/gelt-venture-partners-buys-142-unit-apartment-community-in-american-fork-utah/; https://rebusinessonline.com/keybank-provides-68-3m-refinancing-for-seniors-housing-property-in-salt-lake-city/; https://www.sec.gov/Archives/edgar/data/1830340/000183034022000001/; https://www.utahcounty.gov/landrecords/Abstract.asp?av_serial=405240001; https://www.utah.gov/pmn/sitemap/notice/908071.html; https://www.utah.gov/pmn/sitemap/notice/909277.html",
+  "other_sources": "https://buildingsaltlake.com/looking-ahead-2025-what-were-expecting-in-the-new-year/; https://rebusinessonline.com/gelt-venture-partners-buys-142-unit-apartment-community-in-american-fork-utah/; https://rebusinessonline.com/keybank-provides-68-3m-refinancing-for-seniors-housing-property-in-salt-lake-city/; https://www.sec.gov/Archives/edgar/data/1830340/000183034022000001/; https://www.utahcounty.gov/landrecords/Abstract.asp?av_serial=405240001; https://www.utah.gov/pmn/sitemap/notice/908071.html; https://www.utah.gov/pmn/sitemap/notice/909277.html; https://slco.org/assessor/new/valuationInfoExpanded.cfm?parcel_id=16294030020000",
   "found_by": "S1; S2; S5; S9",
   "status": "Active",
   "parent_company": "",
   "verification": "Verified",
   "people_found": "Yes",
-  "notes": "1,200 units South Salt Lake downtown; West Village 500 units (took over from Urban Alfandre). | S9 Utah Co.: UVU Student Housing LLC (The Green on Campus Drive, Orem, ~$141M) and FB DevCo1 LLC (2 Vineyard parcels) mail to 2733 E Parleys Way Ste 300 = address of Woodbury Capital Legacy Fund (Form D). | S3: applicant for North 300 West LLC, 218-unit MF at 336 W Bugatti Dr / 2252 S 300 W, South Salt Lake (2024). JV partner in Utah City (Flagship).",
-  "last_checked": "2026-12-04"
+  "notes": "1,200 units South Salt Lake downtown; West Village 500 units (took over from Urban Alfandre). | S9 Utah Co.: UVU Student Housing LLC (The Green on Campus Drive, Orem, ~$141M) and FB DevCo1 LLC (2 Vineyard parcels) mail to 2733 E Parleys Way Ste 300 = address of Woodbury Capital Legacy Fund (Form D). | S3: applicant for North 300 West LLC, 218-unit MF at 336 W Bugatti Dr / 2252 S 300 W, South Salt Lake (2024). JV partner in Utah City (Flagship). | Entity trace (Utah registry, Claude-in-Chrome run, rows 1-40, Dec 2026): Brickyard 32 QOZB LLC (1111 E Brickyard Rd, ~$86M) manager = Woodbury Corporation.",
+  "last_checked": "2026-12-05"
  },
  {
   "firm_id": "SLC-030",
@@ -692,14 +692,14 @@
   "size_source": "",
   "website": "https://www.hamiltonpartners.com/",
   "source_url": "https://buildingsaltlake.com/downtown-update-in-pictures/",
-  "other_sources": "https://www.hamiltonpartners.com/contact-us/",
+  "other_sources": "https://www.hamiltonpartners.com/contact-us/; https://slco.org/assessor/new/valuationInfoExpanded.cfm?parcel_id=28073310040000",
   "found_by": "S1",
   "status": "Active",
   "parent_company": "",
   "verification": "Verified",
   "people_found": "None published",
-  "notes": "RIO 210 units (60 affordable) with dbURBAN Communities | v1.c: own contact page shows corporate HQ Itasca IL and a Salt Lake City office -> moved Tier 1 to Tier 2.",
-  "last_checked": "2026-12-04"
+  "notes": "RIO 210 units (60 affordable) with dbURBAN Communities | v1.c: own contact page shows corporate HQ Itasca IL and a Salt Lake City office -> moved Tier 1 to Tier 2. | Entity trace (Utah registry, Claude-in-Chrome run, rows 1-40, Dec 2026): East Village 3 LLC (Sandy, ~$88M) member HPUTA East Village 3 LLC at 300 Park Blvd Ste 201 Itasca IL = Hamilton HQ address on own contact page -> Utah MF asset confirmed.",
+  "last_checked": "2026-12-05"
  },
  {
   "firm_id": "SLC-035",
@@ -1134,14 +1134,14 @@
   "size_source": "https://www.nmhc.org/research-insight/the-nmhc-50/top-50-lists/2026-top-owners/",
   "website": "https://www.weidner.com/",
   "source_url": "https://buildingsaltlake.com/lehi-apartment-complex-sells-for-130m-in-record-utah-county-deal/",
-  "other_sources": "https://www.utahbusiness.com/press-releases/2026/10/23/cushman-wakefield-arranges-130-million-sale-of-440-unit-seasons-of-traverse-mountain-apartment-community-in-lehi-utah/; https://www.multifamilybiz.com/pressreleases/14305/weidner_apartment_homes_expands_in_the_salt_lake_c; https://www.nmhc.org/research-insight/the-nmhc-50/top-50-lists/2026-top-owners/; https://www.rhautah.org/board-of-directors",
+  "other_sources": "https://www.utahbusiness.com/press-releases/2026/10/23/cushman-wakefield-arranges-130-million-sale-of-440-unit-seasons-of-traverse-mountain-apartment-community-in-lehi-utah/; https://www.multifamilybiz.com/pressreleases/14305/weidner_apartment_homes_expands_in_the_salt_lake_c; https://www.nmhc.org/research-insight/the-nmhc-50/top-50-lists/2026-top-owners/; https://www.rhautah.org/board-of-directors; https://slco.org/assessor/new/valuationInfoExpanded.cfm?parcel_id=27112260380000; https://slco.org/assessor/new/valuationInfoExpanded.cfm?parcel_id=16191550280000",
   "found_by": "S1; S2; S6; S9",
   "status": "Active",
   "parent_company": "",
   "verification": "Partial",
   "people_found": "None published",
-  "notes": "72k units/13 states; bought 440-unit Lehi community for $130M (2026). Check Utah regional office (could be Tier 2). | RHA board: Area Director (801 number) suggests Utah regional team -> possible Tier 2.",
-  "last_checked": "2026-12-04"
+  "notes": "72k units/13 states; bought 440-unit Lehi community for $130M (2026). Check Utah regional office (could be Tier 2). | RHA board: Area Director (801 number) suggests Utah regional team -> possible Tier 2. | Entity trace (Utah registry, Claude-in-Chrome run, rows 1-40, Dec 2026): River Oaks on Riverside (Sandy, ~$110M) and State Street Apartments (South Salt Lake, ~$88M) both managed by Weidner Capital Management / Weidner Real Estate Holdings -> 3+ Utah assets with Lehi 440u.",
+  "last_checked": "2026-12-05"
  },
  {
   "firm_id": "SLC-062",
@@ -1264,14 +1264,14 @@
   "size_source": "https://www.truamerica.com/our_team/robert-e-hart/",
   "website": "https://www.truamerica.com/",
   "source_url": "https://rebusinessonline.com/truamerica-buys-288-unit-the-falls-at-canyon-rim-apartments-in-south-ogden-utah/",
-  "other_sources": "https://rebusinessonline.com/truamerica-multifamily-acquires-276-unit-multifamily-community-near-salt-lake-city/",
+  "other_sources": "https://rebusinessonline.com/truamerica-multifamily-acquires-276-unit-multifamily-community-near-salt-lake-city/; https://slco.org/assessor/new/valuationInfoExpanded.cfm?parcel_id=08362050470000",
   "found_by": "S2; S9",
   "status": "Active",
   "parent_company": "",
   "verification": "Verified",
   "people_found": "Yes",
-  "notes": "Falls at Hunters Pointe 276 (Sandy, 2021); Falls at Canyon Rim 288 (South Ogden, 2024). | S9: TA Falls Fee Owner (Sandy), PR TA Country Lake Owner (Millcreek) -> 3rd Utah asset.",
-  "last_checked": "2026-12-04"
+  "notes": "Falls at Hunters Pointe 276 (Sandy, 2021); Falls at Canyon Rim 288 (South Ogden, 2024). | S9: TA Falls Fee Owner (Sandy), PR TA Country Lake Owner (Millcreek) -> 3rd Utah asset. | Entity trace (Utah registry, Claude-in-Chrome run, rows 1-40, Dec 2026): MWCLF Harvest TRS LLC (550 N 300 W SLC, ~$85M) has no officers listed; agent office 11755 Wilshire Blvd Ste 2100 LA (TruAmerica HQ area). Address match only - possible 4th asset.",
+  "last_checked": "2026-12-05"
  },
  {
   "firm_id": "SLC-070",
@@ -2434,14 +2434,14 @@
   "size_source": "https://millburncompany.com/about/",
   "website": "https://millburncompany.com/",
   "source_url": "https://millburncompany.com/about/",
-  "other_sources": "https://millburncompany.com/properties/northshore-apartments/; https://www.sec.gov/Archives/edgar/data/1884496/000188449621000001/",
+  "other_sources": "https://millburncompany.com/properties/northshore-apartments/; https://www.sec.gov/Archives/edgar/data/1884496/000188449621000001/; https://slco.org/assessor/new/valuationInfoExpanded.cfm?parcel_id=26362530050000; https://slco.org/assessor/new/valuationInfoExpanded.cfm?parcel_id=26034760020000",
   "found_by": "S5; S9",
   "status": "Active",
   "parent_company": "",
   "verification": "Verified",
   "people_found": "None published",
-  "notes": "SLC-based A/B MF acquirer in secondary/tertiary markets since 2010; site cites ~12.9k units. Form D cluster of ~40 property LLCs at 15 W South Temple #640 (GP Millburn 2025 LLC). Northshore Apartments (Lehi area). | S9 assessor: Woodgate at Jordan Landing (WJ), Sorella (Herriman, JSM), Valley View Apartments (Magna), RWK Turnberry (Millcreek) match Millburn Form D LLC names -> Utah MF holdings. | People: team page lists Principal and CIO (Sage Sawyer), Principal and COO (Jessica Barton) - titles only, bios not published, so not recorded. | S9 Utah Co.: LRE Crest SPE LLC (Provo, ~$62M) mails to 15 W South Temple Ste 640.",
-  "last_checked": "2026-12-04"
+  "notes": "SLC-based A/B MF acquirer in secondary/tertiary markets since 2010; site cites ~12.9k units. Form D cluster of ~40 property LLCs at 15 W South Temple #640 (GP Millburn 2025 LLC). Northshore Apartments (Lehi area). | S9 assessor: Woodgate at Jordan Landing (WJ), Sorella (Herriman, JSM), Valley View Apartments (Magna), RWK Turnberry (Millcreek) match Millburn Form D LLC names -> Utah MF holdings. | People: team page lists Principal and CIO (Sage Sawyer), Principal and COO (Jessica Barton) - titles only, bios not published, so not recorded. | S9 Utah Co.: LRE Crest SPE LLC (Provo, ~$62M) mails to 15 W South Temple Ste 640. | Entity trace (Utah registry, Claude-in-Chrome run, rows 1-40, Dec 2026): HTC Apartments SPE LLC (Herriman, ~$91M; manager Herriman Management LLC) and Wilshire Place Property Owner LLC (West Jordan, ~$78M) use 15 W South Temple Ste 640 = Millburn office (Form D). Address match only - likely Millburn assets.",
+  "last_checked": "2026-12-05"
  },
  {
   "firm_id": "SLC-133",
@@ -2954,14 +2954,14 @@
   "size_source": "",
   "website": "https://www.icocompanies.com/",
   "source_url": "https://www.icocompanies.com/firm",
-  "other_sources": "https://www.rhautah.org/board-of-directors; https://www.utah.gov/pmn/files/1496935.pdf; https://www.utahcounty.gov/landrecords/Abstract.asp?av_serial=570780016",
+  "other_sources": "https://www.rhautah.org/board-of-directors; https://www.utah.gov/pmn/files/1496935.pdf; https://www.utahcounty.gov/landrecords/Abstract.asp?av_serial=570780016; https://slco.org/assessor/new/valuationInfoExpanded.cfm?parcel_id=22053760110000",
   "found_by": "S6; S3; S9",
   "status": "Active",
   "parent_company": "Sister company of Ivory Homes (Clark Ivory, Chairman)",
   "verification": "Verified",
   "people_found": "None published",
-  "notes": "Ivory family commercial & multifamily arm: develops, builds, owns (own account/JV) and manages apartments; ~17 communities Kaysville-Provo (directory). Resolves Ivory Development lead for MF. | S3: Draper PC Oct 2026 plat amendment ~18 ac on behalf of ICO Multifamily Holdings (with Ivory Innovations, CTA Draper LLC). | S9: ICO Fairbourne Station II (WVC), ICO Fort Union (Cottonwood Hts). | S9 Utah Co.: owner mailing address 3401 N Center St Ste 300 Lehi (= ICO office per own site) on Woodtusk LLC (730 E 950 S Orem, ~$104M), Woodtusk 8&8, Woodtusk Devon, Woodtusk III (Orem), Residences at Monte Vista (Orem), ICO Holbrook (Lehi).",
-  "last_checked": "2026-12-04"
+  "notes": "Ivory family commercial & multifamily arm: develops, builds, owns (own account/JV) and manages apartments; ~17 communities Kaysville-Provo (directory). Resolves Ivory Development lead for MF. | S3: Draper PC Oct 2026 plat amendment ~18 ac on behalf of ICO Multifamily Holdings (with Ivory Innovations, CTA Draper LLC). | S9: ICO Fairbourne Station II (WVC), ICO Fort Union (Cottonwood Hts). | S9 Utah Co.: owner mailing address 3401 N Center St Ste 300 Lehi (= ICO office per own site) on Woodtusk LLC (730 E 950 S Orem, ~$104M), Woodtusk 8&8, Woodtusk Devon, Woodtusk III (Orem), Residences at Monte Vista (Orem), ICO Holbrook (Lehi). | Entity trace (Utah registry, Claude-in-Chrome run, rows 1-40, Dec 2026): 900 East Ivy Place LLC (Murray, ~$94M) co-manager office 3401 N Center St Ste 300 Lehi = ICO address. Address match only.",
+  "last_checked": "2026-12-05"
  },
  {
   "firm_id": "SLC-152",
@@ -3246,8 +3246,8 @@
   "parent_company": "",
   "verification": "Partial",
   "people_found": "",
-  "notes": "Seattle-based; The Journeyman 184 units (Granary). Check for SLC office. | v1.c re-promoted: 2nd SLC MF project = Unico mixed-use residential (203/250 E 200 S, D-1, ~129 ft), Lake Union representing owner (PMN 2023). Meets 2+ asset bar.",
-  "last_checked": "2026-12-04"
+  "notes": "Seattle-based; The Journeyman 184 units (Granary). Check for SLC office. | v1.c re-promoted: 2nd SLC MF project = Unico mixed-use residential (203/250 E 200 S, D-1, ~129 ft), Lake Union representing owner (PMN 2023). Meets 2+ asset bar. | Entity trace (Utah registry, Claude-in-Chrome run, rows 1-40, Dec 2026): Granary Apartments Ground Lessor LLC (340 W 700 S, ~$90M) member office Dallas (2801 N Harwood St) - ground-lease investor, not sponsor.",
+  "last_checked": "2026-12-05"
  },
  {
   "firm_id": "SLC-162",
@@ -3300,5 +3300,31 @@
   "people_found": "None published",
   "notes": "Spearheads Utah City, 700-acre Vineyard master plan (JV with Woodbury Corp.). 120 Bend + 220 Bend apartments open (452 units incl. townhomes); Flagborough LLC site plans for 418 MF units on Downtown Blocks 8 & 14 (2023). HQ city not confirmed (Utah-based per all sources; theflagshipcompanies.com and flagshipcompanies.com parked). Not the Lehi homebuilder Flagship Homes.",
   "last_checked": "2026-12-04"
+ },
+ {
+  "firm_id": "SLC-118",
+  "firm_name": "Artemis Real Estate Partners",
+  "aliases": "",
+  "tier": "Tier 3",
+  "firm_type": "Investment manager/Private equity",
+  "asset_class": "Multifamily; diversified",
+  "multifamily_focus": "Significant",
+  "hq_city": "Chevy Chase",
+  "hq_state": "MD",
+  "utah_presence": "Owns assets (JV)",
+  "utah_locations": "West Valley City",
+  "size_band_units": "",
+  "aum": "",
+  "size_source": "",
+  "website": "",
+  "source_url": "https://www.berkadia.com/news/enclave-at-redwood-west-valley-city-ut-sold-and-financed-by-berkadia-2024/",
+  "other_sources": "https://slco.org/assessor/new/valuationInfoExpanded.cfm?parcel_id=27362290030000; https://slco.org/assessor/new/valuationInfoExpanded.cfm?parcel_id=21121290310000",
+  "found_by": "S2; S9",
+  "status": "Active",
+  "parent_company": "",
+  "verification": "Partial",
+  "people_found": "",
+  "notes": "JV with Preserve Partners bought 486-unit Enclave at Redwood (WVC, 2024). Single Utah asset found; meaningfulness to confirm. | v1.c re-promoted: Entity trace (Utah registry, Claude-in-Chrome run, rows 1-40, Dec 2026) ties 12588 S Pony Express Rd Owner LLC (Draper, ~$110M) and AI 4800 Lofts Owner LLC (Murray, ~$89M) to Artemis entities at 5404 Wisconsin Ave Ste 1000, Chevy Chase MD -> 3 Utah assets. New assets evidenced by registry only (no press found).",
+  "last_checked": "2026-12-05"
  }
 ]

@@ -518,5 +518,15 @@
   "new_firms": "5 firms (Overland Group, Wright Development Group, The Flagship Companies, Lake Union re-promoted, Edge Homes -> Adjacent); 21 new leads; 10 LLCs added to entity-trace queue",
   "notes": "2,086 statewide notices -> 1,146 in 5 counties -> 1,838 MF agenda items. Public-body pages show only 6 months; use search form. ~1 min per search page. Staff emails/phones masked; no individuals stored. Clutch blocked (403 Cloudflare) - stopped.",
   "date": "2026-12-04"
+ },
+ {
+  "channel": "S9",
+  "source_name": "Utah Division of Corporations entity search - manual trace via Claude in Chrome (operator solved Cloudflare checks by hand)",
+  "url_or_query": "https://businessregistration.utah.gov/EntitySearch/OnlineEntitySearch (rows 1-40 of handoff/entity_trace_queue.csv)",
+  "pages_reviewed": "40 entity records",
+  "firms_found": "9 existing firms confirmed/strengthened (Weidner x2, Cottonwood, Woodbury, Hamilton, Millburn x2, ICO, Blaser, TruAmerica)",
+  "new_firms": "Artemis re-promoted to Tier 3 (3 Utah assets); 10 new leads incl. unnamed Logan group (5 assets) and Centerville group (2)",
+  "notes": "~10 of 40 rows individual-only (no company layer). Residential principal addresses scrubbed on import. NALS 2 assets registry-confirmed but every NALS page bot-walled -> held on Leads.",
+  "date": "2026-12-05"
  }
 ]

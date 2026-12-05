@@ -714,9 +714,9 @@
  {
   "firm_name": "MAXX Properties",
   "where": "https://rebusinessonline.com/new-york-life-provides-55m-acquisition-loan-for-the-ridge-apartments-near-salt-lake-city/",
-  "found_by": "S2",
+  "found_by": "S2; S9",
   "reason": "Out: below Tier 3 bar (single Utah asset)",
-  "notes": "Was SLC-078 Tier 3. Bought The Ridge 261 units Midvale (2022). HQ to confirm (believed NY). Re-promote if a 2nd Utah MF asset or a local office is found.",
+  "notes": "Entity trace rows 1-40 (Dec 2026): Ridge Apartments TIC I/II (7591 S Union Park Ave, ~$78M) member c/o Maxx Properties, Purchase NY = same asset as The Ridge 261u; no 2nd asset.",
   "last_checked": "2026-12-04"
  },
  {
@@ -805,14 +805,6 @@
   "found_by": "S1",
   "reason": "Out: below Tier 3 bar (single Utah asset)",
   "notes": "Was SLC-114 Tier 3. The Trail 315 units Farmington (2025); offers property and asset management. HQ to confirm. Re-promote if a 2nd Utah MF asset or a local office is found.",
-  "last_checked": "2026-12-04"
- },
- {
-  "firm_name": "Artemis Real Estate Partners",
-  "where": "https://www.berkadia.com/news/enclave-at-redwood-west-valley-city-ut-sold-and-financed-by-berkadia-2024/",
-  "found_by": "S2; S9",
-  "reason": "Out: below Tier 3 bar (single Utah asset)",
-  "notes": "Was SLC-118 Tier 3. JV with Preserve Partners bought 486-unit Enclave at Redwood (WVC, 2024). Single Utah asset found; meaningfulness to confirm. Re-promote if a 2nd Utah MF asset or a local office is found. | S9: AP Enclave Owner LLC confirms holding (single asset).",
   "last_checked": "2026-12-04"
  },
  {
@@ -1578,10 +1570,10 @@
  },
  {
   "firm_name": "NALS Apartment Homes",
-  "where": "https://slco.org/assessor/new/valuationInfoExpanded.cfm?parcel_id=22273530040000",
+  "where": "https://slco.org/assessor/new/valuationInfoExpanded.cfm?parcel_id=22273530040000; https://slco.org/assessor/new/valuationInfoExpanded.cfm?parcel_id=08343030220000",
   "found_by": "S9",
   "reason": "Unconfirmed",
-  "notes": "Pinnacle Highland (Cottonwood Hts, 522u), Pinnacle-Herriman, Pinnacle Highbury (WVC) owner LLCs; NALS (Santa Barbara) as owner per search snippet - nals.com blocked. 3 assets -> Tier 3 once confirmed.",
+  "notes": "Entity trace rows 1-40 (Dec 2026): N/A Pinnacle Highland-80 LP (Cottonwood Hts 522u, ~$119M) GP = NALS Utah LLC; Nevins/Adams-40 LP (1876 W North Temple SLC, ~$82M) GP = NALS Opportunity III LLC; both 920 Garden St Santa Barbara CA. NALS = Nevins, Adams, Lewbel, Schell. 2 registry-confirmed + Pinnacle-Herriman/Highbury (snippet) -> meets Tier 3 bar. HOLD: every openable page naming NALS is bot-walled (nals.com, apartmentsearch, rentcafe, forrent 403) - promote on Hanley OK or one open source.",
   "last_checked": "2026-12-04"
  },
  {
@@ -1605,7 +1597,7 @@
   "where": "data/s9_slco_apartment_parcel_owners.json",
   "found_by": "S9",
   "reason": "Could not identify",
-  "notes": "~70 of 162 large apartment parcels owned by single-asset LLCs not traced (e.g., BB NAC Apartments, BWF Stay SV, JB1 Holdings, Villas at Millcreek, River Oaks on Riverside, Decker Lake QOZB, Sugarhouse Dixon, Zeller Owner, San Moritz/San Marino Apartments, MCP 122 E Sego Lily, WW Daybreak, PCC Sandy, HTC Apartments SPE, AI 4800 Lofts, East Village 3, Brickyard 32 QOZB, The Citizen, Day Dairy Holdings, Wilshire Place, Egate, Station at Gardner Mill, 47Seventy, Talavera at the Junction, Vista 9/11 Apartments, Sandy Slopes, GS AA Draper). Needs Utah entity search (v2).",
+  "notes": "~70 of 162 large apartment parcels owned by single-asset LLCs not traced (e.g., BB NAC Apartments, BWF Stay SV, JB1 Holdings, Villas at Millcreek, River Oaks on Riverside, Decker Lake QOZB, Sugarhouse Dixon, Zeller Owner, San Moritz/San Marino Apartments, MCP 122 E Sego Lily, WW Daybreak, PCC Sandy, HTC Apartments SPE, AI 4800 Lofts, East Village 3, Brickyard 32 QOZB, The Citizen, Day Dairy Holdings, Wilshire Place, Egate, Station at Gardner Mill, 47Seventy, Talavera at the Junction, Vista 9/11 Apartments, Sandy Slopes, GS AA Draper). Needs Utah entity search (v2). | v1.c: rows 1-40 of handoff/entity_trace_queue.csv traced (results in handoff/entity_trace_results.csv); ~10 rows individual-only owners with no company layer.",
   "last_checked": "2026-12-04"
  },
  {
@@ -1903,5 +1895,85 @@
   "reason": "Unconfirmed",
   "notes": "144 S 500 E apartments PD modifications, SLC (2024). Sponsor not traced. Source: Utah PMN agenda search (v1.c).",
   "last_checked": "2026-12-04"
+ },
+ {
+  "firm_name": "Logan investor group (595 S Riverwoods Pkwy Ste 400)",
+  "where": "https://slco.org/assessor/new/valuationInfoExpanded.cfm?parcel_id=21264510030000; https://slco.org/assessor/new/valuationInfoExpanded.cfm?parcel_id=27114260100000; https://slco.org/assessor/new/valuationInfoExpanded.cfm?parcel_id=28304260370000; https://slco.org/assessor/new/valuationInfoExpanded.cfm?parcel_id=21264010060000",
+  "found_by": "S9",
+  "reason": "Could not identify",
+  "notes": "Entity trace rows 1-40 (Dec 2026): San Moritz (Midvale ~$96M), San Marino (South Jordan ~$94M, 321u), Day Dairy Holdings (Draper ~$80M), Talavera at the Junction (Midvale ~$76M) all have the same individual agent/manager at this Logan office; Rivulet Apartment Holdings (American Fork ~$60M) mails there too -> 5 assets, ~$400M. Company name not in registry. BBB snippet lists Froerer Real Estate & Property Management at the same suite (PM firm; ownership unconfirmed). HIGH PRIORITY to name.",
+  "last_checked": "2026-12-05"
+ },
+ {
+  "firm_name": "Centerville investor group (500 N Marketplace Dr Ste 101)",
+  "where": "https://slco.org/assessor/new/valuationInfoExpanded.cfm?parcel_id=27124330040000; https://www.utahcounty.gov/landrecords/Abstract.asp?av_serial=557590001",
+  "found_by": "S9",
+  "reason": "Could not identify",
+  "notes": "Entity trace rows 1-40 (Dec 2026): SK5-Wolverine Crossing LLC (Orem ~$93M) and PCC Sandy LLC (Sandy ~$91M) share individual agent/manager at this Centerville office building. 2 assets; name unknown.",
+  "last_checked": "2026-12-05"
+ },
+ {
+  "firm_name": "MetLife Investment Management",
+  "where": "https://slco.org/assessor/new/valuationInfoExpanded.cfm?parcel_id=28073030010000",
+  "found_by": "S9",
+  "reason": "Out: below Tier 3 bar (single Utah asset)",
+  "notes": "Entity trace rows 1-40 (Dec 2026): MCP 122 E Sego Lilly LLC (Sandy ~$95M) member MetLife Core Property Holdings LLC.",
+  "last_checked": "2026-12-05"
+ },
+ {
+  "firm_name": "Goldman Sachs real estate (USRPI REIT vehicle)",
+  "where": "https://slco.org/assessor/new/valuationInfoExpanded.cfm?parcel_id=16192510010000",
+  "found_by": "S9",
+  "reason": "Out: below Tier 3 bar (single Utah asset)",
+  "notes": "Entity trace rows 1-40 (Dec 2026): Zeller Owner LLC (South Salt Lake ~$98M) manager USRPI REIT Inc., 200 West St NY. Address match to GS only.",
+  "last_checked": "2026-12-05"
+ },
+ {
+  "firm_name": "RDG LLC (Woods Cross)",
+  "where": "https://slco.org/assessor/new/valuationInfoExpanded.cfm?parcel_id=15343770330000",
+  "found_by": "S9",
+  "reason": "Could not identify",
+  "notes": "Entity trace rows 1-40 (Dec 2026): BWF Stay SV Property Owner LLC (West Valley ~$116M) manager RDG LLC, 2262 S 1200 W Ste 102 Woods Cross. Unnamed Davis County sponsor.",
+  "last_checked": "2026-12-05"
+ },
+ {
+  "firm_name": "Decker Lake OZ Fund",
+  "where": "https://slco.org/assessor/new/valuationInfoExpanded.cfm?parcel_id=15271010300000",
+  "found_by": "S9",
+  "reason": "Could not identify",
+  "notes": "Entity trace rows 1-40 (Dec 2026): Decker Lake QOZB LLC (WVC ~$104M) manager Decker Lake OZ Fund LLC, 14034 S 145 E Ste 204 Draper. Sponsor behind fund unknown.",
+  "last_checked": "2026-12-05"
+ },
+ {
+  "firm_name": "EGATE Partners",
+  "where": "https://slco.org/assessor/new/valuationInfoExpanded.cfm?parcel_id=15282760260000",
+  "found_by": "S9",
+  "reason": "Unconfirmed",
+  "notes": "Entity trace rows 1-40 (Dec 2026): EGATE Apartments LLC (WVC, 304u, ~$77M) manager EGATE Partners LLC, SLC (3135 Richmond St). Single asset; managed by NXT Property Management per listing snippet.",
+  "last_checked": "2026-12-05"
+ },
+ {
+  "firm_name": "Willowcove Management (Braemar?)",
+  "where": "https://slco.org/assessor/new/valuationInfoExpanded.cfm?parcel_id=27033770130000",
+  "found_by": "S9",
+  "reason": "Could not identify",
+  "notes": "Entity trace rows 1-40 (Dec 2026): Willowcove International LLC (West Jordan ~$119M) manager Willowcove Management LLC c/o Braemar at the property office. Braemar may be PM only.",
+  "last_checked": "2026-12-05"
+ },
+ {
+  "firm_name": "Doheny-Vidovich, Meadowbrook Partners",
+  "where": "https://slco.org/assessor/new/valuationInfoExpanded.cfm?parcel_id=16202080030000",
+  "found_by": "S9",
+  "reason": "Out: below Tier 3 bar (single Utah asset)",
+  "notes": "Entity trace rows 1-40 (Dec 2026): California family general partnership (Los Altos CA) owning Sugar House asset (~$85M). Not an institutional sponsor.",
+  "last_checked": "2026-12-05"
+ },
+ {
+  "firm_name": "ALS Gateway Farms (Denver-area investor)",
+  "where": "https://slco.org/assessor/new/valuationInfoExpanded.cfm?parcel_id=15011080330000",
+  "found_by": "S9",
+  "reason": "Could not identify",
+  "notes": "Entity trace rows 1-40 (Dec 2026): ALS Gateway Farms LLC et al (505 W 100 S SLC ~$84M); principal office Centennial CO; manager individual.",
+  "last_checked": "2026-12-05"
  }
 ]

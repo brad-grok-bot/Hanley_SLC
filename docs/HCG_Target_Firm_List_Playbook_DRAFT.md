@@ -86,6 +86,24 @@ New firms per channel, by the channel that found each firm first:
 
 Saturation pattern: search sweeps produced roughly 1 new firm per 3–5 queries for a long time, then stopped. Budget about 40 sweep queries.
 
+## 4b. Entity trace (state registry): what the first 40 rows taught
+
+- Run it in a real browser (Claude in Chrome). Cloudflare checkbox challenges recur; a person clicks them, every time. Budget about 2–3 minutes per row.
+- Yield on the top 40 parcels by value:
+  - About 25% confirmed firms already on the list.
+  - About 10% added a Utah asset that changed a tier (Artemis 1 → 3 assets).
+  - About 25% returned only individuals (no company layer).
+  - The rest gave unnamed or address-only sponsors.
+- **Match office addresses, not just names.** The registry often lists only an agent office, and the address does the work:
+  - 15 W South Temple Ste 640 → Millburn
+  - 300 Park Blvd Ste 201 Itasca → Hamilton
+  - 3401 N Center St Lehi → ICO
+  - 2733 E Parleys Way → Woodbury
+  
+  Keep a running address → firm table (build it from Form D issuer addresses and firm-site footers) and check every trace row against it.
+- **Repeat offices with only individuals behind them** (e.g., one Logan suite tied to 5 assets) are high-value Leads. Name them through a county recorder or by asking the client; don't guess.
+- On import, blank out residential principal addresses for individual-only rows.
+
 ## 5. Tier and field rules learned
 
 - **Mark HQ unknown as TBD early, then resolve from the firm site footer or contact page.** A zip code on the site is usually the HQ. A Form D address is a good proxy.
