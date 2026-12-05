@@ -44,4 +44,4 @@ v1.a counts are taken from the locked v1.a JSON.
 
 ## Process docs
 - `docs/SOURCE_MEMORY_HANDOFF.md`: every source and its result; checklist for a new metro.
-- `docs/HCG_Target_Firm_List_Playbook_DRAFT.md`: the process. It will be locked as v1.0 after the CRM comparison.
+- `docs/HCG_Target_Firm_List_Playbook_v1.0.md`: the process. It will be locked as v1.0 after the CRM comparison.

@@ -1,6 +1,6 @@
-# HCG Target-Firm List Build: Agent Playbook (DRAFT v0.9)
+# HCG Target-Firm List Build: Agent Playbook (v1.0, locked 2026-12-05)
 
-Status: draft written from the SLC Multifamily Head of AM run (v1.a, Dec 2026). Lock this playbook as v1.0 after the continuation pass (section 9) confirms the browser steps.
+Status: **v1.0, locked 2026-12-05.** Written from the SLC Multifamily Head of AM run (v1.a → v1c FINAL) and validated against Recruit CRM (v1.b: ~93% recall of CRM firms with Utah multifamily). Later changes go in v1.1+ with a changelog line.
 
 Read first: `docs/SOURCE_MEMORY_HANDOFF.md`. It has source-by-source results and the checklist for scouting sources in a new metro.
 
@@ -167,9 +167,25 @@ Always run the address match first: SEC adviser roster, Form D issuer addresses,
 
 Workbook (Read Me, Firms, People, Leads, Source Log, Run Log), master JSON, checkpoint sample, and a one-page run summary.
 
-## 9. Open items to finish before locking this playbook
+## 9. Validation (v1.b CRM comparison) and what it changed
 
-See the continuation plan in `docs/continuation_plan.md`. Lock this file as v1.0 once:
-- a headless People pass has run,
-- the entity-tracing method is approved,
-- Davis, Weber and Utah county parcels have been tried.
+Lock criteria met:
+- headless People pass run;
+- entity trace approved, for targeted use only;
+- Salt Lake, Utah and Davis county parcels done; Weber is interactive only;
+- CRM comparison done.
+
+**v1.b result (SLC):**
+- The public build found 28 of ~30 CRM firms with Utah multifamily (18 on Firms, 10 on Leads).
+- It missed 2: Harbor Group International and Laguna Point, both out-of-state portfolio owners.
+- 126 of 144 listed firms (69 of 79 Tier 1) were not in the CRM.
+- Full report: `output/v1b_CRM_comparison_2026-12-05.md`.
+
+**Process changes from v1.b:**
+1. **Owner-portfolio check (new standard step, Phase 4).** Large national owners buy through asset-level LLCs and appear mainly in national trade press or paid data, which the build couldn't use. For each NMHC Top 50 owner/operator and each known value-add buyer, search "<firm> <state> apartments", and record any hit as a Lead or Tier 3. Run a human browser pass on blocked deal archives if the spec allows.
+2. **Don't use the CRM as a geographic test set without checking its data.** In SLC, 95%+ of CRM companies had no location, and CRM keyword search for "Utah" returned 0 although Utah contacts existed. Pull all companies and contacts and match locally.
+3. **When importing a finished list into the CRM, set city/state and a market hotlist**, so the next comparison can filter by geography.
+
+## Changelog
+- v0.9 (2026-12-04): draft from v1.a.
+- v1.0 (2026-12-05): added sections 4a (agendas), 4b (entity trace, targeted use), the SEC adviser roster channel, address matching, and the v1.b validation and owner-portfolio check. Source results are in `docs/SOURCE_MEMORY_HANDOFF.md`.

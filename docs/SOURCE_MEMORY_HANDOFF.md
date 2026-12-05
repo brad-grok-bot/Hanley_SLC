@@ -80,6 +80,9 @@ Yield = firms first found by the source. Confirmations = existing firms whose Ut
 - [ ] City/state open-data portals: building permits with applicant/owner names (not tested in SLC; potentially strong)
 - [ ] Run the SEC Form D and adviser-roster filters for the state on day 1
 
+## 3b. CRM comparison (v1.b) lesson
+The public build found ~93% of CRM firms with Utah multifamily. The 2 misses (Harbor Group International, Laguna Point) were out-of-state portfolio owners visible only in national trade press and paid data. In every new metro, add the owner-portfolio check: search each NMHC Top 50 owner and each known value-add buyer by name + state.
+
 ## 4. Not yet tried anywhere (candidates for the next metro)
 - Building-permit open data (applicant/contractor/owner on new MF permits)
 - City-level open-data rental registries or rental licensing lists (some cities publish owner names)
