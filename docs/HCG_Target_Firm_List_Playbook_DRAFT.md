@@ -1,7 +1,8 @@
 # HCG Target-Firm List Build: Agent Playbook (DRAFT v0.9)
 
-Status: draft written from the SLC Multifamily Head of AM run (v1.a, Dec 2026).
-Source-by-source results and the new-metro scouting checklist: `docs/SOURCE_MEMORY_HANDOFF.md` (read first). Lock it as v1.0 after the continuation pass (section 9) confirms the browser steps.
+Status: draft written from the SLC Multifamily Head of AM run (v1.a, Dec 2026). Lock this playbook as v1.0 after the continuation pass (section 9) confirms the browser steps.
+
+Read first: `docs/SOURCE_MEMORY_HANDOFF.md`. It has source-by-source results and the checklist for scouting sources in a new metro.
 
 This playbook turns a search brief into a complete, sourced firm list, plus the people at each firm. It is written for an autonomous agent with a shell, web search, page fetch and a headless browser.
 
