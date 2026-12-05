@@ -89,5 +89,12 @@
   "end": "2026-12-05",
   "notes": "Open leads 219 -> 72 Unconfirmed / 30 Could not identify / 43 single-asset remain. +13 firms (T1 +7, T3 +4 incl. 2 re-promotions, Adj +1); 36 closed, 25 parked as Adjacent-type. Remaining Unconfirmed mostly Form D syndicators (pending LLC run 2), single-project S3 sponsors, and firms whose only sources are bot-walled.",
   "date": "2026-12-05"
+ },
+ {
+  "phase": "v1.c alt-source test (ADV, LinkedIn snippets, CMBS, conferences, job boards)",
+  "start": "2026-12-05",
+  "end": "2026-12-05",
+  "notes": "Wasatch Group resolved as Logan-suite owner of 5 traced assets; moved Tier 1 -> Tier 2 (corporate HQ Logan, residential HQ West Valley City). JB1 Holdings tied to Wasatch Residential Group by address. Firms 141 (T1 76 / T2 11 / T3 32 / Adj 22).",
+  "date": "2026-12-05"
  }
 ]

@@ -82,6 +82,7 @@ New firms per channel, by the channel that found each firm first:
 | S7 hiring signals | 1 | Low discovery, high qualification value (who is hiring AMs now). |
 | S8 EDGAR FTS 10-Ks (city + "apartment") | 0 new, 2 re-promotions | Use it to count REIT assets per market. |
 | S3 planning agendas (v1.a sample; v1.c full PMN agenda search, see 4a) | 0 in v1.a; v1.c: 3 Tier 1 + 1 Tier 3 re-promotion + 1 Adjacent, 21 leads | Strong for **developers and merchant builders** (applicants named in agendas) and for confirming known firms (~30 named). Weak for pure owners/syndicators. Run it after S1/S2 as a developer sweep; about 1 hour in the background. |
+| ADV: SEC adviser roster (monthly IA/ERA CSV; filter state + "Any Real Estate Funds") | 2 leads; resolved 2 unnamed sponsors (Logan group = Wasatch Group; Prosper RED) | High value per minute. Run in Phase 2 with Form D; use its office addresses in the address → firm table. |
 | S10 bio and JV snowball | 0 | Past employers are mostly national firms and banks. Keep it cheap. |
 
 Saturation pattern: search sweeps produced roughly 1 new firm per 3–5 queries for a long time, then stopped. Budget about 40 sweep queries.

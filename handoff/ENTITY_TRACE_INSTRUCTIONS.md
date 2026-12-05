@@ -66,7 +66,9 @@ About 2–3 minutes per entity, so roughly 2 hours for the top 40 and 5 hours fo
 | 9757 NE Juanita Dr, Kirkland WA | Weidner |
 | 5404 Wisconsin Ave Ste 1000, Chevy Chase MD | Artemis Real Estate Partners |
 | 920 Garden St, Santa Barbara CA | NALS |
-| 595 S Riverwoods Pkwy Ste 400, Logan | Logan group (unnamed). Please try to get the company name. |
+| 595 S Riverwoods Pkwy Ste 400, Logan | The Wasatch Group (resolved: corporate HQ) |
+| 620 S State St, SLC | Wasatch Residential Group (a separate firm) |
+| 3200 Club House Dr, Lehi | My Prosper Team / Prosper RED |
 | 500 N Marketplace Dr Ste 101, Centerville | Centerville group (unnamed) |
 
 Same privacy rules as run 1: record individuals only as `individual`, and never record a home address.

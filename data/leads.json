@@ -947,8 +947,8 @@
   "firm_name": "Prosper RED",
   "where": "https://www.sec.gov/Archives/edgar/data/2012908/000201290824000001/",
   "found_by": "S5",
-  "reason": "Could not identify",
-  "notes": "Lehi (3200 Club House Dr); Prosper RED I-IX + Avondale Commons Apartments LLC.",
+  "reason": "Unconfirmed",
+  "notes": "Lehi (3200 Club House Dr); Prosper RED I-IX + Avondale Commons Apartments LLC. | v1.c SEC adviser data: sponsor = My Prosper Team (Prosper Wealth Solutions LLC, CRD 311144), 3200 Club House Dr Ste 125 Lehi - same address as Form D issuers; 7 real estate funds, ~$37M gross assets. Small wealth-advisor-sponsored syndicator; MF asset type only from entity names (Avondale Commons Apartments).",
   "last_checked": "2026-12-04"
  },
  {
@@ -1785,14 +1785,6 @@
   "last_checked": "2026-12-04"
  },
  {
-  "firm_name": "Logan investor group (595 S Riverwoods Pkwy Ste 400)",
-  "where": "https://slco.org/assessor/new/valuationInfoExpanded.cfm?parcel_id=21264510030000; https://slco.org/assessor/new/valuationInfoExpanded.cfm?parcel_id=27114260100000; https://slco.org/assessor/new/valuationInfoExpanded.cfm?parcel_id=28304260370000; https://slco.org/assessor/new/valuationInfoExpanded.cfm?parcel_id=21264010060000",
-  "found_by": "S9",
-  "reason": "Could not identify",
-  "notes": "Entity trace rows 1-40 (Dec 2026): San Moritz (Midvale ~$96M), San Marino (South Jordan ~$94M, 321u), Day Dairy Holdings (Draper ~$80M), Talavera at the Junction (Midvale ~$76M) all have the same individual agent/manager at this Logan office; Rivulet Apartment Holdings (American Fork ~$60M) mails there too -> 5 assets, ~$400M. Company name not in registry. BBB snippet lists Froerer Real Estate & Property Management at the same suite (PM firm; ownership unconfirmed). HIGH PRIORITY to name.",
-  "last_checked": "2026-12-05"
- },
- {
   "firm_name": "Centerville investor group (500 N Marketplace Dr Ste 101)",
   "where": "https://slco.org/assessor/new/valuationInfoExpanded.cfm?parcel_id=27124330040000; https://www.utahcounty.gov/landrecords/Abstract.asp?av_serial=557590001",
   "found_by": "S9",
@@ -1829,7 +1821,7 @@
   "where": "https://slco.org/assessor/new/valuationInfoExpanded.cfm?parcel_id=15271010300000",
   "found_by": "S9",
   "reason": "Could not identify",
-  "notes": "Entity trace rows 1-40 (Dec 2026): Decker Lake QOZB LLC (WVC ~$104M) manager Decker Lake OZ Fund LLC, 14034 S 145 E Ste 204 Draper. Sponsor behind fund unknown.",
+  "notes": "Entity trace rows 1-40 (Dec 2026): Decker Lake QOZB LLC (WVC ~$104M) manager Decker Lake OZ Fund LLC, 14034 S 145 E Ste 204 Draper. Sponsor behind fund unknown. | v1.c: Tower Arch Capital (PE) is in the same building (14034 S 145 E, Ste 300 vs 204) - building match only, not confirmed.",
   "last_checked": "2026-12-05"
  },
  {
@@ -1862,6 +1854,22 @@
   "found_by": "S9",
   "reason": "Could not identify",
   "notes": "Entity trace rows 1-40 (Dec 2026): ALS Gateway Farms LLC et al (505 W 100 S SLC ~$84M); principal office Centennial CO; manager individual.",
+  "last_checked": "2026-12-05"
+ },
+ {
+  "firm_name": "The Cynosure Group",
+  "where": "https://www.sec.gov/data-research/sec-markets-data/information-about-registered-investment-advisers-exempt-reporting-advisers",
+  "found_by": "ADV",
+  "reason": "Unconfirmed",
+  "notes": "SEC adviser roster (Dec 2026): Utah main office, $3.5B gross private-fund assets, 3 real estate funds. SLC multi-family office (111 S Main Ste 2350); RE strategy / MF holdings unknown. Check Form ADV brochure for property type.",
+  "last_checked": "2026-12-05"
+ },
+ {
+  "firm_name": "Sandlot Partners",
+  "where": "https://www.sec.gov/data-research/sec-markets-data/information-about-registered-investment-advisers-exempt-reporting-advisers",
+  "found_by": "ADV",
+  "reason": "Unconfirmed",
+  "notes": "SEC adviser roster (Dec 2026): Utah main office, $908M gross private-fund assets, 1 real estate fund. Orem RIA (1510 E 840 N); RE fund strategy unknown. Check Form ADV brochure for property type.",
   "last_checked": "2026-12-05"
  }
 ]

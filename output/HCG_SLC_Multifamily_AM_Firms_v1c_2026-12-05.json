@@ -1718,32 +1718,6 @@
    "last_checked": "2026-12-04"
   },
   {
-   "firm_id": "SLC-067",
-   "firm_name": "The Wasatch Group",
-   "aliases": "Wasatch Group; Wasatch Property Group; Wasatch Property Management; Wasatch Advantage Group",
-   "tier": "Tier 1",
-   "firm_type": "Owner-Operator; Property Manager",
-   "asset_class": "Multifamily",
-   "multifamily_focus": "Primary",
-   "hq_city": "Salt Lake City",
-   "hq_state": "UT",
-   "utah_presence": "HQ",
-   "utah_locations": "",
-   "size_band_units": "15k+ (18,000+ managed)",
-   "aum": "",
-   "size_source": "https://www.wasatchgroup.com/divisions/wasatch-property-management/",
-   "website": "https://www.wasatchgroup.com/",
-   "source_url": "https://rebusinessonline.com/truamerica-multifamily-acquires-276-unit-multifamily-community-near-salt-lake-city/",
-   "other_sources": "https://rebusinessonline.com/ipa-brokers-sale-of-348-unit-broadmoor-village-apartments-near-salt-lake-city/",
-   "found_by": "S2; S9",
-   "status": "Active",
-   "parent_company": "",
-   "verification": "Partial",
-   "people_found": "Yes",
-   "notes": "Sold Falls at Hunters Pointe 276 units (Sandy) and Broadmoor Village 348 units (West Jordan, as Wasatch Property Group). HQ to confirm. Check link to Wasatch Residential Group. | S9: Wasatch Soleil Apartments (Herriman, ~$157M), Wasatch Riverton Holdings.",
-   "last_checked": "2026-12-04"
-  },
-  {
    "firm_id": "SLC-026",
    "firm_name": "Thrive Development",
    "aliases": "",
@@ -1942,14 +1916,14 @@
    "size_source": "",
    "website": "",
    "source_url": "https://buildingsaltlake.com/gradual-transformation-of-1700-south-to-continue-with-latest-housing-project/",
-   "other_sources": "https://rebusinessonline.com/keybank-provides-31-3m-in-financing-for-affordable-housing-project-in-salt-lake-city/",
+   "other_sources": "https://rebusinessonline.com/keybank-provides-31-3m-in-financing-for-affordable-housing-project-in-salt-lake-city/; https://slco.org/assessor/new/valuationInfoExpanded.cfm?parcel_id=21352310100000",
    "found_by": "S1; S2; S9",
    "status": "Active",
    "parent_company": "Wasatch Group (Dell Loy Hansen)",
    "verification": "Partial",
    "people_found": "None published",
-   "notes": "Developer of 237 rental apartments at 204 W 1700 S. Relationship to Wasatch Group to check. | Quade Apartments 237 affordable units (KeyBank CDLI loan 2021). | Search: SLC-based (620 State St), founded 2014, 7,700+ MF units developed/acquired in West; founder Dell Loy Hansen (Wasatch Group). Separate brand; merge check with The Wasatch Group. TBD -> Tier 1. | S9 Utah Co.: BWG Lehi Block Apartments LLC (~$61M) and MWCP AF Land LLC mail to 620 S State St SLC (WRG address).",
-   "last_checked": "2026-12-04"
+   "notes": "Developer of 237 rental apartments at 204 W 1700 S. Relationship to Wasatch Group to check. | Quade Apartments 237 affordable units (KeyBank CDLI loan 2021). | Search: SLC-based (620 State St), founded 2014, 7,700+ MF units developed/acquired in West; founder Dell Loy Hansen (Wasatch Group). Separate brand; merge check with The Wasatch Group. TBD -> Tier 1. | S9 Utah Co.: BWG Lehi Block Apartments LLC (~$61M) and MWCP AF Land LLC mail to 620 S State St SLC (WRG address). | Entity trace: JB1 Holdings LLC (7865 S Bingham Junction Blvd, Midvale, ~$116M) principal office 620 S State St = WRG address. Address match only - likely WRG asset.",
+   "last_checked": "2026-12-05"
   },
   {
    "firm_id": "SLC-029",
@@ -2210,6 +2184,32 @@
    "people_found": "Yes",
    "notes": "Aug 2023: expansion into Utah with a Salt Lake City regional office. National developer/owner-operator/investment manager. HQ city from own knowledge - confirm in Phase 4. Utah projects to confirm.",
    "last_checked": "2026-12-04"
+  },
+  {
+   "firm_id": "SLC-067",
+   "firm_name": "The Wasatch Group",
+   "aliases": "Wasatch Group; Wasatch Property Group; Wasatch Property Management; Wasatch Advantage Group; Wasatch Property Management; Wasatch Premier Communities; Wasatch Investment Fund Manager LLC",
+   "tier": "Tier 2",
+   "firm_type": "Owner-Operator; Property Manager",
+   "asset_class": "Multifamily",
+   "multifamily_focus": "Primary",
+   "hq_city": "Logan",
+   "hq_state": "UT",
+   "utah_presence": "Office",
+   "utah_locations": "West Valley City (Residential Division HQ - Wasatch Premier Communities, 3535 S Market St)",
+   "size_band_units": "15k+ (18,000+ managed)",
+   "aum": "",
+   "size_source": "https://www.wasatchgroup.com/divisions/wasatch-property-management/",
+   "website": "https://www.wasatchgroup.com/",
+   "source_url": "https://rebusinessonline.com/truamerica-multifamily-acquires-276-unit-multifamily-community-near-salt-lake-city/",
+   "other_sources": "https://rebusinessonline.com/ipa-brokers-sale-of-348-unit-broadmoor-village-apartments-near-salt-lake-city/; https://www.wasatchgroup.com/contact-us/; https://slco.org/assessor/new/valuationInfoExpanded.cfm?parcel_id=21264510030000; https://slco.org/assessor/new/valuationInfoExpanded.cfm?parcel_id=27114260100000; https://slco.org/assessor/new/valuationInfoExpanded.cfm?parcel_id=28304260370000; https://slco.org/assessor/new/valuationInfoExpanded.cfm?parcel_id=21264010060000; https://www.utahcounty.gov/landrecords/Abstract.asp?av_serial=515740001",
+   "found_by": "S2; S9",
+   "status": "Active",
+   "parent_company": "",
+   "verification": "Verified",
+   "people_found": "Yes",
+   "notes": "Sold Falls at Hunters Pointe 276 units (Sandy) and Broadmoor Village 348 units (West Jordan, as Wasatch Property Group). HQ to confirm. Check link to Wasatch Residential Group. | S9: Wasatch Soleil Apartments (Herriman, ~$157M), Wasatch Riverton Holdings. | v1.c: Own contact page - corporate HQ 595 S Riverwoods Pkwy Ste 400, Logan (Cache Co., just outside the 5 counties); Residential Division HQ Wasatch Premier Communities, West Valley City -> moved Tier 1 to Tier 2 (HQ outside area, residential HQ office in area; treat as local priority). Entity trace: San Moritz (Midvale ~$96M), San Marino (South Jordan ~$94M), Day Dairy Holdings (Draper ~$80M), Talavera at the Junction (Midvale ~$76M) and Rivulet Apartment Holdings (American Fork ~$60M, mailing) all tie to this Logan suite. SEC adviser data (Dec 2026): Wasatch Investment Fund Manager LLC (CRD 325037) at the same suite, 1 real estate fund, ~$255M gross assets. ~18,000 apartment homes / 80+ communities per profile snippet.",
+   "last_checked": "2026-12-05"
   },
   {
    "firm_id": "SLC-033",
@@ -4420,7 +4420,7 @@
    "where": "https://slco.org/assessor/new/valuationInfoExpanded.cfm?parcel_id=15271010300000",
    "found_by": "S9",
    "reason": "Could not identify",
-   "notes": "Entity trace rows 1-40 (Dec 2026): Decker Lake QOZB LLC (WVC ~$104M) manager Decker Lake OZ Fund LLC, 14034 S 145 E Ste 204 Draper. Sponsor behind fund unknown.",
+   "notes": "Entity trace rows 1-40 (Dec 2026): Decker Lake QOZB LLC (WVC ~$104M) manager Decker Lake OZ Fund LLC, 14034 S 145 E Ste 204 Draper. Sponsor behind fund unknown. | v1.c: Tower Arch Capital (PE) is in the same building (14034 S 145 E, Ste 300 vs 204) - building match only, not confirmed.",
    "last_checked": "2026-12-05"
   },
   {
@@ -4464,14 +4464,6 @@
    "last_checked": "2026-12-04"
   },
   {
-   "firm_name": "Logan investor group (595 S Riverwoods Pkwy Ste 400)",
-   "where": "https://slco.org/assessor/new/valuationInfoExpanded.cfm?parcel_id=21264510030000; https://slco.org/assessor/new/valuationInfoExpanded.cfm?parcel_id=27114260100000; https://slco.org/assessor/new/valuationInfoExpanded.cfm?parcel_id=28304260370000; https://slco.org/assessor/new/valuationInfoExpanded.cfm?parcel_id=21264010060000",
-   "found_by": "S9",
-   "reason": "Could not identify",
-   "notes": "Entity trace rows 1-40 (Dec 2026): San Moritz (Midvale ~$96M), San Marino (South Jordan ~$94M, 321u), Day Dairy Holdings (Draper ~$80M), Talavera at the Junction (Midvale ~$76M) all have the same individual agent/manager at this Logan office; Rivulet Apartment Holdings (American Fork ~$60M) mails there too -> 5 assets, ~$400M. Company name not in registry. BBB snippet lists Froerer Real Estate & Property Management at the same suite (PM firm; ownership unconfirmed). HIGH PRIORITY to name.",
-   "last_checked": "2026-12-05"
-  },
-  {
    "firm_name": "Lone Pine Manor LP (Columbus OH sponsor)",
    "where": "https://utahhousingcorp.org/pdf/2027_Federal___State_Credit_Awards.pdf",
    "found_by": "S4",
@@ -4493,14 +4485,6 @@
    "found_by": "S9",
    "reason": "Could not identify",
    "notes": "PCCP JSP Springs (Midvale, 2 parcels), PCCP JSP Fairway (Taylorsville), JSP Farms II (Cottonwood Hts), JSP Ridge I (Midvale): JSP-branded owner with PCCP capital, ~4 communities. Identify JSP.",
-   "last_checked": "2026-12-04"
-  },
-  {
-   "firm_name": "Prosper RED",
-   "where": "https://www.sec.gov/Archives/edgar/data/2012908/000201290824000001/",
-   "found_by": "S5",
-   "reason": "Could not identify",
-   "notes": "Lehi (3200 Club House Dr); Prosper RED I-IX + Avondale Commons Apartments LLC.",
    "last_checked": "2026-12-04"
   },
   {
@@ -6128,6 +6112,14 @@
    "last_checked": "2026-12-04"
   },
   {
+   "firm_name": "Prosper RED",
+   "where": "https://www.sec.gov/Archives/edgar/data/2012908/000201290824000001/",
+   "found_by": "S5",
+   "reason": "Unconfirmed",
+   "notes": "Lehi (3200 Club House Dr); Prosper RED I-IX + Avondale Commons Apartments LLC. | v1.c SEC adviser data: sponsor = My Prosper Team (Prosper Wealth Solutions LLC, CRD 311144), 3200 Club House Dr Ste 125 Lehi - same address as Form D issuers; 7 real estate funds, ~$37M gross assets. Small wealth-advisor-sponsored syndicator; MF asset type only from entity names (Avondale Commons Apartments).",
+   "last_checked": "2026-12-04"
+  },
+  {
    "firm_name": "Prospera",
    "aliases": "Prospera Growth Fund",
    "where": "https://www.utahcounty.gov/landrecords/Abstract.asp?av_serial=418990001",
@@ -6185,6 +6177,14 @@
    "last_checked": "2026-12-04"
   },
   {
+   "firm_name": "Sandlot Partners",
+   "where": "https://www.sec.gov/data-research/sec-markets-data/information-about-registered-investment-advisers-exempt-reporting-advisers",
+   "found_by": "ADV",
+   "reason": "Unconfirmed",
+   "notes": "SEC adviser roster (Dec 2026): Utah main office, $908M gross private-fund assets, 1 real estate fund. Orem RIA (1510 E 840 N); RE fund strategy unknown. Check Form ADV brochure for property type.",
+   "last_checked": "2026-12-05"
+  },
+  {
    "firm_name": "St. John Properties",
    "where": "https://www.redsign.com/blog/valley-grove-pleasant-grove-1-2b-transformation",
    "found_by": "S2",
@@ -6207,6 +6207,14 @@
    "reason": "Unconfirmed",
    "notes": "Local developer; Foothill Drive properties listed; MF holdings unclear.",
    "last_checked": "2026-12-04"
+  },
+  {
+   "firm_name": "The Cynosure Group",
+   "where": "https://www.sec.gov/data-research/sec-markets-data/information-about-registered-investment-advisers-exempt-reporting-advisers",
+   "found_by": "ADV",
+   "reason": "Unconfirmed",
+   "notes": "SEC adviser roster (Dec 2026): Utah main office, $3.5B gross private-fund assets, 3 real estate funds. SLC multi-family office (111 S Main Ste 2350); RE strategy / MF holdings unknown. Check Form ADV brochure for property type.",
+   "last_checked": "2026-12-05"
   },
   {
    "firm_name": "The Korda Group",
@@ -6781,6 +6789,16 @@
    "new_firms": "Tier 1: Triton Investments, Millstream Partners, Lionel Partners, OZ Development, Garn Development, Red Gate Properties, Unified Real Estate; Tier 3: Bronstein, Ball Ventures, Lincoln Avenue (re), Endeavor (re); Adjacent: Ivory Innovations",
    "notes": "Closed 36 (sellers, proposals, contractors, duplicates, defunct, no-MF) and parked 25 Adjacent-type. Many confirming pages bot-walled (Foulger-Pratt, BBB, apartments.com, newswire, utahstories, builtin).",
    "date": "2026-12-05"
+  },
+  {
+   "channel": "ADV",
+   "source_name": "SEC Information about Registered Investment Advisers and Exempt Reporting Advisers (ia120126.zip, ia120126-exempt.zip)",
+   "url_or_query": "https://www.sec.gov/data-research/sec-markets-data/information-about-registered-investment-advisers-exempt-reporting-advisers ; filter Main Office State=UT, Any Real Estate Funds=Y; plus address match to trace/Form D offices",
+   "pages_reviewed": "2 CSV files (~20k advisers)",
+   "firms_found": "12 Utah RE fund advisers (6 already on list)",
+   "new_firms": "Resolved Logan group = The Wasatch Group (HQ Logan; moved to Tier 2) with 5 assets; Prosper RED = My Prosper Team; 2 new leads (Cynosure Group, Sandlot Partners)",
+   "notes": "Also tested: LinkedIn via search snippets (near-zero yield; LinkedIn login-walled, automation against ToS); CMBS 424B2 (no sponsors for Utah MF loans); conference speaker pages (Bisnow, Informa: Cloudflare - stopped). See docs/alt_sources_assessment.md.",
+   "date": "2026-12-05"
   }
  ],
  "run_log": [
@@ -6873,6 +6891,13 @@
    "start": "2026-12-05",
    "end": "2026-12-05",
    "notes": "Open leads 219 -> 72 Unconfirmed / 30 Could not identify / 43 single-asset remain. +13 firms (T1 +7, T3 +4 incl. 2 re-promotions, Adj +1); 36 closed, 25 parked as Adjacent-type. Remaining Unconfirmed mostly Form D syndicators (pending LLC run 2), single-project S3 sponsors, and firms whose only sources are bot-walled.",
+   "date": "2026-12-05"
+  },
+  {
+   "phase": "v1.c alt-source test (ADV, LinkedIn snippets, CMBS, conferences, job boards)",
+   "start": "2026-12-05",
+   "end": "2026-12-05",
+   "notes": "Wasatch Group resolved as Logan-suite owner of 5 traced assets; moved Tier 1 -> Tier 2 (corporate HQ Logan, residential HQ West Valley City). JB1 Holdings tied to Wasatch Residential Group by address. Firms 141 (T1 76 / T2 11 / T3 32 / Adj 22).",
    "date": "2026-12-05"
   }
  ]
