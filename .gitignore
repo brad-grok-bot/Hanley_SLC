@@ -1,2 +1,7 @@
 __pycache__/
 *.tmp
+
+# v2 people data held out of git pending Hanley approval (names of individuals)
+db/people.json
+output/HCG_SLC_Firm_Database_v2_*.xlsx
+output/HCG_SLC_Firm_Database_v2_*.json
