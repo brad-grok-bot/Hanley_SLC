@@ -2110,5 +2110,71 @@
   "source_url": "https://rebusinessonline.com/joint-partnership-sells-243232-sf-industrial-building-in-salt-lake-city/",
   "found_by": "V2-REB",
   "last_checked": "2026-12-10"
+ },
+ {
+  "signal_id": "S-00193",
+  "firm_id": "HCG-0014",
+  "signal_type": "M&A",
+  "date": "2025-12-19",
+  "headline": "Cottonwood Communities closes ~$500M stock-for-stock acquisition of RealSource Properties (agreement June 2025)",
+  "amount": "$500M",
+  "source_url": "https://altswire.com/cottonwood-communities-closes-on-500m-realsource-properties-acquisition/",
+  "found_by": "V2-NEWS",
+  "last_checked": "2026-12-10"
+ },
+ {
+  "signal_id": "S-00194",
+  "firm_id": "HCG-0093",
+  "signal_type": "M&A",
+  "date": "2025-12-19",
+  "headline": "RealSource Properties acquired by Cottonwood Communities (~$500M merger); now a Cottonwood subsidiary",
+  "amount": "$500M",
+  "source_url": "https://altswire.com/cottonwood-communities-closes-on-500m-realsource-properties-acquisition/",
+  "found_by": "V2-NEWS",
+  "last_checked": "2026-12-10"
+ },
+ {
+  "signal_id": "S-00195",
+  "firm_id": "HCG-0201",
+  "signal_type": "M&A",
+  "date": "2026-03-04",
+  "headline": "Cynosure acquires Park City-based Utah Development and Construction; forms JV with Clyde Capital Group",
+  "amount": "",
+  "source_url": "https://pulse2.com/the-cynosure-group-acquisition-of-utah-development-and-construction-creates-joint-venture-with-clyde-capital-group/amp/",
+  "found_by": "V2-NEWS",
+  "last_checked": "2026-12-10"
+ },
+ {
+  "signal_id": "S-00196",
+  "firm_id": "HCG-0187",
+  "signal_type": "Leadership change",
+  "date": "2026-08-03",
+  "headline": "Sterling Realty Organization names new Treasurer & CFO (from Kemper Development)",
+  "amount": "",
+  "source_url": "https://sterlingrealty.com/?p=2184",
+  "found_by": "V2-NEWS",
+  "last_checked": "2026-12-10"
+ },
+ {
+  "signal_id": "S-00197",
+  "firm_id": "HCG-0049",
+  "signal_type": "Leadership change",
+  "date": "2026-02-18",
+  "headline": "TruAmerica reorganizes acquisitions leadership; Western acquisitions led from Salt Lake City office (promotion + new director hire)",
+  "amount": "",
+  "source_url": "https://nyrej.com/print/56926",
+  "found_by": "V2-NEWS",
+  "last_checked": "2026-12-10"
+ },
+ {
+  "signal_id": "S-00198",
+  "firm_id": "HCG-0080",
+  "signal_type": "Hiring",
+  "date": "2026-12-04",
+  "headline": "Job posting(s): VP of Asset Management (SLC preferred, $175-200k, 7+ yrs MF AM; portfolio in SLC, Columbus, San Antonio), AM Associate (affordable, $125-150k), AM Analyst. Founded 2015, SLC HQ, primary multifamily fo",
+  "amount": "",
+  "source_url": "https://www.selectleaders.com/job/292188/vp-of-asset-management/",
+  "found_by": "V1-S7 (converted)",
+  "last_checked": "2026-12-10"
  }
 ]

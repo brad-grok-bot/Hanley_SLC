@@ -458,7 +458,7 @@
   "source_url": "https://www.northmarq.com/transactions/sugarmont-apartments-sale-2025-06",
   "other_sources": "https://buildingsaltlake.com/millcreek-town-center-update-in-pictures/; https://www.sec.gov/Archives/edgar/data/1692951/000169295126000004/; https://slco.org/assessor/new/valuationInfoExpanded.cfm?parcel_id=16294280180000; https://rebusinessonline.com/domain-cos-cottonwood-group-receive-102m-in-financing-for-development-of-kimpton-hotel-in-salt-lake-city/; https://rebusinessonline.com/centerspace-acquires-sugarmont-apartments-in-salt-lake-city-for-149m/; https://rebusinessonline.com/cbre-negotiates-sale-of-249-unit-apartment-complex-in-westborough-massachusetts/",
   "found_by": "S1; S2; S5; S6; S9; V2-REB",
-  "notes": "Non-listed REIT HQ SLC; sold Sugarmont (341 units) to Centerspace 2025 and retained as PM; Richmond Apartments Millcreek. | S9 Utah Co.: AF III QOZB LLC (800 E 620 S American Fork, ~$74M) mails to 1245 Brickyard Rd (Cottonwood HQ). | Entity trace (Utah registry, Claude-in-Chrome run, rows 1-40, Dec 2026): Villas at Millcreek LLC (~$111M) manager = Cottonwood Richmond at Millcreek QOF LLC, 1245 Brickyard Rd. | V2 (REB): Cottonwood Group + Domain: Kimpton hotel SLC ($102M, 2026); sold Sugarmont $149M (2025).",
+  "notes": "Non-listed REIT HQ SLC; sold Sugarmont (341 units) to Centerspace 2025 and retained as PM; Richmond Apartments Millcreek. | S9 Utah Co.: AF III QOZB LLC (800 E 620 S American Fork, ~$74M) mails to 1245 Brickyard Rd (Cottonwood HQ). | Entity trace (Utah registry, Claude-in-Chrome run, rows 1-40, Dec 2026): Villas at Millcreek LLC (~$111M) manager = Cottonwood Richmond at Millcreek QOF LLC, 1245 Brickyard Rd. | V2 (REB): Cottonwood Group + Domain: Kimpton hotel SLC ($102M, 2026); sold Sugarmont $149M (2025). | V2 (Form D): REIT/DST vehicle in Form D filings.",
   "last_checked": "2026-12-10"
  },
  {
@@ -1100,7 +1100,7 @@
   "slc_presence": "HQ",
   "slc_locations": "Sandy; Salt Lake City",
   "local_team": "Yes",
-  "business_model": "Fund Manager / PE; Owner-Operator",
+  "business_model": "Fund Manager / PE; Owner-Operator; Non-traded REIT / DST",
   "asset_classes": "Multifamily; Affordable housing; Senior housing; Office; SFR / BTR; Industrial",
   "multifamily_focus": "Primary",
   "strategy": "",
@@ -1118,7 +1118,7 @@
   "source_url": "https://buildingsaltlake.com/take-a-tour-of-the-post-district-salt-lake-citys-new-mixed-use-neighborhood/",
   "other_sources": "https://rebusinessonline.com/bridge-investment-lowe-property-group-receive-157-5m-refinancing-for-post-district-mixed-use-project-in-salt-lake-city/; https://rebusinessonline.com/ipa-brokers-sale-of-348-unit-broadmoor-village-apartments-near-salt-lake-city/; https://www.nmhc.org/research-insight/the-nmhc-50/top-50-lists/2026-top-owners/; https://www.nmhc.org/research-insight/the-nmhc-50/top-50-lists/2026-top-managers/; https://rebusinessonline.com/apollo-agrees-to-acquire-bridge-investment-group-for-1-5b/; https://rebusinessonline.com/invesco-commercial-provides-354-6m-loan-for-refinancing-of-national-industrial-portfolio/; https://rebusinessonline.com/bridge-logistics-properties-buys-203430-sf-industrial-facility-in-grand-prairie-texas/",
   "found_by": "S1; S2; S5; S6; S7; S9; V2-REB",
-  "notes": "Sandy-based; acquired by Apollo 2025 per spec example; Post District partner. Tier 2 per spec 4.1 (acquired, local team remains) - confirm team remains in Phase 4. | NMHC 2026: #17 owner (59,451 units), Bridge Property Management #26 manager (64,652); HQ Sandy UT; CEO Matt DeGraw. | ~45 Form D issuers at 111 E Sego Lily Dr, Sandy (Bridge Multifamily Fund V, Multifamily Living Fund VI, Workforce & Affordable Housing Fund II, Seniors Housing). | S7: Asset Manager posting (SLC/Sandy office, national MF portfolio, 2026). | S7 hiring signal (job-posting sweep Dec 2026): Asset Manager (Sandy/SLC, national institutional MF portfolio, 4-7 yrs) and Associate, Asset Management postings. | V2 (REB): Apollo agreed to acquire Bridge for $1.5B (Feb 2025); Bridge Logistics Properties (industrial).",
+  "notes": "Sandy-based; acquired by Apollo 2025 per spec example; Post District partner. Tier 2 per spec 4.1 (acquired, local team remains) - confirm team remains in Phase 4. | NMHC 2026: #17 owner (59,451 units), Bridge Property Management #26 manager (64,652); HQ Sandy UT; CEO Matt DeGraw. | ~45 Form D issuers at 111 E Sego Lily Dr, Sandy (Bridge Multifamily Fund V, Multifamily Living Fund VI, Workforce & Affordable Housing Fund II, Seniors Housing). | S7: Asset Manager posting (SLC/Sandy office, national MF portfolio, 2026). | S7 hiring signal (job-posting sweep Dec 2026): Asset Manager (Sandy/SLC, national institutional MF portfolio, 4-7 yrs) and Associate, Asset Management postings. | V2 (REB): Apollo agreed to acquire Bridge for $1.5B (Feb 2025); Bridge Logistics Properties (industrial). | V2 (Form D): REIT/DST vehicle in Form D filings.",
   "last_checked": "2026-12-10"
  },
  {
@@ -1592,9 +1592,9 @@
   "hq_city": "Los Angeles",
   "hq_state": "CA",
   "hq_metro": "CA",
-  "slc_presence": "Portfolio only",
-  "slc_locations": "",
-  "local_team": "No",
+  "slc_presence": "Office",
+  "slc_locations": "Salt Lake City (regional HQ; Western acquisitions team)",
+  "local_team": "Yes",
   "business_model": "Fund Manager / PE; Owner-Operator",
   "asset_classes": "Multifamily",
   "multifamily_focus": "Primary",
@@ -1611,10 +1611,10 @@
   "added_in": "v1c",
   "verification": "Verified",
   "source_url": "https://rebusinessonline.com/truamerica-buys-288-unit-the-falls-at-canyon-rim-apartments-in-south-ogden-utah/",
-  "other_sources": "https://rebusinessonline.com/truamerica-multifamily-acquires-276-unit-multifamily-community-near-salt-lake-city/; https://slco.org/assessor/new/valuationInfoExpanded.cfm?parcel_id=08362050470000",
-  "found_by": "S2; S9",
-  "notes": "Falls at Hunters Pointe 276 (Sandy, 2021); Falls at Canyon Rim 288 (South Ogden, 2024). | S9: TA Falls Fee Owner (Sandy), PR TA Country Lake Owner (Millcreek) -> 3rd Utah asset. | Entity trace (Utah registry, Claude-in-Chrome run, rows 1-40, Dec 2026): MWCLF Harvest TRS LLC (550 N 300 W SLC, ~$85M) has no officers listed; agent office 11755 Wilshire Blvd Ste 2100 LA (TruAmerica HQ area). Address match only - possible 4th asset.",
-  "last_checked": "2026-12-05"
+  "other_sources": "https://rebusinessonline.com/truamerica-multifamily-acquires-276-unit-multifamily-community-near-salt-lake-city/; https://slco.org/assessor/new/valuationInfoExpanded.cfm?parcel_id=08362050470000; https://truamerica.com/?p=1480; https://nyrej.com/print/56926",
+  "found_by": "S2; S9; V2-NEWS",
+  "notes": "V2: site lists Salt Lake City as a regional headquarters; Western acquisitions team based in SLC (Feb 2026). Upgraded from Portfolio only.",
+  "last_checked": "2026-12-10"
  },
  {
   "firm_id": "HCG-0050",
@@ -2747,9 +2747,9 @@
   "hq_city": "Springfield",
   "hq_state": "MO",
   "hq_metro": "MO",
-  "slc_presence": "Portfolio only",
-  "slc_locations": "",
-  "local_team": "No",
+  "slc_presence": "Office",
+  "slc_locations": "Salt Lake City (774 E 2100 S office)",
+  "local_team": "Yes",
   "business_model": "Owner-Operator; Developer",
   "asset_classes": "Affordable housing; Multifamily",
   "multifamily_focus": "Primary",
@@ -2766,10 +2766,10 @@
   "added_in": "v1c",
   "verification": "Verified",
   "source_url": "https://utahhousingcorp.org/pdf/2026_Credit_Awards.pdf",
-  "other_sources": "https://utahhousingcorp.org/pdf/federal_and_state_credit_awards_2024.pdf",
-  "found_by": "S4",
-  "notes": "UHC: Talia Salem 63u (Salem, Utah Co., 2026) and 738 Salt Lake City 49u (2024); both applicants share Springfield MO address. Sponsor match by address - confirm on website.",
-  "last_checked": "2026-12-04"
+  "other_sources": "https://utahhousingcorp.org/pdf/federal_and_state_credit_awards_2024.pdf; https://www.vecinogroup.com/",
+  "found_by": "S4; V2-OFFICECHECK",
+  "notes": "UHC: Talia Salem 63u (Salem, Utah Co., 2026) and 738 Salt Lake City 49u (2024); both applicants share Springfield MO address. Sponsor match by address - confirm on website. | V2: firm site footer lists a Salt Lake City office. Upgraded from Portfolio only.",
+  "last_checked": "2026-12-10"
  },
  {
   "firm_id": "HCG-0085",
@@ -3047,7 +3047,7 @@
   "slc_presence": "HQ",
   "slc_locations": "",
   "local_team": "Yes",
-  "business_model": "Owner-Operator; Syndicator",
+  "business_model": "Owner-Operator; Syndicator; Non-traded REIT / DST",
   "asset_classes": "Multifamily",
   "multifamily_focus": "Primary",
   "strategy": "",
@@ -3063,10 +3063,10 @@
   "added_in": "v1c",
   "verification": "Verified",
   "source_url": "https://realsourceresidential.com/",
-  "other_sources": "https://www.sec.gov/Archives/edgar/data/1972693/000197269324000001/",
+  "other_sources": "https://www.sec.gov/Archives/edgar/data/1972693/000197269324000001/; https://rebusinessonline.com/realsource-properties-launches-390m-multifamily-reit-with-10-communities/",
   "found_by": "S5",
-  "notes": "SLC (Fort Union Blvd) value-add multifamily investor; Form D 2024 (RealSource Properties Inc/OP, Fairways at Royal Oak, RS Crossings Watford City ND). Possible ties to Cottonwood (unverified).",
-  "last_checked": "2026-12-04"
+  "notes": "SLC (Fort Union Blvd) value-add multifamily investor; Form D 2024 (RealSource Properties Inc/OP, Fairways at Royal Oak, RS Crossings Watford City ND). Possible ties to Cottonwood (unverified). | V2 (REB): launched $390M RealSource Properties Multifamily REIT (2022).",
+  "last_checked": "2026-12-10"
  },
  {
   "firm_id": "HCG-0094",
@@ -6761,7 +6761,7 @@
   "source_url": "https://www.sec.gov/Archives/edgar/data/2012002/000201200225000001/",
   "other_sources": "",
   "found_by": "V2-FORMD",
-  "notes": "V2 (Form D): 60 E South Temple Ste 2100; Keystone Real Estate Investment Trust and Keystone Real Estate Lending Fund (Form D 2025).",
+  "notes": "V2 (Form D): 60 E South Temple Ste 2100; Keystone Real Estate Investment Trust and Keystone Real Estate Lending Fund (Form D 2025). | V2 (Form D): REIT/DST vehicle in Form D filings.",
   "last_checked": "2026-12-10"
  },
  {
