@@ -1,0 +1,22 @@
+[
+ {
+  "channel": "V2-FORMD",
+  "source_name": "SEC Form D quarterly data sets (2025Q1-2026Q3), Utah primary issuers",
+  "url_or_query": "https://www.sec.gov/data-research/sec-markets-data/form-d-data-sets",
+  "pages_reviewed": "1,418 UT issuer filings; 279 real-estate-ish; 112 address clusters",
+  "firms_found": "7",
+  "new_firms": "7",
+  "notes": "Address clustering ties SPV issuers to sponsors. Signals = new D filings and D/A with >=$10M sold, latest per issuer. Free, no block.",
+  "date": "2026-12-10"
+ },
+ {
+  "channel": "V2-REB",
+  "source_name": "Western Real Estate Business (rebusinessonline.com) WordPress API, Utah posts 2021-2026",
+  "url_or_query": "https://rebusinessonline.com/wp-json/wp/v2/posts/?search=Utah (+Salt Lake, Provo, Ogden, Lehi, Park City)",
+  "pages_reviewed": "355 Utah posts",
+  "firms_found": "~70",
+  "new_firms": "57",
+  "notes": "Best free all-asset-class deal source found. robots.txt allows all. Covers industrial/retail/office/self-storage/seniors/hotel buyers, sellers, developers; signals from 2024+.",
+  "date": "2026-12-10"
+ }
+]
