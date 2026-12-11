@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-SUPERSEDED by scripts/pipeline/build_workbook.py (multi-metro). Kept as the SLC pilot record; reads pre-v3 fields.
+# SUPERSEDED by scripts/pipeline/build_workbook.py (multi-metro). Kept as the SLC pilot record; reads pre-v3 fields.
 """Build the reader workbook for the HCG Firm Database (v2) from db/*.json.
 Usage: python3 scripts/v2/build_db_xlsx.py YYYY-MM-DD   -> output/HCG_SLC_Firm_Database_v2_<date>.xlsx (+ .json)"""
 import json, os, re, sys, datetime
