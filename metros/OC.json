@@ -1,0 +1,105 @@
+{
+ "code": "OC",
+ "name": "Orange County, CA",
+ "state": "CA",
+ "state_name": "California",
+ "counties": [
+  "Orange"
+ ],
+ "cities": [
+  "Aliso Viejo",
+  "Anaheim",
+  "Brea",
+  "Buena Park",
+  "Costa Mesa",
+  "Cypress",
+  "Dana Point",
+  "Fountain Valley",
+  "Fullerton",
+  "Garden Grove",
+  "Huntington Beach",
+  "Irvine",
+  "La Habra",
+  "La Palma",
+  "Laguna Beach",
+  "Laguna Hills",
+  "Laguna Niguel",
+  "Laguna Woods",
+  "Lake Forest",
+  "Los Alamitos",
+  "Mission Viejo",
+  "Newport Beach",
+  "Orange",
+  "Placentia",
+  "Rancho Santa Margarita",
+  "San Clemente",
+  "San Juan Capistrano",
+  "Santa Ana",
+  "Seal Beach",
+  "Stanton",
+  "Tustin",
+  "Villa Park",
+  "Westminster",
+  "Yorba Linda",
+  "Ladera Ranch",
+  "Rancho Mission Viejo",
+  "Rossmoor",
+  "Midway City",
+  "Coto de Caza",
+  "Foothill Ranch",
+  "Corona del Mar"
+ ],
+ "blank_city_in_state_counts_as_metro": false,
+ "reb": {
+  "site": "rebusinessonline.com",
+  "search_terms": [
+   "Orange County",
+   "Irvine",
+   "Newport Beach",
+   "Costa Mesa",
+   "Anaheim",
+   "Santa Ana"
+  ],
+  "filter_regex": "Orange County|Irvine|Newport Beach|Costa Mesa|Anaheim|Santa Ana|Tustin|Fullerton|Huntington Beach|Lake Forest|Aliso Viejo|Laguna|Mission Viejo|San Clemente|Brea|Orange, Calif"
+ },
+ "formd": {
+  "states": [
+   "CA"
+  ],
+  "quarters": [
+   "2025q1",
+   "2025q2",
+   "2025q3",
+   "2025q4",
+   "2026q1",
+   "2026q2",
+   "2026q3"
+  ],
+  "map_file": "metros/OC_formd_map.json",
+  "all_cities_in_state": false
+ },
+ "local_sources": [
+  {
+   "channel": "S1",
+   "name": "<local real estate news site - test /wp-json/wp/v2/posts first>",
+   "url": "",
+   "status": "untested"
+  },
+  {
+   "channel": "S3",
+   "name": "<planning agenda portal(s)>",
+   "url": "",
+   "status": "untested"
+  },
+  {
+   "channel": "S9",
+   "name": "<county assessor owner search>",
+   "url": "",
+   "status": "untested"
+  }
+ ],
+ "do_not_crawl": [
+  "<sites whose robots.txt disallows AI agents or that bot-wall>"
+ ],
+ "status": "not started - config drafted 2026-12-11; local sources untested"
+}

@@ -1,0 +1,56 @@
+{
+ "code": "XXX",
+ "name": "<Metro display name>",
+ "state": "<2-letter>",
+ "state_name": "<State>",
+ "counties": [
+  "<county>"
+ ],
+ "cities": [
+  "<every incorporated city/town in the counties>"
+ ],
+ "blank_city_in_state_counts_as_metro": false,
+ "reb": {
+  "site": "rebusinessonline.com",
+  "search_terms": [
+   "<state name>",
+   "<core city>",
+   "<2-5 other big submarkets>"
+  ],
+  "filter_regex": "<regex matching the metro cities or \", XX\">"
+ },
+ "formd": {
+  "states": [
+   "<2-letter>"
+  ],
+  "quarters": [
+   "<last 7 quarters, e.g. 2025q1..2026q3>"
+  ],
+  "map_file": "metros/XXX_formd_map.json",
+  "all_cities_in_state": false
+ },
+ "local_sources": [
+  {
+   "channel": "S1",
+   "name": "<local real estate news site - test /wp-json/wp/v2/posts first>",
+   "url": "",
+   "status": "untested"
+  },
+  {
+   "channel": "S3",
+   "name": "<planning agenda portal(s)>",
+   "url": "",
+   "status": "untested"
+  },
+  {
+   "channel": "S9",
+   "name": "<county assessor owner search>",
+   "url": "",
+   "status": "untested"
+  }
+ ],
+ "do_not_crawl": [
+  "<sites whose robots.txt disallows AI agents or that bot-wall>"
+ ],
+ "status": "not started"
+}

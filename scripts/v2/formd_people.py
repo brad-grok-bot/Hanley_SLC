@@ -12,7 +12,7 @@ for s in sig:
     if s['found_by'] == 'V2-FORMD' and (s['firm_id'] not in latest or s['date'] > latest[s['firm_id']]['date']): latest[s['firm_id']] = s
 want = {}
 for fid, s in latest.items():
-    if cnt[fid] >= 3 or firms[fid]['slc_presence'] != 'HQ': continue
+    if cnt[fid] >= 3 or hcg.presence(firms[fid], 'SLC') != 'HQ': continue
     acc = s['source_url'].rstrip('/').split('/')[-1]
     want[acc[:10] + '-' + acc[10:12] + '-' + acc[12:]] = (fid, s['source_url'])
 rel = collections.defaultdict(list)

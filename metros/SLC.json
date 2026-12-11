@@ -1,0 +1,126 @@
+{
+ "code": "SLC",
+ "name": "Salt Lake City (Wasatch Front)",
+ "state": "UT",
+ "state_name": "Utah",
+ "counties": [
+  "Salt Lake",
+  "Utah",
+  "Davis",
+  "Weber",
+  "Summit"
+ ],
+ "cities": [
+  "Salt Lake City",
+  "South Salt Lake",
+  "West Valley City",
+  "West Jordan",
+  "South Jordan",
+  "Sandy",
+  "Draper",
+  "Murray",
+  "Midvale",
+  "Holladay",
+  "Millcreek",
+  "Cottonwood Heights",
+  "Taylorsville",
+  "Riverton",
+  "Herriman",
+  "Bluffdale",
+  "Kearns",
+  "Magna",
+  "Alta",
+  "Provo",
+  "Orem",
+  "Lehi",
+  "American Fork",
+  "Pleasant Grove",
+  "Lindon",
+  "Springville",
+  "Spanish Fork",
+  "Vineyard",
+  "Saratoga Springs",
+  "Eagle Mountain",
+  "Highland",
+  "Alpine",
+  "Cedar Hills",
+  "Payson",
+  "Mapleton",
+  "Centerville",
+  "Bountiful",
+  "Farmington",
+  "Kaysville",
+  "Layton",
+  "Clearfield",
+  "Woods Cross",
+  "North Salt Lake",
+  "Syracuse",
+  "Ogden",
+  "Roy",
+  "Riverdale",
+  "South Ogden",
+  "Park City",
+  "Heber City",
+  "Kamas",
+  "Coalville"
+ ],
+ "blank_city_in_state_counts_as_metro": true,
+ "reb": {
+  "site": "rebusinessonline.com",
+  "search_terms": [
+   "Utah",
+   "Salt Lake",
+   "Provo",
+   "Ogden",
+   "Lehi",
+   "Park City"
+  ],
+  "filter_regex": "\\bUtah\\b|Salt Lake|, UT\\b"
+ },
+ "formd": {
+  "states": [
+   "UT"
+  ],
+  "quarters": [
+   "2025q1",
+   "2025q2",
+   "2025q3",
+   "2025q4",
+   "2026q1",
+   "2026q2",
+   "2026q3"
+  ],
+  "map_file": "metros/SLC_formd_map.json",
+  "all_cities_in_state": true
+ },
+ "local_sources": [
+  {
+   "channel": "S1",
+   "name": "Building Salt Lake (WordPress archive)",
+   "url": "https://buildingsaltlake.com/",
+   "status": "used v1 - highest-yield local source (residential-centric)"
+  },
+  {
+   "channel": "S3",
+   "name": "Utah Public Notice Website (planning agendas)",
+   "url": "https://www.utah.gov/pmn/",
+   "status": "used v1 - search.html POST with startingRow paging"
+  },
+  {
+   "channel": "S9",
+   "name": "County parcel/assessor owner pages (SL, Utah, Davis)",
+   "url": "https://slco.org/assessor/",
+   "status": "used v1 - Weber interactive (blocked)"
+  },
+  {
+   "channel": "S4",
+   "name": "Utah Housing Corp LIHTC award PDFs",
+   "url": "https://utahhousingcorp.org/",
+   "status": "used v1 - affordable developers"
+  }
+ ],
+ "do_not_crawl": [
+  "utahbusiness.com (robots.txt disallows AI agents; snippets via search only)"
+ ],
+ "status": "Built: v1c FINAL (multifamily), v2 database pilot 2026-12-10"
+}

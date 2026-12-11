@@ -74,8 +74,7 @@ for i, f in enumerate(v1, 1):
     r = {k: '' for k in hcg.FIRM_FIELDS}
     r.update(firm_id=f'HCG-{i:04d}', firm_name=f['firm_name'], aliases=f['aliases'], website=f['website'],
              parent_company=f['parent_company'], hq_city=re.sub(r'\s*\(.*\)', '', f['hq_city']), hq_state=f['hq_state'],
-             slc_presence=pres, slc_locations=f['utah_locations'],
-             local_team='Yes' if pres in ('HQ', 'Office') else 'No',
+             metros={'SLC': dict(presence=pres, locations=f['utah_locations'], local_team='Yes' if pres in ('HQ', 'Office') else 'No')},
              business_model=bm, asset_classes=ac,
              multifamily_focus={'Primary': 'Primary', 'Significant': 'Primary', 'Secondary': 'Secondary', 'Partial': 'Secondary', 'Minor': 'Minor'}.get(f['multifamily_focus'], ''),
              size_units=f['size_band_units'] if f['size_band_units'] not in ('Unknown', '') else '', size_aum=f['aum'],

@@ -1,0 +1,130 @@
+# HCG Metro Firm Database: process handoff (LOCKED v1.0, 2026-12-11)
+
+**Purpose:** build and refresh one searchable database of real estate investment firms, their people, and dated news "signals", metro by metro (SLC done; OC, Austin, etc. next). Hanley calls on it when a search starts, filtering by role, asset class, business model, size and local presence instead of commissioning a new list.
+
+**How to use this doc:** this is the process of record. The skill `.claude/skills/hcg-metro-firm-database/SKILL.md` is the step-by-step runbook for an agent. `docs/SOURCE_MEMORY_HANDOFF.md` holds source-by-source results. `docs/HCG_Firm_Database_v2_Notes.md` records the SLC pilot. Hanley will send further feedback. Fold it in as v1.1, v1.2 and so on, recorded in the changelog at the bottom. Don't edit history.
+
+---
+
+## 1. What Hanley wants (his words, Dec 2026)
+1. **Talent.** Target firms in any location, plus the people at them by position: asset management, acquisitions, C-suite. A large list of names to source from. Public sources come first; Hanley augments in his own LinkedIn Recruiter.
+2. **Business development.** Track the companies for BD: firms that just raised capital, grew fast, lost a senior leader, or merged. Any news that gets him in front of decision makers.
+3. **Format.** Not a feed that "arrives". A database he calls on when a new search starts.
+4. **CRM.** Do not write to it. Hanley maintains it by hand.
+
+His practice areas, which the role templates cover: CFO and FP&A, asset management, capital markets, acquisitions, and RIA/wealth distribution.
+
+## 2. Hard rules (carry into every metro)
+- **Public sources only.**
+  - No LinkedIn of any kind: no pages, no snippets stored, no URLs.
+  - No paid or banned sources: CoStar, Yardi Matrix, MSCI/RCA, Preqin, PitchBook, Glassdoor, Firecrawl, Apollo or other B2B data tools.
+  - Paywalled pages: use only the free headline and summary.
+- **Blocks are final.** A bot wall (403/429, "Just a moment", human check) stops that site: log it and move on, never evade it. Respect a robots.txt that disallows AI agents; in SLC that meant Utah Business, Bisnow and Park Record.
+- **Nothing made up.** Every firm needs a source URL that was actually opened, and every signal needs its own source URL. Unknown fields stay blank.
+- **No contact details.** No emails, phones or home addresses for people. People rows hold name, title, function, seniority, office city (if published) and source page. Form D related-person street addresses are never stored.
+- **No writes** to the CRM, email, posts or any other system. A CRM read-only comparison needs explicit approval each time.
+- **SEC requests** use the generic UA `research-client contact@example.com`. Never put the user's email or name in an external request.
+- **People data and git.** A permission check blocked pushing named individuals to GitHub, so `db/people.json` and the workbooks (which carry a People tab) are gitignored. Deliver them to Hanley as files until he decides otherwise.
+- **Locked files are never edited:** v1a/v1c FINAL outputs, playbook v1.0, this doc's v1.0 text. Create new versions instead.
+
+## 3. Data model (`db/`, managed by `scripts/hcg.py`)
+**Firms:**
+- One row per firm across all metros.
+- **Presence** is per metro: `firm.metros = {CODE: {presence, locations, local_team}}`.
+  - `presence` ∈ `HQ` / `Office` / `Portfolio only`. No entry means no presence.
+  - A firm can be HQ in one metro and Portfolio-only in three others.
+- `hq_metro` is derived from the HQ city and the metro city lists. An Irvine-HQ firm found in the SLC build is automatically an OC HQ firm when OC starts.
+- **Controlled vocabularies** (enforced on upsert):
+  - **Business model:** Owner-Operator, Developer, Fund Manager / PE, Syndicator, Non-traded REIT / DST, Public REIT, Lender / Debt Fund, Family Office, Institutional Investor, Property Manager, Homebuilder, Public / Nonprofit.
+  - **Asset classes:** Multifamily, Affordable, Student, Senior, SFR / BTR, Manufactured, For-sale residential, Office, Industrial, Retail, Hospitality, Mixed-use, Medical office, Self-storage, Data center, Land / Master-planned, Net lease, RE debt, Diversified.
+- **Other fields:** size band and source, functions seen, on Hanley list, verification (Verified / Partial), source_url and other_sources, found_by (channel tag), notes, last_checked.
+- **Safety rules in the engine:**
+  - An alias match never renames a firm.
+  - Presence and HQ of an existing firm never change silently; pass `_override` to change them.
+
+**People:**
+- Fields: firm_id, name, title, function (C-suite, Asset Management, Acquisitions, Capital Markets / IR, Finance / Accounting, Portfolio / Fund Mgmt), seniority, office, source.
+- The engine rejects contact fields and LinkedIn sources.
+
+**Signals:**
+- Fields: firm_id, type, date, headline, amount, source_url, found_by.
+- Types: Capital raise, Growth, Exit / Sale, New project, M&A, Leadership change, Hiring.
+- Dedupe key: firm + type + date + URL.
+
+**Sources:** one log row per channel run: what was pulled, the yield, and verdict notes.
+
+## 4. Inclusion rules for a metro
+| Presence | Rule | Use for |
+|---|---|---|
+| HQ | Firm HQ in the metro's counties (city list in `metros/CODE.json`) and it invests in, develops or lends on real estate, any asset class | Talent + BD |
+| Office | A national or regional firm with a staffed office in the metro, confirmed on its own site or a primary source (e.g., TruAmerica's SLC regional HQ) | Talent + BD |
+| Portfolio only | No local staff, but at least one material metro deal since 2 years before the build: ≥$20M, ≥100 units or ≥100k SF; or 2+ assets | BD only |
+
+**Out of scope** (keep as notes, not firms):
+- brokers, contractors, architects
+- pure third-party property managers
+- owner-users and public agencies
+- land sellers with no hold
+- single-family homebuilders
+
+**Include when Hanley asks:** public/nonprofit housing owners and property managers. Tag them `Public / Nonprofit` or `Property Manager`.
+
+## 5. Build process per metro (typical effort: 1 working day of agent time)
+| # | Step | Tool | SLC yield / note |
+|---|---|---|---|
+| 0 | **Config and seed.** Copy `metros/_TEMPLATE.json` → `metros/CODE.json` with cities, state, REB search terms and filter regex. Load Hanley's list for the metro and any existing firms whose `hq_metro` = CODE. Do the first-30-minutes scouting from SOURCE_MEMORY_HANDOFF §3. | edit + `hcg.py stats` | |
+| 1 | **Trade-press deal archive.** Run `reb_pull.py CODE`, read `reb_review.txt`, and curate firms into `scripts/metros/CODE/add_reb_firms.py` (model on `scripts/v2/add_reb_firms.py`). | rebusinessonline WordPress API (robots allows) | **Strongest source:** 355 posts → 50 firms, all asset classes |
+| 2 | **SEC Form D.** Run `formd_pull.py CODE`, read `formd_clusters.txt`, then tie address clusters to sponsors (firm sites, adviser roster) in `metros/CODE_formd_map.json`. Add unmapped real-estate sponsors as firms. | SEC data sets | 7 new sponsors and 135 raise signals |
+| 3 | **SEC adviser roster.** Run `adviser_roster.py CODE MMDDYY`: real-estate-fund advisers with a main office in the metro, matched against the database, with gross private-fund assets as a size proxy. | sec.gov monthly IA/ERA files | 4 new; AUM for size |
+| 4 | **Local news archive, agendas, parcels, LIHTC awards** (the metro module). Test each local site's `/wp-json/wp/v2/posts` first. | per SOURCE_MEMORY | SLC v1: Building Salt Lake was the top residential source |
+| 5 | **Office check** on Portfolio-only firms. Run `office_check.py CODE` and upgrade by hand. Also check national lists (NMHC Top 50, NAREIT) for "<firm> <city> office". | firm sites | TruAmerica, Vecino upgraded |
+| 6 | **People.** Run `team_pages.py CODE` (renders local firms, parses names and titles), then `formd_signals.py CODE --people` for thin sponsors. | headless Chromium; SEC | 64 → 421; thin below VP |
+| 7 | **Signals.** Run `reb_signals.py CODE` and review Growth/Exit roles; put fixes in `metros/CODE_signal_fixes.json`. Then run `formd_signals.py CODE`. Finally, do targeted searches for leadership changes and M&A, opening free pages only. | | 198 signals |
+| 8 | **QA** (section 7), then the workbook: `build_workbook.py CODE DATE` + recalc. | openpyxl + xlsx skill recalc | 0 formula errors |
+| 9 | **Deliver and log.** Send the workbook to the user, update SOURCE_MEMORY_HANDOFF with the metro's source verdicts, and commit everything except the people data. | | |
+
+## 6. Refresh cadence (once a metro exists)
+| What | How often |
+|---|---|
+| New Form D quarter, new REB posts (`--after` last run), firm-news searches for active BD targets | Monthly |
+| Re-render team pages for local firms and diff against the People table: dropped names become `Leadership change` (departure), new senior names become `Leadership change` (arrival) | Quarterly |
+| Rerun the job-posting search with each posting URL stored as a `Hiring` signal; re-check Portfolio-only firms for new offices | Quarterly |
+
+## 7. QA checklist (before delivery)
+- [ ] `hcg.py stats CODE` matches the counts reported to the user.
+- [ ] Every firm has a `source_url`. No LinkedIn or CoStar URL appears anywhere (grep `db/`).
+- [ ] Spot-check 20 people rows. Name and title align, no degree or bio lines, no contact fields.
+- [ ] Spot-check every Growth/Exit signal from the REB step for buyer vs. seller. Generic one-word firm names (e.g., "Wasatch", "Gardner") are excluded from matching.
+- [ ] Each HQ/Office upgrade has its evidence URL in `other_sources` and a note.
+- [ ] The workbook recalculates with 0 errors. The Search Recipes counts are not zero for the main role rows.
+- [ ] Blocked sites are listed in the notes and the Sources tab.
+
+## 8. Lessons from SLC (why the process looks like this)
+- **The first build was too narrow.** It was a multifamily market map built around one role. Hanley's own list was a talent map: national and out-of-market operators, SFR, and institutional capital. The database now includes all asset classes and every presence type, so the role becomes a filter.
+- **The biggest misses were large local employers outside the role's asset class** (Extra Space, Fort Street) and **national firms with quiet local offices** (TruAmerica). Steps 1, 3 and 5 exist to catch them.
+- **The Utah corporate-registry entity trace needed CAPTCHAs and manual work.** Use it only for targeted resolution: ≤15 rows, after address matching.
+- **The CRM keyword search is unreliable,** and about 95% of company records have no location. Don't use the CRM as a discovery source.
+- **Building the role into the scope was the wrong place for it.** Role-specific ranking belongs in the Search Recipes tab and in kickoff questions. It does not belong in the build scope.
+
+## 9. Open items and decisions waiting on Hanley
+1. **Hanley's feedback** on the SLC workbook: format, columns, the role templates he wants.
+2. **People data in git:** approve pushing `db/people.json` and the workbooks to the private repo, or keep delivering them as files.
+3. **National feeder layer:** whether to build a cross-metro list of out-of-market operators (his 19 national MF operators) as its own "metro" (code `NAT`).
+4. **Order of the next metros:** OC and Austin configs are drafted (cities, REB terms). Their local sources are untested.
+5. **Size coverage:** about 70% of firms have no size. A next pass would take AUM from the adviser roster and unit counts from firm sites.
+
+## 10. File map
+| Path | What |
+|---|---|
+| `metros/CODE.json`, `metros/_TEMPLATE.json` | Metro configs: cities, state, REB terms, Form D quarters, local sources, do-not-crawl list |
+| `metros/CODE_formd_map.json`, `metros/CODE_signal_fixes.json` | Curated Form D sponsor map; manual signal-role fixes |
+| `scripts/hcg.py` | Store, CLI, vocabularies, safety rules |
+| `scripts/pipeline/*.py` | Metro-generic steps: `reb_pull`, `formd_pull`, `adviser_roster`, `office_check`, `team_pages` (+ `people_parse`), `reb_signals`, `formd_signals`, `build_workbook` (shared helpers in `common.py`) |
+| `scripts/pw_team.js` | Headless team-page renderer (stops on bot walls) |
+| `scripts/v2/`, `scripts/migrate_*.py` | SLC pilot record (curated adds, news items); the model to copy for a new metro |
+| `db/` | The database (`people.json` gitignored) |
+| `work/` | Downloads, corpora and renders (gitignored; rebuildable) |
+| `output/HCG_CODE_Firm_Database_DATE.xlsx` | Reader workbook. Tabs: Start Here, Firms, Search Recipes, People, Signals, Sources. Gitignored. |
+
+## Changelog
+- **v1.0 (2026-12-11):** locked after the SLC v2 pilot. The database moved from SLC-only fields to per-metro presence, and the generic pipeline was regression-tested on SLC: identical counts of 210 firms, 421 people and 198 signals. OC and Austin configs were drafted, and an OC trade-press pull was smoke-tested (118 posts).

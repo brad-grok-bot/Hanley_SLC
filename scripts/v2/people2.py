@@ -79,7 +79,7 @@ def main(roots):
             if len(found) > 40:  # a directory page of property staff, not a leadership page - skip noisy firms
                 print('SKIP noisy', fid, firms[fid]['firm_name'], len(found)); continue
             tcount = collections.Counter(t.lower() for t, u in found.values())
-            local = firms[fid]['slc_presence'] in ('HQ', 'Office')
+            local = any(hcg.is_local(firms[fid], m) for m in (firms[fid].get('metros') or {}))
             for nm, (t, url) in found.items():
                 if UNIQUE.match(t.strip()) and tcount[t.lower()] > 1: continue  # misaligned layout: one unique title on many names
                 if FOREIGN.search(t): continue

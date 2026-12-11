@@ -5,3 +5,9 @@ __pycache__/
 db/people.json
 output/HCG_SLC_Firm_Database_v2_*.xlsx
 output/HCG_SLC_Firm_Database_v2_*.json
+
+# pipeline downloads, corpora and renders (rebuildable)
+work/
+
+# metro workbooks carry a People tab (named individuals) - held out of git pending approval
+output/HCG_*_Firm_Database_*

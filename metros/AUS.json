@@ -1,0 +1,105 @@
+{
+ "code": "AUS",
+ "name": "Austin, TX",
+ "state": "TX",
+ "state_name": "Texas",
+ "counties": [
+  "Travis",
+  "Williamson",
+  "Hays",
+  "Bastrop",
+  "Caldwell"
+ ],
+ "cities": [
+  "Austin",
+  "Round Rock",
+  "Cedar Park",
+  "Georgetown",
+  "Pflugerville",
+  "Leander",
+  "San Marcos",
+  "Kyle",
+  "Buda",
+  "Hutto",
+  "Lakeway",
+  "Bee Cave",
+  "Dripping Springs",
+  "Manor",
+  "Taylor",
+  "Bastrop",
+  "Lockhart",
+  "Liberty Hill",
+  "West Lake Hills",
+  "Rollingwood",
+  "Sunset Valley",
+  "Jonestown",
+  "Lago Vista",
+  "Elgin",
+  "Wimberley",
+  "Jarrell",
+  "Florence",
+  "Granger",
+  "Thrall",
+  "Smithville",
+  "Luling",
+  "Del Valle",
+  "Wells Branch",
+  "Brushy Creek",
+  "Anderson Mill",
+  "Steiner Ranch",
+  "Spicewood"
+ ],
+ "blank_city_in_state_counts_as_metro": false,
+ "reb": {
+  "site": "rebusinessonline.com",
+  "search_terms": [
+   "Austin",
+   "Round Rock",
+   "San Marcos",
+   "Georgetown",
+   "Cedar Park",
+   "Kyle"
+  ],
+  "filter_regex": "\\bAustin\\b|Round Rock|San Marcos|Georgetown, Texas|Cedar Park|Pflugerville|Leander|\\bKyle\\b|\\bBuda\\b|Hutto|Travis County|Williamson County|Hays County"
+ },
+ "formd": {
+  "states": [
+   "TX"
+  ],
+  "quarters": [
+   "2025q1",
+   "2025q2",
+   "2025q3",
+   "2025q4",
+   "2026q1",
+   "2026q2",
+   "2026q3"
+  ],
+  "map_file": "metros/AUS_formd_map.json",
+  "all_cities_in_state": false
+ },
+ "local_sources": [
+  {
+   "channel": "S1",
+   "name": "<local real estate news site - test /wp-json/wp/v2/posts first>",
+   "url": "",
+   "status": "untested"
+  },
+  {
+   "channel": "S3",
+   "name": "<planning agenda portal(s)>",
+   "url": "",
+   "status": "untested"
+  },
+  {
+   "channel": "S9",
+   "name": "<county assessor owner search>",
+   "url": "",
+   "status": "untested"
+  }
+ ],
+ "do_not_crawl": [
+  "<sites whose robots.txt disallows AI agents or that bot-wall>"
+ ],
+ "status": "not started - config drafted 2026-12-11; local sources untested"
+}

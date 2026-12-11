@@ -8,9 +8,13 @@
   "hq_city": "Salt Lake City",
   "hq_state": "UT",
   "hq_metro": "SLC",
-  "slc_presence": "HQ",
-  "slc_locations": "Salt Lake City",
-  "local_team": "Yes",
+  "metros": {
+   "SLC": {
+    "presence": "HQ",
+    "locations": "Salt Lake City",
+    "local_team": "Yes"
+   }
+  },
   "business_model": "Developer",
   "asset_classes": "Affordable housing; Multifamily",
   "multifamily_focus": "Primary",
@@ -41,9 +45,13 @@
   "hq_city": "Salt Lake City",
   "hq_state": "UT",
   "hq_metro": "SLC",
-  "slc_presence": "HQ",
-  "slc_locations": "Salt Lake City",
-  "local_team": "Yes",
+  "metros": {
+   "SLC": {
+    "presence": "HQ",
+    "locations": "Salt Lake City",
+    "local_team": "Yes"
+   }
+  },
   "business_model": "Developer; Owner-Operator",
   "asset_classes": "Multifamily",
   "multifamily_focus": "Primary",
@@ -74,9 +82,13 @@
   "hq_city": "Salt Lake City",
   "hq_state": "UT",
   "hq_metro": "SLC",
-  "slc_presence": "HQ",
-  "slc_locations": "Salt Lake City",
-  "local_team": "Yes",
+  "metros": {
+   "SLC": {
+    "presence": "HQ",
+    "locations": "Salt Lake City",
+    "local_team": "Yes"
+   }
+  },
   "business_model": "Developer",
   "asset_classes": "Multifamily; Mixed-use; Industrial",
   "multifamily_focus": "Primary",
@@ -107,9 +119,12 @@
   "hq_city": "Northbrook",
   "hq_state": "IL",
   "hq_metro": "IL",
-  "slc_presence": "Portfolio only",
-  "slc_locations": "",
-  "local_team": "No",
+  "metros": {
+   "SLC": {
+    "presence": "Portfolio only",
+    "local_team": "No"
+   }
+  },
   "business_model": "Owner-Operator; Developer",
   "asset_classes": "Affordable housing; Multifamily",
   "multifamily_focus": "Primary",
@@ -140,9 +155,13 @@
   "hq_city": "Holladay",
   "hq_state": "UT",
   "hq_metro": "SLC",
-  "slc_presence": "HQ",
-  "slc_locations": "Holladay",
-  "local_team": "Yes",
+  "metros": {
+   "SLC": {
+    "presence": "HQ",
+    "locations": "Holladay",
+    "local_team": "Yes"
+   }
+  },
   "business_model": "Owner-Operator; Developer",
   "asset_classes": "Multifamily; Affordable housing",
   "multifamily_focus": "Primary",
@@ -173,9 +192,13 @@
   "hq_city": "Centerville",
   "hq_state": "UT",
   "hq_metro": "SLC",
-  "slc_presence": "HQ",
-  "slc_locations": "Centerville",
-  "local_team": "Yes",
+  "metros": {
+   "SLC": {
+    "presence": "HQ",
+    "locations": "Centerville",
+    "local_team": "Yes"
+   }
+  },
   "business_model": "Developer; Owner-Operator",
   "asset_classes": "Multifamily; Affordable housing",
   "multifamily_focus": "Primary",
@@ -206,9 +229,13 @@
   "hq_city": "Salt Lake City",
   "hq_state": "UT",
   "hq_metro": "SLC",
-  "slc_presence": "HQ",
-  "slc_locations": "Salt Lake City",
-  "local_team": "Yes",
+  "metros": {
+   "SLC": {
+    "presence": "HQ",
+    "locations": "Salt Lake City",
+    "local_team": "Yes"
+   }
+  },
   "business_model": "Developer; Owner-Operator",
   "asset_classes": "Multifamily",
   "multifamily_focus": "Primary",
@@ -239,9 +266,13 @@
   "hq_city": "Provo",
   "hq_state": "UT",
   "hq_metro": "SLC",
-  "slc_presence": "HQ",
-  "slc_locations": "Provo",
-  "local_team": "Yes",
+  "metros": {
+   "SLC": {
+    "presence": "HQ",
+    "locations": "Provo",
+    "local_team": "Yes"
+   }
+  },
   "business_model": "Developer; Owner-Operator",
   "asset_classes": "Multifamily; Hospitality; Mixed-use",
   "multifamily_focus": "Secondary",
@@ -272,9 +303,13 @@
   "hq_city": "Salt Lake City",
   "hq_state": "UT",
   "hq_metro": "SLC",
-  "slc_presence": "HQ",
-  "slc_locations": "Salt Lake City",
-  "local_team": "Yes",
+  "metros": {
+   "SLC": {
+    "presence": "HQ",
+    "locations": "Salt Lake City",
+    "local_team": "Yes"
+   }
+  },
   "business_model": "Owner-Operator; Developer",
   "asset_classes": "Affordable housing; Multifamily",
   "multifamily_focus": "Primary",
@@ -305,9 +340,13 @@
   "hq_city": "Alta",
   "hq_state": "UT",
   "hq_metro": "SLC",
-  "slc_presence": "HQ",
-  "slc_locations": "Alta",
-  "local_team": "Yes",
+  "metros": {
+   "SLC": {
+    "presence": "HQ",
+    "locations": "Alta",
+    "local_team": "Yes"
+   }
+  },
   "business_model": "Developer",
   "asset_classes": "Multifamily",
   "multifamily_focus": "Primary",
@@ -338,9 +377,13 @@
   "hq_city": "Salt Lake City",
   "hq_state": "UT",
   "hq_metro": "SLC",
-  "slc_presence": "HQ",
-  "slc_locations": "Salt Lake City",
-  "local_team": "Yes",
+  "metros": {
+   "SLC": {
+    "presence": "HQ",
+    "locations": "Salt Lake City",
+    "local_team": "Yes"
+   }
+  },
   "business_model": "Developer; Owner-Operator",
   "asset_classes": "Multifamily; Mixed-use; Office; Industrial",
   "multifamily_focus": "Secondary",
@@ -371,9 +414,13 @@
   "hq_city": "Salt Lake City",
   "hq_state": "UT",
   "hq_metro": "SLC",
-  "slc_presence": "HQ",
-  "slc_locations": "Salt Lake City",
-  "local_team": "Yes",
+  "metros": {
+   "SLC": {
+    "presence": "HQ",
+    "locations": "Salt Lake City",
+    "local_team": "Yes"
+   }
+  },
   "business_model": "Developer",
   "asset_classes": "Multifamily",
   "multifamily_focus": "Primary",
@@ -404,9 +451,13 @@
   "hq_city": "Salt Lake City",
   "hq_state": "UT",
   "hq_metro": "SLC",
-  "slc_presence": "HQ",
-  "slc_locations": "Salt Lake City",
-  "local_team": "Yes",
+  "metros": {
+   "SLC": {
+    "presence": "HQ",
+    "locations": "Salt Lake City",
+    "local_team": "Yes"
+   }
+  },
   "business_model": "Developer; Owner-Operator",
   "asset_classes": "Multifamily; Office; Retail; Mixed-use",
   "multifamily_focus": "Secondary",
@@ -437,9 +488,13 @@
   "hq_city": "Salt Lake City",
   "hq_state": "UT",
   "hq_metro": "SLC",
-  "slc_presence": "HQ",
-  "slc_locations": "Salt Lake City",
-  "local_team": "Yes",
+  "metros": {
+   "SLC": {
+    "presence": "HQ",
+    "locations": "Salt Lake City",
+    "local_team": "Yes"
+   }
+  },
   "business_model": "Non-traded REIT / DST; Owner-Operator; Developer; Property Manager",
   "asset_classes": "Multifamily; Hospitality",
   "multifamily_focus": "Primary",
@@ -470,9 +525,13 @@
   "hq_city": "South Jordan",
   "hq_state": "UT",
   "hq_metro": "SLC",
-  "slc_presence": "HQ",
-  "slc_locations": "South Jordan; Salt Lake City",
-  "local_team": "Yes",
+  "metros": {
+   "SLC": {
+    "presence": "HQ",
+    "locations": "South Jordan; Salt Lake City",
+    "local_team": "Yes"
+   }
+  },
   "business_model": "Developer",
   "asset_classes": "Mixed-use; Multifamily; Land / Master-planned",
   "multifamily_focus": "Secondary",
@@ -503,9 +562,12 @@
   "hq_city": "Salt Lake City",
   "hq_state": "UT",
   "hq_metro": "SLC",
-  "slc_presence": "HQ",
-  "slc_locations": "",
-  "local_team": "Yes",
+  "metros": {
+   "SLC": {
+    "presence": "HQ",
+    "local_team": "Yes"
+   }
+  },
   "business_model": "Owner-Operator; Developer",
   "asset_classes": "Affordable housing; Multifamily",
   "multifamily_focus": "Primary",
@@ -536,9 +598,12 @@
   "hq_city": "New Orleans",
   "hq_state": "LA",
   "hq_metro": "LA",
-  "slc_presence": "Portfolio only",
-  "slc_locations": "",
-  "local_team": "No",
+  "metros": {
+   "SLC": {
+    "presence": "Portfolio only",
+    "local_team": "No"
+   }
+  },
   "business_model": "Developer; Owner-Operator",
   "asset_classes": "Multifamily; Mixed-use",
   "multifamily_focus": "Primary",
@@ -569,9 +634,12 @@
   "hq_city": "Springville",
   "hq_state": "UT",
   "hq_metro": "SLC",
-  "slc_presence": "HQ",
-  "slc_locations": "",
-  "local_team": "Yes",
+  "metros": {
+   "SLC": {
+    "presence": "HQ",
+    "local_team": "Yes"
+   }
+  },
   "business_model": "Developer",
   "asset_classes": "SFR / BTR; Multifamily",
   "multifamily_focus": "Primary",
@@ -602,9 +670,12 @@
   "hq_city": "Salt Lake City",
   "hq_state": "UT",
   "hq_metro": "SLC",
-  "slc_presence": "HQ",
-  "slc_locations": "",
-  "local_team": "Yes",
+  "metros": {
+   "SLC": {
+    "presence": "HQ",
+    "local_team": "Yes"
+   }
+  },
   "business_model": "Developer",
   "asset_classes": "Affordable housing; Multifamily",
   "multifamily_focus": "Primary",
@@ -635,9 +706,13 @@
   "hq_city": "Sandy",
   "hq_state": "UT",
   "hq_metro": "SLC",
-  "slc_presence": "HQ",
-  "slc_locations": "Sandy",
-  "local_team": "Yes",
+  "metros": {
+   "SLC": {
+    "presence": "HQ",
+    "locations": "Sandy",
+    "local_team": "Yes"
+   }
+  },
   "business_model": "Developer",
   "asset_classes": "Multifamily",
   "multifamily_focus": "Primary",
@@ -668,9 +743,13 @@
   "hq_city": "Salt Lake City",
   "hq_state": "UT",
   "hq_metro": "SLC",
-  "slc_presence": "HQ",
-  "slc_locations": "Salt Lake City",
-  "local_team": "Yes",
+  "metros": {
+   "SLC": {
+    "presence": "HQ",
+    "locations": "Salt Lake City",
+    "local_team": "Yes"
+   }
+  },
   "business_model": "Owner-Operator; Developer; Public / Nonprofit",
   "asset_classes": "Affordable housing; Multifamily",
   "multifamily_focus": "Primary",
@@ -701,9 +780,12 @@
   "hq_city": "Salt Lake City",
   "hq_state": "UT",
   "hq_metro": "SLC",
-  "slc_presence": "HQ",
-  "slc_locations": "",
-  "local_team": "Yes",
+  "metros": {
+   "SLC": {
+    "presence": "HQ",
+    "local_team": "Yes"
+   }
+  },
   "business_model": "Developer; Owner-Operator",
   "asset_classes": "Student housing; Multifamily; Office; Industrial",
   "multifamily_focus": "Secondary",
@@ -734,9 +816,13 @@
   "hq_city": "Salt Lake City",
   "hq_state": "UT",
   "hq_metro": "SLC",
-  "slc_presence": "HQ",
-  "slc_locations": "Salt Lake City",
-  "local_team": "Yes",
+  "metros": {
+   "SLC": {
+    "presence": "HQ",
+    "locations": "Salt Lake City",
+    "local_team": "Yes"
+   }
+  },
   "business_model": "Developer; Owner-Operator",
   "asset_classes": "Multifamily; Retail; Office; Hospitality",
   "multifamily_focus": "Secondary",
@@ -767,9 +853,13 @@
   "hq_city": "Salt Lake City",
   "hq_state": "UT",
   "hq_metro": "SLC",
-  "slc_presence": "HQ",
-  "slc_locations": "Salt Lake City",
-  "local_team": "Yes",
+  "metros": {
+   "SLC": {
+    "presence": "HQ",
+    "locations": "Salt Lake City",
+    "local_team": "Yes"
+   }
+  },
   "business_model": "Developer",
   "asset_classes": "Multifamily; Office; Mixed-use",
   "multifamily_focus": "Secondary",
@@ -800,9 +890,12 @@
   "hq_city": "Plymouth",
   "hq_state": "MN",
   "hq_metro": "MN",
-  "slc_presence": "Portfolio only",
-  "slc_locations": "",
-  "local_team": "No",
+  "metros": {
+   "SLC": {
+    "presence": "Portfolio only",
+    "local_team": "No"
+   }
+  },
   "business_model": "Developer; Owner-Operator",
   "asset_classes": "Multifamily",
   "multifamily_focus": "Primary",
@@ -833,9 +926,13 @@
   "hq_city": "Kansas City",
   "hq_state": "MO",
   "hq_metro": "MO",
-  "slc_presence": "Office",
-  "slc_locations": "Salt Lake City",
-  "local_team": "Yes",
+  "metros": {
+   "SLC": {
+    "presence": "Office",
+    "locations": "Salt Lake City",
+    "local_team": "Yes"
+   }
+  },
   "business_model": "Developer",
   "asset_classes": "Industrial; Office; Multifamily; Mixed-use",
   "multifamily_focus": "Secondary",
@@ -866,9 +963,13 @@
   "hq_city": "Itasca",
   "hq_state": "IL",
   "hq_metro": "IL",
-  "slc_presence": "Office",
-  "slc_locations": "Salt Lake City (111 E Broadway)",
-  "local_team": "Yes",
+  "metros": {
+   "SLC": {
+    "presence": "Office",
+    "locations": "Salt Lake City (111 E Broadway)",
+    "local_team": "Yes"
+   }
+  },
   "business_model": "Developer; Owner-Operator",
   "asset_classes": "Multifamily; Office; Mixed-use; Industrial",
   "multifamily_focus": "Secondary",
@@ -899,9 +1000,13 @@
   "hq_city": "Salt Lake City",
   "hq_state": "UT",
   "hq_metro": "SLC",
-  "slc_presence": "HQ",
-  "slc_locations": "Salt Lake City",
-  "local_team": "Yes",
+  "metros": {
+   "SLC": {
+    "presence": "HQ",
+    "locations": "Salt Lake City",
+    "local_team": "Yes"
+   }
+  },
   "business_model": "Developer",
   "asset_classes": "Multifamily; Affordable housing",
   "multifamily_focus": "Primary",
@@ -931,10 +1036,14 @@
   "parent_company": "",
   "hq_city": "Houston",
   "hq_state": "TX",
-  "hq_metro": "TX",
-  "slc_presence": "Office",
-  "slc_locations": "Salt Lake City",
-  "local_team": "Yes",
+  "hq_metro": "TX-other",
+  "metros": {
+   "SLC": {
+    "presence": "Office",
+    "locations": "Salt Lake City",
+    "local_team": "Yes"
+   }
+  },
   "business_model": "Developer; Fund Manager / PE",
   "asset_classes": "Office; Multifamily; Mixed-use",
   "multifamily_focus": "Secondary",
@@ -965,9 +1074,12 @@
   "hq_city": "Salt Lake City",
   "hq_state": "UT",
   "hq_metro": "SLC",
-  "slc_presence": "HQ",
-  "slc_locations": "",
-  "local_team": "Yes",
+  "metros": {
+   "SLC": {
+    "presence": "HQ",
+    "local_team": "Yes"
+   }
+  },
   "business_model": "Developer",
   "asset_classes": "Multifamily; For-sale residential",
   "multifamily_focus": "Secondary",
@@ -998,9 +1110,13 @@
   "hq_city": "Draper",
   "hq_state": "UT",
   "hq_metro": "SLC",
-  "slc_presence": "HQ",
-  "slc_locations": "Draper",
-  "local_team": "Yes",
+  "metros": {
+   "SLC": {
+    "presence": "HQ",
+    "locations": "Draper",
+    "local_team": "Yes"
+   }
+  },
   "business_model": "Developer",
   "asset_classes": "Multifamily; Retail; Mixed-use",
   "multifamily_focus": "Secondary",
@@ -1031,9 +1147,12 @@
   "hq_city": "Greenwich",
   "hq_state": "CT",
   "hq_metro": "CT",
-  "slc_presence": "Portfolio only",
-  "slc_locations": "",
-  "local_team": "No",
+  "metros": {
+   "SLC": {
+    "presence": "Portfolio only",
+    "local_team": "No"
+   }
+  },
   "business_model": "Syndicator",
   "asset_classes": "Affordable housing; Multifamily",
   "multifamily_focus": "Primary",
@@ -1064,9 +1183,13 @@
   "hq_city": "Cottonwood Heights",
   "hq_state": "UT",
   "hq_metro": "SLC",
-  "slc_presence": "HQ",
-  "slc_locations": "Cottonwood Heights",
-  "local_team": "Yes",
+  "metros": {
+   "SLC": {
+    "presence": "HQ",
+    "locations": "Cottonwood Heights",
+    "local_team": "Yes"
+   }
+  },
   "business_model": "Fund Manager / PE; Developer",
   "asset_classes": "Multifamily; Mixed-use; Industrial; Office",
   "multifamily_focus": "Primary",
@@ -1097,9 +1220,13 @@
   "hq_city": "Sandy",
   "hq_state": "UT",
   "hq_metro": "SLC",
-  "slc_presence": "HQ",
-  "slc_locations": "Sandy; Salt Lake City",
-  "local_team": "Yes",
+  "metros": {
+   "SLC": {
+    "presence": "HQ",
+    "locations": "Sandy; Salt Lake City",
+    "local_team": "Yes"
+   }
+  },
   "business_model": "Fund Manager / PE; Owner-Operator; Non-traded REIT / DST",
   "asset_classes": "Multifamily; Affordable housing; Senior housing; Office; SFR / BTR; Industrial",
   "multifamily_focus": "Primary",
@@ -1130,9 +1257,12 @@
   "hq_city": "Salt Lake City",
   "hq_state": "UT",
   "hq_metro": "SLC",
-  "slc_presence": "HQ",
-  "slc_locations": "",
-  "local_team": "Yes",
+  "metros": {
+   "SLC": {
+    "presence": "HQ",
+    "local_team": "Yes"
+   }
+  },
   "business_model": "Owner-Operator; Developer; Public / Nonprofit",
   "asset_classes": "Affordable housing; Multifamily",
   "multifamily_focus": "Primary",
@@ -1163,9 +1293,12 @@
   "hq_city": "Logan",
   "hq_state": "UT",
   "hq_metro": "UT-other",
-  "slc_presence": "HQ",
-  "slc_locations": "",
-  "local_team": "Yes",
+  "metros": {
+   "SLC": {
+    "presence": "HQ",
+    "local_team": "Yes"
+   }
+  },
   "business_model": "Owner-Operator; Developer; Public / Nonprofit",
   "asset_classes": "Affordable housing; Multifamily",
   "multifamily_focus": "Primary",
@@ -1196,9 +1329,13 @@
   "hq_city": "Provo",
   "hq_state": "UT",
   "hq_metro": "SLC",
-  "slc_presence": "HQ",
-  "slc_locations": "Provo",
-  "local_team": "Yes",
+  "metros": {
+   "SLC": {
+    "presence": "HQ",
+    "locations": "Provo",
+    "local_team": "Yes"
+   }
+  },
   "business_model": "Developer; Owner-Operator",
   "asset_classes": "SFR / BTR; Multifamily",
   "multifamily_focus": "Primary",
@@ -1228,10 +1365,13 @@
   "parent_company": "",
   "hq_city": "San Mateo",
   "hq_state": "CA",
-  "hq_metro": "CA",
-  "slc_presence": "Portfolio only",
-  "slc_locations": "",
-  "local_team": "No",
+  "hq_metro": "CA-other",
+  "metros": {
+   "SLC": {
+    "presence": "Portfolio only",
+    "local_team": "No"
+   }
+  },
   "business_model": "Lender / Debt Fund",
   "asset_classes": "Multifamily; RE debt",
   "multifamily_focus": "Secondary",
@@ -1262,9 +1402,13 @@
   "hq_city": "",
   "hq_state": "UT",
   "hq_metro": "SLC",
-  "slc_presence": "HQ",
-  "slc_locations": "Salt Lake City",
-  "local_team": "Yes",
+  "metros": {
+   "SLC": {
+    "presence": "HQ",
+    "locations": "Salt Lake City",
+    "local_team": "Yes"
+   }
+  },
   "business_model": "Developer",
   "asset_classes": "Multifamily",
   "multifamily_focus": "Primary",
@@ -1295,9 +1439,12 @@
   "hq_city": "Salt Lake City",
   "hq_state": "UT",
   "hq_metro": "SLC",
-  "slc_presence": "HQ",
-  "slc_locations": "",
-  "local_team": "Yes",
+  "metros": {
+   "SLC": {
+    "presence": "HQ",
+    "local_team": "Yes"
+   }
+  },
   "business_model": "Owner-Operator; Developer",
   "asset_classes": "Affordable housing; Multifamily",
   "multifamily_focus": "Primary",
@@ -1328,9 +1475,12 @@
   "hq_city": "Salt Lake City",
   "hq_state": "UT",
   "hq_metro": "SLC",
-  "slc_presence": "HQ",
-  "slc_locations": "",
-  "local_team": "Yes",
+  "metros": {
+   "SLC": {
+    "presence": "HQ",
+    "local_team": "Yes"
+   }
+  },
   "business_model": "Owner-Operator; Developer",
   "asset_classes": "Affordable housing; Multifamily",
   "multifamily_focus": "Primary",
@@ -1361,9 +1511,12 @@
   "hq_city": "Bellevue",
   "hq_state": "WA",
   "hq_metro": "WA",
-  "slc_presence": "Portfolio only",
-  "slc_locations": "",
-  "local_team": "No",
+  "metros": {
+   "SLC": {
+    "presence": "Portfolio only",
+    "local_team": "No"
+   }
+  },
   "business_model": "Owner-Operator; Family Office",
   "asset_classes": "Multifamily; Diversified",
   "multifamily_focus": "Secondary",
@@ -1393,10 +1546,13 @@
   "parent_company": "",
   "hq_city": "San Francisco",
   "hq_state": "CA",
-  "hq_metro": "CA",
-  "slc_presence": "Portfolio only",
-  "slc_locations": "",
-  "local_team": "No",
+  "hq_metro": "CA-other",
+  "metros": {
+   "SLC": {
+    "presence": "Portfolio only",
+    "local_team": "No"
+   }
+  },
   "business_model": "Owner-Operator",
   "asset_classes": "Multifamily",
   "multifamily_focus": "Primary",
@@ -1427,9 +1583,12 @@
   "hq_city": "Kirkland",
   "hq_state": "WA",
   "hq_metro": "WA",
-  "slc_presence": "Portfolio only",
-  "slc_locations": "",
-  "local_team": "No",
+  "metros": {
+   "SLC": {
+    "presence": "Portfolio only",
+    "local_team": "No"
+   }
+  },
   "business_model": "Owner-Operator",
   "asset_classes": "Multifamily",
   "multifamily_focus": "Primary",
@@ -1460,9 +1619,12 @@
   "hq_city": "Charleston",
   "hq_state": "SC",
   "hq_metro": "SC",
-  "slc_presence": "Office",
-  "slc_locations": "",
-  "local_team": "Yes",
+  "metros": {
+   "SLC": {
+    "presence": "Office",
+    "local_team": "Yes"
+   }
+  },
   "business_model": "Property Manager; Fund Manager / PE; Developer",
   "asset_classes": "Multifamily; Student housing; Senior housing",
   "multifamily_focus": "Primary",
@@ -1493,9 +1655,12 @@
   "hq_city": "Salt Lake City",
   "hq_state": "UT",
   "hq_metro": "SLC",
-  "slc_presence": "HQ",
-  "slc_locations": "",
-  "local_team": "Yes",
+  "metros": {
+   "SLC": {
+    "presence": "HQ",
+    "local_team": "Yes"
+   }
+  },
   "business_model": "Developer",
   "asset_classes": "Multifamily; Mixed-use",
   "multifamily_focus": "Primary",
@@ -1526,9 +1691,12 @@
   "hq_city": "Greenville",
   "hq_state": "SC",
   "hq_metro": "SC",
-  "slc_presence": "Portfolio only",
-  "slc_locations": "",
-  "local_team": "No",
+  "metros": {
+   "SLC": {
+    "presence": "Portfolio only",
+    "local_team": "No"
+   }
+  },
   "business_model": "Fund Manager / PE",
   "asset_classes": "Multifamily",
   "multifamily_focus": "Primary",
@@ -1559,9 +1727,13 @@
   "hq_city": "Logan",
   "hq_state": "UT",
   "hq_metro": "UT-other",
-  "slc_presence": "HQ",
-  "slc_locations": "Logan (corporate HQ, Cache Co.); West Valley City (Residential Division HQ - Wasatch Premier Communities)",
-  "local_team": "Yes",
+  "metros": {
+   "SLC": {
+    "presence": "HQ",
+    "locations": "Logan (corporate HQ, Cache Co.); West Valley City (Residential Division HQ - Wasatch Premier Communities)",
+    "local_team": "Yes"
+   }
+  },
   "business_model": "Owner-Operator; Property Manager",
   "asset_classes": "Multifamily",
   "multifamily_focus": "Primary",
@@ -1591,10 +1763,14 @@
   "parent_company": "",
   "hq_city": "Los Angeles",
   "hq_state": "CA",
-  "hq_metro": "CA",
-  "slc_presence": "Office",
-  "slc_locations": "Salt Lake City (regional HQ; Western acquisitions team)",
-  "local_team": "Yes",
+  "hq_metro": "CA-other",
+  "metros": {
+   "SLC": {
+    "presence": "Office",
+    "locations": "Salt Lake City (regional HQ; Western acquisitions team)",
+    "local_team": "Yes"
+   }
+  },
   "business_model": "Fund Manager / PE; Owner-Operator",
   "asset_classes": "Multifamily",
   "multifamily_focus": "Primary",
@@ -1625,9 +1801,12 @@
   "hq_city": "Centerville",
   "hq_state": "UT",
   "hq_metro": "SLC",
-  "slc_presence": "HQ",
-  "slc_locations": "",
-  "local_team": "Yes",
+  "metros": {
+   "SLC": {
+    "presence": "HQ",
+    "local_team": "Yes"
+   }
+  },
   "business_model": "Owner-Operator",
   "asset_classes": "Multifamily",
   "multifamily_focus": "Primary",
@@ -1657,10 +1836,13 @@
   "parent_company": "",
   "hq_city": "San Clemente",
   "hq_state": "CA",
-  "hq_metro": "CA",
-  "slc_presence": "Portfolio only",
-  "slc_locations": "",
-  "local_team": "No",
+  "hq_metro": "OC",
+  "metros": {
+   "SLC": {
+    "presence": "Portfolio only",
+    "local_team": "No"
+   }
+  },
   "business_model": "Syndicator; Owner-Operator",
   "asset_classes": "Multifamily",
   "multifamily_focus": "Primary",
@@ -1691,9 +1873,12 @@
   "hq_city": "Seattle",
   "hq_state": "WA",
   "hq_metro": "WA",
-  "slc_presence": "Portfolio only",
-  "slc_locations": "",
-  "local_team": "No",
+  "metros": {
+   "SLC": {
+    "presence": "Portfolio only",
+    "local_team": "No"
+   }
+  },
   "business_model": "Developer; Fund Manager / PE",
   "asset_classes": "Multifamily",
   "multifamily_focus": "Primary",
@@ -1724,9 +1909,12 @@
   "hq_city": "Salt Lake City",
   "hq_state": "UT",
   "hq_metro": "SLC",
-  "slc_presence": "HQ",
-  "slc_locations": "",
-  "local_team": "Yes",
+  "metros": {
+   "SLC": {
+    "presence": "HQ",
+    "local_team": "Yes"
+   }
+  },
   "business_model": "Lender / Debt Fund",
   "asset_classes": "Affordable housing; Multifamily",
   "multifamily_focus": "Primary",
@@ -1757,9 +1945,12 @@
   "hq_city": "Holladay",
   "hq_state": "UT",
   "hq_metro": "SLC",
-  "slc_presence": "HQ",
-  "slc_locations": "",
-  "local_team": "Yes",
+  "metros": {
+   "SLC": {
+    "presence": "HQ",
+    "local_team": "Yes"
+   }
+  },
   "business_model": "Developer; Owner-Operator",
   "asset_classes": "Multifamily; Mixed-use",
   "multifamily_focus": "Primary",
@@ -1790,9 +1981,12 @@
   "hq_city": "Denver",
   "hq_state": "CO",
   "hq_metro": "CO",
-  "slc_presence": "Portfolio only",
-  "slc_locations": "",
-  "local_team": "No",
+  "metros": {
+   "SLC": {
+    "presence": "Portfolio only",
+    "local_team": "No"
+   }
+  },
   "business_model": "Owner-Operator; Developer",
   "asset_classes": "Multifamily; Diversified",
   "multifamily_focus": "Secondary",
@@ -1823,9 +2017,13 @@
   "hq_city": "New York",
   "hq_state": "NY",
   "hq_metro": "NY",
-  "slc_presence": "Office",
-  "slc_locations": "South Salt Lake",
-  "local_team": "Yes",
+  "metros": {
+   "SLC": {
+    "presence": "Office",
+    "locations": "South Salt Lake",
+    "local_team": "Yes"
+   }
+  },
   "business_model": "Developer",
   "asset_classes": "Multifamily",
   "multifamily_focus": "Primary",
@@ -1856,9 +2054,13 @@
   "hq_city": "Provo",
   "hq_state": "UT",
   "hq_metro": "SLC",
-  "slc_presence": "HQ",
-  "slc_locations": "Provo",
-  "local_team": "Yes",
+  "metros": {
+   "SLC": {
+    "presence": "HQ",
+    "locations": "Provo",
+    "local_team": "Yes"
+   }
+  },
   "business_model": "Owner-Operator; Syndicator",
   "asset_classes": "Multifamily; Affordable housing; Student housing",
   "multifamily_focus": "Primary",
@@ -1888,10 +2090,13 @@
   "parent_company": "",
   "hq_city": "Los Angeles",
   "hq_state": "CA",
-  "hq_metro": "CA",
-  "slc_presence": "Portfolio only",
-  "slc_locations": "",
-  "local_team": "No",
+  "hq_metro": "CA-other",
+  "metros": {
+   "SLC": {
+    "presence": "Portfolio only",
+    "local_team": "No"
+   }
+  },
   "business_model": "Fund Manager / PE; Owner-Operator",
   "asset_classes": "Multifamily",
   "multifamily_focus": "Primary",
@@ -1921,10 +2126,13 @@
   "parent_company": "",
   "hq_city": "Los Angeles",
   "hq_state": "CA",
-  "hq_metro": "CA",
-  "slc_presence": "Portfolio only",
-  "slc_locations": "",
-  "local_team": "No",
+  "hq_metro": "CA-other",
+  "metros": {
+   "SLC": {
+    "presence": "Portfolio only",
+    "local_team": "No"
+   }
+  },
   "business_model": "Syndicator; Fund Manager / PE",
   "asset_classes": "Multifamily",
   "multifamily_focus": "Primary",
@@ -1955,9 +2163,12 @@
   "hq_city": "Ogden",
   "hq_state": "UT",
   "hq_metro": "SLC",
-  "slc_presence": "HQ",
-  "slc_locations": "",
-  "local_team": "Yes",
+  "metros": {
+   "SLC": {
+    "presence": "HQ",
+    "local_team": "Yes"
+   }
+  },
   "business_model": "Owner-Operator",
   "asset_classes": "Multifamily",
   "multifamily_focus": "Primary",
@@ -1987,10 +2198,13 @@
   "parent_company": "Blackstone",
   "hq_city": "Austin",
   "hq_state": "TX",
-  "hq_metro": "TX",
-  "slc_presence": "Portfolio only",
-  "slc_locations": "",
-  "local_team": "No",
+  "hq_metro": "AUS",
+  "metros": {
+   "SLC": {
+    "presence": "Portfolio only",
+    "local_team": "No"
+   }
+  },
   "business_model": "Developer; Owner-Operator",
   "asset_classes": "Student housing",
   "multifamily_focus": "Primary",
@@ -2020,10 +2234,13 @@
   "parent_company": "",
   "hq_city": "Los Angeles",
   "hq_state": "CA",
-  "hq_metro": "CA",
-  "slc_presence": "Portfolio only",
-  "slc_locations": "",
-  "local_team": "No",
+  "hq_metro": "CA-other",
+  "metros": {
+   "SLC": {
+    "presence": "Portfolio only",
+    "local_team": "No"
+   }
+  },
   "business_model": "Fund Manager / PE",
   "asset_classes": "Student housing; Senior housing; Medical office",
   "multifamily_focus": "Secondary",
@@ -2054,9 +2271,12 @@
   "hq_city": "Midvale",
   "hq_state": "UT",
   "hq_metro": "SLC",
-  "slc_presence": "HQ",
-  "slc_locations": "",
-  "local_team": "Yes",
+  "metros": {
+   "SLC": {
+    "presence": "HQ",
+    "local_team": "Yes"
+   }
+  },
   "business_model": "Owner-Operator",
   "asset_classes": "Senior housing",
   "multifamily_focus": "Secondary",
@@ -2087,9 +2307,12 @@
   "hq_city": "Bellevue",
   "hq_state": "WA",
   "hq_metro": "WA",
-  "slc_presence": "Portfolio only",
-  "slc_locations": "",
-  "local_team": "No",
+  "metros": {
+   "SLC": {
+    "presence": "Portfolio only",
+    "local_team": "No"
+   }
+  },
   "business_model": "Owner-Operator",
   "asset_classes": "Senior housing",
   "multifamily_focus": "Secondary",
@@ -2120,9 +2343,12 @@
   "hq_city": "Indianapolis",
   "hq_state": "IN",
   "hq_metro": "IN",
-  "slc_presence": "Portfolio only",
-  "slc_locations": "",
-  "local_team": "No",
+  "metros": {
+   "SLC": {
+    "presence": "Portfolio only",
+    "local_team": "No"
+   }
+  },
   "business_model": "Owner-Operator; Developer",
   "asset_classes": "Affordable housing; Multifamily; Senior housing",
   "multifamily_focus": "Primary",
@@ -2152,10 +2378,13 @@
   "parent_company": "",
   "hq_city": "",
   "hq_state": "CA",
-  "hq_metro": "CA",
-  "slc_presence": "Portfolio only",
-  "slc_locations": "",
-  "local_team": "No",
+  "hq_metro": "CA-other",
+  "metros": {
+   "SLC": {
+    "presence": "Portfolio only",
+    "local_team": "No"
+   }
+  },
   "business_model": "Developer; Owner-Operator",
   "asset_classes": "Multifamily",
   "multifamily_focus": "Primary",
@@ -2186,9 +2415,12 @@
   "hq_city": "South Logan",
   "hq_state": "UT",
   "hq_metro": "UT-other",
-  "slc_presence": "Portfolio only",
-  "slc_locations": "",
-  "local_team": "No",
+  "metros": {
+   "SLC": {
+    "presence": "Portfolio only",
+    "local_team": "No"
+   }
+  },
   "business_model": "Owner-Operator; Developer; Property Manager",
   "asset_classes": "Multifamily",
   "multifamily_focus": "Primary",
@@ -2218,10 +2450,13 @@
   "parent_company": "",
   "hq_city": "Playa Vista",
   "hq_state": "CA",
-  "hq_metro": "CA",
-  "slc_presence": "Portfolio only",
-  "slc_locations": "",
-  "local_team": "No",
+  "hq_metro": "CA-other",
+  "metros": {
+   "SLC": {
+    "presence": "Portfolio only",
+    "local_team": "No"
+   }
+  },
   "business_model": "Owner-Operator; Fund Manager / PE",
   "asset_classes": "Multifamily",
   "multifamily_focus": "Primary",
@@ -2252,9 +2487,12 @@
   "hq_city": "Salt Lake City",
   "hq_state": "UT",
   "hq_metro": "SLC",
-  "slc_presence": "HQ",
-  "slc_locations": "",
-  "local_team": "Yes",
+  "metros": {
+   "SLC": {
+    "presence": "HQ",
+    "local_team": "Yes"
+   }
+  },
   "business_model": "Owner-Operator; Developer; Fund Manager / PE; Public / Nonprofit",
   "asset_classes": "Affordable housing; Multifamily",
   "multifamily_focus": "Primary",
@@ -2285,9 +2523,12 @@
   "hq_city": "New York",
   "hq_state": "NY",
   "hq_metro": "NY",
-  "slc_presence": "Portfolio only",
-  "slc_locations": "",
-  "local_team": "No",
+  "metros": {
+   "SLC": {
+    "presence": "Portfolio only",
+    "local_team": "No"
+   }
+  },
   "business_model": "Owner-Operator",
   "asset_classes": "Multifamily",
   "multifamily_focus": "Primary",
@@ -2318,9 +2559,12 @@
   "hq_city": "Clearfield",
   "hq_state": "UT",
   "hq_metro": "SLC",
-  "slc_presence": "HQ",
-  "slc_locations": "",
-  "local_team": "Yes",
+  "metros": {
+   "SLC": {
+    "presence": "HQ",
+    "local_team": "Yes"
+   }
+  },
   "business_model": "Developer",
   "asset_classes": "Multifamily; SFR / BTR",
   "multifamily_focus": "Primary",
@@ -2351,9 +2595,12 @@
   "hq_city": "Cottonwood Heights",
   "hq_state": "UT",
   "hq_metro": "SLC",
-  "slc_presence": "HQ",
-  "slc_locations": "",
-  "local_team": "Yes",
+  "metros": {
+   "SLC": {
+    "presence": "HQ",
+    "local_team": "Yes"
+   }
+  },
   "business_model": "Property Manager",
   "asset_classes": "Multifamily",
   "multifamily_focus": "Primary",
@@ -2384,9 +2631,12 @@
   "hq_city": "Provo",
   "hq_state": "UT",
   "hq_metro": "SLC",
-  "slc_presence": "HQ",
-  "slc_locations": "",
-  "local_team": "Yes",
+  "metros": {
+   "SLC": {
+    "presence": "HQ",
+    "local_team": "Yes"
+   }
+  },
   "business_model": "Developer",
   "asset_classes": "Multifamily; For-sale residential",
   "multifamily_focus": "Primary",
@@ -2417,9 +2667,13 @@
   "hq_city": "Park City",
   "hq_state": "UT",
   "hq_metro": "SLC",
-  "slc_presence": "HQ",
-  "slc_locations": "Park City",
-  "local_team": "Yes",
+  "metros": {
+   "SLC": {
+    "presence": "HQ",
+    "locations": "Park City",
+    "local_team": "Yes"
+   }
+  },
   "business_model": "Developer; Owner-Operator",
   "asset_classes": "Affordable housing; Multifamily; Mixed-use",
   "multifamily_focus": "Secondary",
@@ -2450,9 +2704,13 @@
   "hq_city": "Park City",
   "hq_state": "UT",
   "hq_metro": "SLC",
-  "slc_presence": "HQ",
-  "slc_locations": "Park City",
-  "local_team": "Yes",
+  "metros": {
+   "SLC": {
+    "presence": "HQ",
+    "locations": "Park City",
+    "local_team": "Yes"
+   }
+  },
   "business_model": "Developer; Owner-Operator",
   "asset_classes": "Multifamily; Affordable housing",
   "multifamily_focus": "Primary",
@@ -2483,9 +2741,13 @@
   "hq_city": "Atlanta",
   "hq_state": "GA",
   "hq_metro": "GA",
-  "slc_presence": "Office",
-  "slc_locations": "Provo (Salt Lake City office, 180 N University Ave)",
-  "local_team": "Yes",
+  "metros": {
+   "SLC": {
+    "presence": "Office",
+    "locations": "Provo (Salt Lake City office, 180 N University Ave)",
+    "local_team": "Yes"
+   }
+  },
   "business_model": "Developer",
   "asset_classes": "Multifamily",
   "multifamily_focus": "Primary",
@@ -2516,9 +2778,12 @@
   "hq_city": "Kaysville",
   "hq_state": "UT",
   "hq_metro": "SLC",
-  "slc_presence": "HQ",
-  "slc_locations": "",
-  "local_team": "Yes",
+  "metros": {
+   "SLC": {
+    "presence": "HQ",
+    "local_team": "Yes"
+   }
+  },
   "business_model": "Developer; Owner-Operator",
   "asset_classes": "Multifamily; Student housing; For-sale residential; Land / Master-planned",
   "multifamily_focus": "Secondary",
@@ -2549,9 +2814,13 @@
   "hq_city": "Park City",
   "hq_state": "UT",
   "hq_metro": "SLC",
-  "slc_presence": "HQ",
-  "slc_locations": "Park City; Summit County; Heber",
-  "local_team": "Yes",
+  "metros": {
+   "SLC": {
+    "presence": "HQ",
+    "locations": "Park City; Summit County; Heber",
+    "local_team": "Yes"
+   }
+  },
   "business_model": "Public / Nonprofit; Owner-Operator",
   "asset_classes": "Affordable housing; Multifamily",
   "multifamily_focus": "Primary",
@@ -2581,10 +2850,14 @@
   "parent_company": "",
   "hq_city": "Irvine",
   "hq_state": "CA",
-  "hq_metro": "CA",
-  "slc_presence": "Portfolio only",
-  "slc_locations": "West Valley City",
-  "local_team": "No",
+  "hq_metro": "OC",
+  "metros": {
+   "SLC": {
+    "presence": "Portfolio only",
+    "locations": "West Valley City",
+    "local_team": "No"
+   }
+  },
   "business_model": "Owner-Operator",
   "asset_classes": "Multifamily",
   "multifamily_focus": "Primary",
@@ -2615,9 +2888,13 @@
   "hq_city": "Salt Lake City",
   "hq_state": "UT",
   "hq_metro": "SLC",
-  "slc_presence": "HQ",
-  "slc_locations": "West Valley City",
-  "local_team": "Yes",
+  "metros": {
+   "SLC": {
+    "presence": "HQ",
+    "locations": "West Valley City",
+    "local_team": "Yes"
+   }
+  },
   "business_model": "Owner-Operator",
   "asset_classes": "Multifamily",
   "multifamily_focus": "Primary",
@@ -2648,9 +2925,12 @@
   "hq_city": "Salt Lake City",
   "hq_state": "UT",
   "hq_metro": "SLC",
-  "slc_presence": "HQ",
-  "slc_locations": "",
-  "local_team": "Yes",
+  "metros": {
+   "SLC": {
+    "presence": "HQ",
+    "local_team": "Yes"
+   }
+  },
   "business_model": "Fund Manager / PE",
   "asset_classes": "Multifamily; Diversified; Office; Industrial; Hospitality",
   "multifamily_focus": "Primary",
@@ -2681,9 +2961,12 @@
   "hq_city": "",
   "hq_state": "UT",
   "hq_metro": "SLC",
-  "slc_presence": "HQ",
-  "slc_locations": "",
-  "local_team": "Yes",
+  "metros": {
+   "SLC": {
+    "presence": "HQ",
+    "local_team": "Yes"
+   }
+  },
   "business_model": "Homebuilder; Developer",
   "asset_classes": "SFR / BTR; Multifamily",
   "multifamily_focus": "Minor",
@@ -2714,9 +2997,12 @@
   "hq_city": "South Bend",
   "hq_state": "IN",
   "hq_metro": "IN",
-  "slc_presence": "Portfolio only",
-  "slc_locations": "",
-  "local_team": "No",
+  "metros": {
+   "SLC": {
+    "presence": "Portfolio only",
+    "local_team": "No"
+   }
+  },
   "business_model": "Developer; Fund Manager / PE",
   "asset_classes": "Affordable housing; Multifamily",
   "multifamily_focus": "Primary",
@@ -2747,9 +3033,13 @@
   "hq_city": "Springfield",
   "hq_state": "MO",
   "hq_metro": "MO",
-  "slc_presence": "Office",
-  "slc_locations": "Salt Lake City (774 E 2100 S office)",
-  "local_team": "Yes",
+  "metros": {
+   "SLC": {
+    "presence": "Office",
+    "locations": "Salt Lake City (774 E 2100 S office)",
+    "local_team": "Yes"
+   }
+  },
   "business_model": "Owner-Operator; Developer",
   "asset_classes": "Affordable housing; Multifamily",
   "multifamily_focus": "Primary",
@@ -2780,9 +3070,12 @@
   "hq_city": "Farmington",
   "hq_state": "UT",
   "hq_metro": "SLC",
-  "slc_presence": "HQ",
-  "slc_locations": "",
-  "local_team": "Yes",
+  "metros": {
+   "SLC": {
+    "presence": "HQ",
+    "local_team": "Yes"
+   }
+  },
   "business_model": "Owner-Operator; Developer",
   "asset_classes": "Affordable housing; Multifamily",
   "multifamily_focus": "Primary",
@@ -2813,9 +3106,12 @@
   "hq_city": "Salt Lake City",
   "hq_state": "UT",
   "hq_metro": "SLC",
-  "slc_presence": "HQ",
-  "slc_locations": "",
-  "local_team": "Yes",
+  "metros": {
+   "SLC": {
+    "presence": "HQ",
+    "local_team": "Yes"
+   }
+  },
   "business_model": "Owner-Operator; Developer; Public / Nonprofit",
   "asset_classes": "Affordable housing; Multifamily",
   "multifamily_focus": "Primary",
@@ -2846,9 +3142,12 @@
   "hq_city": "Salt Lake City",
   "hq_state": "UT",
   "hq_metro": "SLC",
-  "slc_presence": "HQ",
-  "slc_locations": "",
-  "local_team": "Yes",
+  "metros": {
+   "SLC": {
+    "presence": "HQ",
+    "local_team": "Yes"
+   }
+  },
   "business_model": "Owner-Operator; Developer; Public / Nonprofit",
   "asset_classes": "Affordable housing; Multifamily",
   "multifamily_focus": "Primary",
@@ -2879,9 +3178,12 @@
   "hq_city": "Salt Lake City",
   "hq_state": "UT",
   "hq_metro": "SLC",
-  "slc_presence": "HQ",
-  "slc_locations": "",
-  "local_team": "Yes",
+  "metros": {
+   "SLC": {
+    "presence": "HQ",
+    "local_team": "Yes"
+   }
+  },
   "business_model": "Owner-Operator; Developer; Public / Nonprofit",
   "asset_classes": "Affordable housing; Multifamily",
   "multifamily_focus": "Secondary",
@@ -2912,9 +3214,12 @@
   "hq_city": "Sandy",
   "hq_state": "UT",
   "hq_metro": "SLC",
-  "slc_presence": "HQ",
-  "slc_locations": "",
-  "local_team": "Yes",
+  "metros": {
+   "SLC": {
+    "presence": "HQ",
+    "local_team": "Yes"
+   }
+  },
   "business_model": "Owner-Operator; Developer",
   "asset_classes": "Affordable housing; Multifamily; Senior housing",
   "multifamily_focus": "Primary",
@@ -2945,9 +3250,12 @@
   "hq_city": "Salt Lake City",
   "hq_state": "UT",
   "hq_metro": "SLC",
-  "slc_presence": "HQ",
-  "slc_locations": "",
-  "local_team": "Yes",
+  "metros": {
+   "SLC": {
+    "presence": "HQ",
+    "local_team": "Yes"
+   }
+  },
   "business_model": "Owner-Operator; Developer; Public / Nonprofit",
   "asset_classes": "Affordable housing; Multifamily",
   "multifamily_focus": "Primary",
@@ -2978,9 +3286,13 @@
   "hq_city": "Lehi",
   "hq_state": "UT",
   "hq_metro": "SLC",
-  "slc_presence": "HQ",
-  "slc_locations": "Lehi; Park City",
-  "local_team": "Yes",
+  "metros": {
+   "SLC": {
+    "presence": "HQ",
+    "locations": "Lehi; Park City",
+    "local_team": "Yes"
+   }
+  },
   "business_model": "Fund Manager / PE; Developer",
   "asset_classes": "Multifamily",
   "multifamily_focus": "Primary",
@@ -3011,9 +3323,12 @@
   "hq_city": "Holladay",
   "hq_state": "UT",
   "hq_metro": "SLC",
-  "slc_presence": "HQ",
-  "slc_locations": "",
-  "local_team": "Yes",
+  "metros": {
+   "SLC": {
+    "presence": "HQ",
+    "local_team": "Yes"
+   }
+  },
   "business_model": "Fund Manager / PE",
   "asset_classes": "Multifamily; Senior housing; Hospitality; Industrial; Mixed-use",
   "multifamily_focus": "Secondary",
@@ -3044,9 +3359,12 @@
   "hq_city": "Salt Lake City",
   "hq_state": "UT",
   "hq_metro": "SLC",
-  "slc_presence": "HQ",
-  "slc_locations": "",
-  "local_team": "Yes",
+  "metros": {
+   "SLC": {
+    "presence": "HQ",
+    "local_team": "Yes"
+   }
+  },
   "business_model": "Owner-Operator; Syndicator; Non-traded REIT / DST",
   "asset_classes": "Multifamily",
   "multifamily_focus": "Primary",
@@ -3077,9 +3395,12 @@
   "hq_city": "Salt Lake City",
   "hq_state": "UT",
   "hq_metro": "SLC",
-  "slc_presence": "HQ",
-  "slc_locations": "",
-  "local_team": "Yes",
+  "metros": {
+   "SLC": {
+    "presence": "HQ",
+    "local_team": "Yes"
+   }
+  },
   "business_model": "Owner-Operator; Syndicator",
   "asset_classes": "Multifamily",
   "multifamily_focus": "Primary",
@@ -3110,9 +3431,12 @@
   "hq_city": "Draper",
   "hq_state": "UT",
   "hq_metro": "SLC",
-  "slc_presence": "HQ",
-  "slc_locations": "",
-  "local_team": "Yes",
+  "metros": {
+   "SLC": {
+    "presence": "HQ",
+    "local_team": "Yes"
+   }
+  },
   "business_model": "Fund Manager / PE; Syndicator",
   "asset_classes": "Multifamily",
   "multifamily_focus": "Primary",
@@ -3143,9 +3467,12 @@
   "hq_city": "Draper",
   "hq_state": "UT",
   "hq_metro": "SLC",
-  "slc_presence": "HQ",
-  "slc_locations": "",
-  "local_team": "Yes",
+  "metros": {
+   "SLC": {
+    "presence": "HQ",
+    "local_team": "Yes"
+   }
+  },
   "business_model": "Owner-Operator; Developer; Syndicator",
   "asset_classes": "Multifamily",
   "multifamily_focus": "Primary",
@@ -3176,9 +3503,12 @@
   "hq_city": "Sandy",
   "hq_state": "UT",
   "hq_metro": "SLC",
-  "slc_presence": "HQ",
-  "slc_locations": "",
-  "local_team": "Yes",
+  "metros": {
+   "SLC": {
+    "presence": "HQ",
+    "local_team": "Yes"
+   }
+  },
   "business_model": "Fund Manager / PE; Developer",
   "asset_classes": "Multifamily; Industrial; Data center",
   "multifamily_focus": "Secondary",
@@ -3209,9 +3539,13 @@
   "hq_city": "Salt Lake City",
   "hq_state": "UT",
   "hq_metro": "SLC",
-  "slc_presence": "HQ",
-  "slc_locations": "Salt Lake County",
-  "local_team": "Yes",
+  "metros": {
+   "SLC": {
+    "presence": "HQ",
+    "locations": "Salt Lake County",
+    "local_team": "Yes"
+   }
+  },
   "business_model": "Fund Manager / PE; Owner-Operator",
   "asset_classes": "Multifamily; SFR / BTR",
   "multifamily_focus": "Primary",
@@ -3242,9 +3576,12 @@
   "hq_city": "Provo",
   "hq_state": "UT",
   "hq_metro": "SLC",
-  "slc_presence": "HQ",
-  "slc_locations": "",
-  "local_team": "Yes",
+  "metros": {
+   "SLC": {
+    "presence": "HQ",
+    "local_team": "Yes"
+   }
+  },
   "business_model": "Family Office",
   "asset_classes": "Multifamily; Land / Master-planned; Hospitality",
   "multifamily_focus": "Secondary",
@@ -3275,9 +3612,12 @@
   "hq_city": "Draper",
   "hq_state": "UT",
   "hq_metro": "SLC",
-  "slc_presence": "HQ",
-  "slc_locations": "",
-  "local_team": "Yes",
+  "metros": {
+   "SLC": {
+    "presence": "HQ",
+    "local_team": "Yes"
+   }
+  },
   "business_model": "Developer",
   "asset_classes": "Multifamily",
   "multifamily_focus": "Primary",
@@ -3308,9 +3648,12 @@
   "hq_city": "Draper",
   "hq_state": "UT",
   "hq_metro": "SLC",
-  "slc_presence": "HQ",
-  "slc_locations": "",
-  "local_team": "Yes",
+  "metros": {
+   "SLC": {
+    "presence": "HQ",
+    "local_team": "Yes"
+   }
+  },
   "business_model": "Developer; Property Manager",
   "asset_classes": "Multifamily",
   "multifamily_focus": "Primary",
@@ -3341,9 +3684,12 @@
   "hq_city": "Provo",
   "hq_state": "UT",
   "hq_metro": "SLC",
-  "slc_presence": "HQ",
-  "slc_locations": "",
-  "local_team": "Yes",
+  "metros": {
+   "SLC": {
+    "presence": "HQ",
+    "local_team": "Yes"
+   }
+  },
   "business_model": "Owner-Operator; Property Manager; Developer",
   "asset_classes": "Multifamily; Student housing",
   "multifamily_focus": "Primary",
@@ -3374,9 +3720,12 @@
   "hq_city": "Salt Lake City",
   "hq_state": "UT",
   "hq_metro": "SLC",
-  "slc_presence": "HQ",
-  "slc_locations": "",
-  "local_team": "Yes",
+  "metros": {
+   "SLC": {
+    "presence": "HQ",
+    "local_team": "Yes"
+   }
+  },
   "business_model": "Property Manager",
   "asset_classes": "Multifamily",
   "multifamily_focus": "Primary",
@@ -3406,10 +3755,13 @@
   "parent_company": "",
   "hq_city": "San Diego",
   "hq_state": "CA",
-  "hq_metro": "CA",
-  "slc_presence": "Portfolio only",
-  "slc_locations": "",
-  "local_team": "No",
+  "hq_metro": "CA-other",
+  "metros": {
+   "SLC": {
+    "presence": "Portfolio only",
+    "local_team": "No"
+   }
+  },
   "business_model": "Owner-Operator; Developer",
   "asset_classes": "Multifamily",
   "multifamily_focus": "Primary",
@@ -3440,9 +3792,12 @@
   "hq_city": "Salt Lake City",
   "hq_state": "UT",
   "hq_metro": "SLC",
-  "slc_presence": "HQ",
-  "slc_locations": "",
-  "local_team": "Yes",
+  "metros": {
+   "SLC": {
+    "presence": "HQ",
+    "local_team": "Yes"
+   }
+  },
   "business_model": "Developer",
   "asset_classes": "Multifamily; Mixed-use",
   "multifamily_focus": "Primary",
@@ -3473,9 +3828,12 @@
   "hq_city": "Salt Lake City",
   "hq_state": "UT",
   "hq_metro": "SLC",
-  "slc_presence": "HQ",
-  "slc_locations": "",
-  "local_team": "Yes",
+  "metros": {
+   "SLC": {
+    "presence": "HQ",
+    "local_team": "Yes"
+   }
+  },
   "business_model": "Developer; Owner-Operator",
   "asset_classes": "Multifamily; Mixed-use; Diversified; Industrial; Self-storage",
   "multifamily_focus": "Secondary",
@@ -3506,9 +3864,12 @@
   "hq_city": "Draper",
   "hq_state": "UT",
   "hq_metro": "SLC",
-  "slc_presence": "HQ",
-  "slc_locations": "",
-  "local_team": "Yes",
+  "metros": {
+   "SLC": {
+    "presence": "HQ",
+    "local_team": "Yes"
+   }
+  },
   "business_model": "Developer; Owner-Operator; Property Manager",
   "asset_classes": "Multifamily; For-sale residential",
   "multifamily_focus": "Secondary",
@@ -3539,9 +3900,12 @@
   "hq_city": "Millcreek",
   "hq_state": "UT",
   "hq_metro": "SLC",
-  "slc_presence": "HQ",
-  "slc_locations": "",
-  "local_team": "Yes",
+  "metros": {
+   "SLC": {
+    "presence": "HQ",
+    "local_team": "Yes"
+   }
+  },
   "business_model": "Developer",
   "asset_classes": "Multifamily; Mixed-use",
   "multifamily_focus": "Primary",
@@ -3572,9 +3936,12 @@
   "hq_city": "Salt Lake City",
   "hq_state": "UT",
   "hq_metro": "SLC",
-  "slc_presence": "HQ",
-  "slc_locations": "",
-  "local_team": "Yes",
+  "metros": {
+   "SLC": {
+    "presence": "HQ",
+    "local_team": "Yes"
+   }
+  },
   "business_model": "Developer",
   "asset_classes": "Multifamily",
   "multifamily_focus": "Primary",
@@ -3605,9 +3972,12 @@
   "hq_city": "",
   "hq_state": "UT",
   "hq_metro": "SLC",
-  "slc_presence": "HQ",
-  "slc_locations": "",
-  "local_team": "Yes",
+  "metros": {
+   "SLC": {
+    "presence": "HQ",
+    "local_team": "Yes"
+   }
+  },
   "business_model": "Owner-Operator",
   "asset_classes": "Multifamily; SFR / BTR",
   "multifamily_focus": "Primary",
@@ -3638,9 +4008,13 @@
   "hq_city": "Boca Raton",
   "hq_state": "FL",
   "hq_metro": "FL",
-  "slc_presence": "Office",
-  "slc_locations": "Salt Lake City",
-  "local_team": "Yes",
+  "metros": {
+   "SLC": {
+    "presence": "Office",
+    "locations": "Salt Lake City",
+    "local_team": "Yes"
+   }
+  },
   "business_model": "Developer; Owner-Operator; Fund Manager / PE",
   "asset_classes": "Multifamily",
   "multifamily_focus": "Primary",
@@ -3671,9 +4045,12 @@
   "hq_city": "Miami Beach",
   "hq_state": "FL",
   "hq_metro": "FL",
-  "slc_presence": "Portfolio only",
-  "slc_locations": "",
-  "local_team": "No",
+  "metros": {
+   "SLC": {
+    "presence": "Portfolio only",
+    "local_team": "No"
+   }
+  },
   "business_model": "Fund Manager / PE",
   "asset_classes": "Multifamily; Hospitality; Diversified",
   "multifamily_focus": "Secondary",
@@ -3704,9 +4081,13 @@
   "hq_city": "Phoenix",
   "hq_state": "AZ",
   "hq_metro": "AZ",
-  "slc_presence": "Office",
-  "slc_locations": "Salt Lake City",
-  "local_team": "Yes",
+  "metros": {
+   "SLC": {
+    "presence": "Office",
+    "locations": "Salt Lake City",
+    "local_team": "Yes"
+   }
+  },
   "business_model": "Developer; Owner-Operator; Property Manager",
   "asset_classes": "Multifamily",
   "multifamily_focus": "Primary",
@@ -3737,9 +4118,12 @@
   "hq_city": "Salt Lake City",
   "hq_state": "UT",
   "hq_metro": "SLC",
-  "slc_presence": "HQ",
-  "slc_locations": "",
-  "local_team": "Yes",
+  "metros": {
+   "SLC": {
+    "presence": "HQ",
+    "local_team": "Yes"
+   }
+  },
   "business_model": "Owner-Operator; Developer; Property Manager",
   "asset_classes": "Multifamily; Diversified",
   "multifamily_focus": "Primary",
@@ -3770,9 +4154,12 @@
   "hq_city": "Midvale",
   "hq_state": "UT",
   "hq_metro": "SLC",
-  "slc_presence": "HQ",
-  "slc_locations": "",
-  "local_team": "Yes",
+  "metros": {
+   "SLC": {
+    "presence": "HQ",
+    "local_team": "Yes"
+   }
+  },
   "business_model": "Developer",
   "asset_classes": "Multifamily",
   "multifamily_focus": "Primary",
@@ -3803,9 +4190,12 @@
   "hq_city": "Salt Lake City",
   "hq_state": "UT",
   "hq_metro": "SLC",
-  "slc_presence": "HQ",
-  "slc_locations": "",
-  "local_team": "Yes",
+  "metros": {
+   "SLC": {
+    "presence": "HQ",
+    "local_team": "Yes"
+   }
+  },
   "business_model": "Lender / Debt Fund",
   "asset_classes": "Multifamily; Retail",
   "multifamily_focus": "Secondary",
@@ -3835,10 +4225,14 @@
   "parent_company": "",
   "hq_city": "Dallas",
   "hq_state": "TX",
-  "hq_metro": "TX",
-  "slc_presence": "Office",
-  "slc_locations": "Salt Lake City (222 S Main)",
-  "local_team": "Yes",
+  "hq_metro": "TX-other",
+  "metros": {
+   "SLC": {
+    "presence": "Office",
+    "locations": "Salt Lake City (222 S Main)",
+    "local_team": "Yes"
+   }
+  },
   "business_model": "Developer; Property Manager; Fund Manager / PE",
   "asset_classes": "Multifamily; Office; Industrial; Mixed-use",
   "multifamily_focus": "Secondary",
@@ -3868,10 +4262,13 @@
   "parent_company": "",
   "hq_city": "Beverly Hills",
   "hq_state": "CA",
-  "hq_metro": "CA",
-  "slc_presence": "Portfolio only",
-  "slc_locations": "",
-  "local_team": "No",
+  "hq_metro": "CA-other",
+  "metros": {
+   "SLC": {
+    "presence": "Portfolio only",
+    "local_team": "No"
+   }
+  },
   "business_model": "Owner-Operator; Fund Manager / PE",
   "asset_classes": "Multifamily; Diversified",
   "multifamily_focus": "Secondary",
@@ -3901,10 +4298,13 @@
   "parent_company": "",
   "hq_city": "Sacramento",
   "hq_state": "CA",
-  "hq_metro": "CA",
-  "slc_presence": "Portfolio only",
-  "slc_locations": "",
-  "local_team": "No",
+  "hq_metro": "CA-other",
+  "metros": {
+   "SLC": {
+    "presence": "Portfolio only",
+    "local_team": "No"
+   }
+  },
   "business_model": "Owner-Operator",
   "asset_classes": "Multifamily",
   "multifamily_focus": "Primary",
@@ -3935,9 +4335,12 @@
   "hq_city": "Salt Lake City",
   "hq_state": "UT",
   "hq_metro": "SLC",
-  "slc_presence": "HQ",
-  "slc_locations": "",
-  "local_team": "Yes",
+  "metros": {
+   "SLC": {
+    "presence": "HQ",
+    "local_team": "Yes"
+   }
+  },
   "business_model": "Owner-Operator; Developer",
   "asset_classes": "Multifamily; SFR / BTR; Diversified",
   "multifamily_focus": "Secondary",
@@ -3968,9 +4371,13 @@
   "hq_city": "Cottonwood Heights",
   "hq_state": "UT",
   "hq_metro": "SLC",
-  "slc_presence": "HQ",
-  "slc_locations": "Cottonwood Heights (per job posting snippet)",
-  "local_team": "Yes",
+  "metros": {
+   "SLC": {
+    "presence": "HQ",
+    "locations": "Cottonwood Heights (per job posting snippet)",
+    "local_team": "Yes"
+   }
+  },
   "business_model": "Fund Manager / PE; Owner-Operator; Developer",
   "asset_classes": "Affordable housing; Multifamily",
   "multifamily_focus": "Primary",
@@ -4001,9 +4408,12 @@
   "hq_city": "Salt Lake City",
   "hq_state": "UT",
   "hq_metro": "SLC",
-  "slc_presence": "HQ",
-  "slc_locations": "",
-  "local_team": "Yes",
+  "metros": {
+   "SLC": {
+    "presence": "HQ",
+    "local_team": "Yes"
+   }
+  },
   "business_model": "Developer",
   "asset_classes": "Multifamily",
   "multifamily_focus": "Primary",
@@ -4034,9 +4444,13 @@
   "hq_city": "Lehi",
   "hq_state": "UT",
   "hq_metro": "SLC",
-  "slc_presence": "HQ",
-  "slc_locations": "Lehi",
-  "local_team": "Yes",
+  "metros": {
+   "SLC": {
+    "presence": "HQ",
+    "locations": "Lehi",
+    "local_team": "Yes"
+   }
+  },
   "business_model": "Fund Manager / PE; Developer",
   "asset_classes": "Mixed-use; Multifamily",
   "multifamily_focus": "Secondary",
@@ -4067,9 +4481,13 @@
   "hq_city": "Centerville",
   "hq_state": "UT",
   "hq_metro": "SLC",
-  "slc_presence": "HQ",
-  "slc_locations": "Centerville",
-  "local_team": "Yes",
+  "metros": {
+   "SLC": {
+    "presence": "HQ",
+    "locations": "Centerville",
+    "local_team": "Yes"
+   }
+  },
   "business_model": "Developer",
   "asset_classes": "Multifamily",
   "multifamily_focus": "Primary",
@@ -4100,9 +4518,12 @@
   "hq_city": "Seattle",
   "hq_state": "WA",
   "hq_metro": "WA",
-  "slc_presence": "Portfolio only",
-  "slc_locations": "",
-  "local_team": "No",
+  "metros": {
+   "SLC": {
+    "presence": "Portfolio only",
+    "local_team": "No"
+   }
+  },
   "business_model": "Developer",
   "asset_classes": "Multifamily",
   "multifamily_focus": "Primary",
@@ -4133,9 +4554,13 @@
   "hq_city": "Draper",
   "hq_state": "UT",
   "hq_metro": "SLC",
-  "slc_presence": "HQ",
-  "slc_locations": "Draper",
-  "local_team": "Yes",
+  "metros": {
+   "SLC": {
+    "presence": "HQ",
+    "locations": "Draper",
+    "local_team": "Yes"
+   }
+  },
   "business_model": "Homebuilder; Developer",
   "asset_classes": "For-sale residential; Multifamily",
   "multifamily_focus": "Minor",
@@ -4166,9 +4591,13 @@
   "hq_city": "",
   "hq_state": "UT",
   "hq_metro": "SLC",
-  "slc_presence": "HQ",
-  "slc_locations": "Vineyard (Utah City)",
-  "local_team": "Yes",
+  "metros": {
+   "SLC": {
+    "presence": "HQ",
+    "locations": "Vineyard (Utah City)",
+    "local_team": "Yes"
+   }
+  },
   "business_model": "Developer; Owner-Operator",
   "asset_classes": "Mixed-use; Multifamily",
   "multifamily_focus": "Secondary",
@@ -4199,9 +4628,13 @@
   "hq_city": "Chevy Chase",
   "hq_state": "MD",
   "hq_metro": "MD",
-  "slc_presence": "Portfolio only",
-  "slc_locations": "West Valley City",
-  "local_team": "No",
+  "metros": {
+   "SLC": {
+    "presence": "Portfolio only",
+    "locations": "West Valley City",
+    "local_team": "No"
+   }
+  },
   "business_model": "Fund Manager / PE",
   "asset_classes": "Multifamily; Diversified",
   "multifamily_focus": "Primary",
@@ -4231,10 +4664,13 @@
   "parent_company": "",
   "hq_city": "Santa Barbara",
   "hq_state": "CA",
-  "hq_metro": "CA",
-  "slc_presence": "Portfolio only",
-  "slc_locations": "",
-  "local_team": "No",
+  "hq_metro": "CA-other",
+  "metros": {
+   "SLC": {
+    "presence": "Portfolio only",
+    "local_team": "No"
+   }
+  },
   "business_model": "Owner-Operator",
   "asset_classes": "Multifamily",
   "multifamily_focus": "Primary",
@@ -4265,9 +4701,13 @@
   "hq_city": "Pleasant Grove",
   "hq_state": "UT",
   "hq_metro": "SLC",
-  "slc_presence": "HQ",
-  "slc_locations": "Pleasant Grove; Draper",
-  "local_team": "Yes",
+  "metros": {
+   "SLC": {
+    "presence": "HQ",
+    "locations": "Pleasant Grove; Draper",
+    "local_team": "Yes"
+   }
+  },
   "business_model": "Owner-Operator; Developer",
   "asset_classes": "Multifamily",
   "multifamily_focus": "Primary",
@@ -4298,9 +4738,13 @@
   "hq_city": "Farmington",
   "hq_state": "UT",
   "hq_metro": "SLC",
-  "slc_presence": "HQ",
-  "slc_locations": "Farmington",
-  "local_team": "Yes",
+  "metros": {
+   "SLC": {
+    "presence": "HQ",
+    "locations": "Farmington",
+    "local_team": "Yes"
+   }
+  },
   "business_model": "Fund Manager / PE; Developer",
   "asset_classes": "Multifamily; Student housing; Industrial",
   "multifamily_focus": "Secondary",
@@ -4331,9 +4775,12 @@
   "hq_city": "Orem",
   "hq_state": "UT",
   "hq_metro": "SLC",
-  "slc_presence": "HQ",
-  "slc_locations": "",
-  "local_team": "Yes",
+  "metros": {
+   "SLC": {
+    "presence": "HQ",
+    "local_team": "Yes"
+   }
+  },
   "business_model": "Syndicator",
   "asset_classes": "Multifamily",
   "multifamily_focus": "Primary",
@@ -4364,9 +4811,12 @@
   "hq_city": "Orem",
   "hq_state": "UT",
   "hq_metro": "SLC",
-  "slc_presence": "HQ",
-  "slc_locations": "",
-  "local_team": "Yes",
+  "metros": {
+   "SLC": {
+    "presence": "HQ",
+    "local_team": "Yes"
+   }
+  },
   "business_model": "Developer; Owner-Operator",
   "asset_classes": "Multifamily",
   "multifamily_focus": "Primary",
@@ -4397,9 +4847,12 @@
   "hq_city": "Layton",
   "hq_state": "UT",
   "hq_metro": "SLC",
-  "slc_presence": "HQ",
-  "slc_locations": "",
-  "local_team": "Yes",
+  "metros": {
+   "SLC": {
+    "presence": "HQ",
+    "local_team": "Yes"
+   }
+  },
   "business_model": "Developer",
   "asset_classes": "Mixed-use; Multifamily",
   "multifamily_focus": "Secondary",
@@ -4430,9 +4883,12 @@
   "hq_city": "Salt Lake City",
   "hq_state": "UT",
   "hq_metro": "SLC",
-  "slc_presence": "HQ",
-  "slc_locations": "",
-  "local_team": "Yes",
+  "metros": {
+   "SLC": {
+    "presence": "HQ",
+    "local_team": "Yes"
+   }
+  },
   "business_model": "Developer; Owner-Operator",
   "asset_classes": "Multifamily; Affordable housing",
   "multifamily_focus": "Primary",
@@ -4463,9 +4919,12 @@
   "hq_city": "Forest Hills",
   "hq_state": "NY",
   "hq_metro": "NY",
-  "slc_presence": "Portfolio only",
-  "slc_locations": "",
-  "local_team": "No",
+  "metros": {
+   "SLC": {
+    "presence": "Portfolio only",
+    "local_team": "No"
+   }
+  },
   "business_model": "Owner-Operator; Developer",
   "asset_classes": "Multifamily",
   "multifamily_focus": "Primary",
@@ -4496,9 +4955,12 @@
   "hq_city": "Idaho Falls",
   "hq_state": "ID",
   "hq_metro": "ID",
-  "slc_presence": "Portfolio only",
-  "slc_locations": "",
-  "local_team": "No",
+  "metros": {
+   "SLC": {
+    "presence": "Portfolio only",
+    "local_team": "No"
+   }
+  },
   "business_model": "Developer; Fund Manager / PE",
   "asset_classes": "Mixed-use; Multifamily",
   "multifamily_focus": "Secondary",
@@ -4529,9 +4991,12 @@
   "hq_city": "Salt Lake City",
   "hq_state": "UT",
   "hq_metro": "SLC",
-  "slc_presence": "HQ",
-  "slc_locations": "",
-  "local_team": "Yes",
+  "metros": {
+   "SLC": {
+    "presence": "HQ",
+    "local_team": "Yes"
+   }
+  },
   "business_model": "Public / Nonprofit; Owner-Operator; Developer",
   "asset_classes": "Affordable housing; Multifamily",
   "multifamily_focus": "Secondary",
@@ -4561,10 +5026,13 @@
   "parent_company": "",
   "hq_city": "Santa Monica",
   "hq_state": "CA",
-  "hq_metro": "CA",
-  "slc_presence": "Portfolio only",
-  "slc_locations": "",
-  "local_team": "No",
+  "hq_metro": "CA-other",
+  "metros": {
+   "SLC": {
+    "presence": "Portfolio only",
+    "local_team": "No"
+   }
+  },
   "business_model": "Owner-Operator; Developer",
   "asset_classes": "Affordable housing; Multifamily",
   "multifamily_focus": "Primary",
@@ -4594,10 +5062,13 @@
   "parent_company": "",
   "hq_city": "Austin",
   "hq_state": "TX",
-  "hq_metro": "TX",
-  "slc_presence": "Portfolio only",
-  "slc_locations": "",
-  "local_team": "No",
+  "hq_metro": "AUS",
+  "metros": {
+   "SLC": {
+    "presence": "Portfolio only",
+    "local_team": "No"
+   }
+  },
   "business_model": "Developer",
   "asset_classes": "Multifamily; Mixed-use; Hospitality",
   "multifamily_focus": "Secondary",
@@ -4628,9 +5099,13 @@
   "hq_city": "Lehi",
   "hq_state": "UT",
   "hq_metro": "SLC",
-  "slc_presence": "HQ",
-  "slc_locations": "Lehi",
-  "local_team": "Yes",
+  "metros": {
+   "SLC": {
+    "presence": "HQ",
+    "locations": "Lehi",
+    "local_team": "Yes"
+   }
+  },
   "business_model": "Fund Manager / PE; Developer",
   "asset_classes": "Multifamily; Mixed-use",
   "multifamily_focus": "Primary",
@@ -4661,9 +5136,13 @@
   "hq_city": "Lehi",
   "hq_state": "UT",
   "hq_metro": "SLC",
-  "slc_presence": "HQ",
-  "slc_locations": "Lehi",
-  "local_team": "Yes",
+  "metros": {
+   "SLC": {
+    "presence": "HQ",
+    "locations": "Lehi",
+    "local_team": "Yes"
+   }
+  },
   "business_model": "Syndicator; Owner-Operator",
   "asset_classes": "Multifamily; Manufactured housing",
   "multifamily_focus": "Secondary",
@@ -4694,9 +5173,13 @@
   "hq_city": "Salt Lake City",
   "hq_state": "UT",
   "hq_metro": "SLC",
-  "slc_presence": "HQ",
-  "slc_locations": "Salt Lake City (1000 S Main St)",
-  "local_team": "Yes",
+  "metros": {
+   "SLC": {
+    "presence": "HQ",
+    "locations": "Salt Lake City (1000 S Main St)",
+    "local_team": "Yes"
+   }
+  },
   "business_model": "Owner-Operator; Developer",
   "asset_classes": "Mixed-use; Multifamily; Hospitality; Industrial; Retail",
   "multifamily_focus": "Secondary",
@@ -4727,9 +5210,12 @@
   "hq_city": "Purchase",
   "hq_state": "NY",
   "hq_metro": "NY",
-  "slc_presence": "Portfolio only",
-  "slc_locations": "",
-  "local_team": "No",
+  "metros": {
+   "SLC": {
+    "presence": "Portfolio only",
+    "local_team": "No"
+   }
+  },
   "business_model": "Owner-Operator",
   "asset_classes": "Multifamily",
   "multifamily_focus": "Primary",
@@ -4760,9 +5246,12 @@
   "hq_city": "Salt Lake City",
   "hq_state": "UT",
   "hq_metro": "SLC",
-  "slc_presence": "HQ",
-  "slc_locations": "",
-  "local_team": "Yes",
+  "metros": {
+   "SLC": {
+    "presence": "HQ",
+    "local_team": "Yes"
+   }
+  },
   "business_model": "Public REIT; Owner-Operator",
   "asset_classes": "Self-storage",
   "multifamily_focus": "None",
@@ -4793,9 +5282,12 @@
   "hq_city": "Salt Lake City",
   "hq_state": "UT",
   "hq_metro": "SLC",
-  "slc_presence": "HQ",
-  "slc_locations": "",
-  "local_team": "Yes",
+  "metros": {
+   "SLC": {
+    "presence": "HQ",
+    "local_team": "Yes"
+   }
+  },
   "business_model": "Developer; Owner-Operator",
   "asset_classes": "Medical office; Office",
   "multifamily_focus": "None",
@@ -4826,9 +5318,12 @@
   "hq_city": "Salt Lake City",
   "hq_state": "UT",
   "hq_metro": "SLC",
-  "slc_presence": "HQ",
-  "slc_locations": "",
-  "local_team": "Yes",
+  "metros": {
+   "SLC": {
+    "presence": "HQ",
+    "local_team": "Yes"
+   }
+  },
   "business_model": "Owner-Operator; Developer",
   "asset_classes": "Multifamily",
   "multifamily_focus": "Primary",
@@ -4859,9 +5354,12 @@
   "hq_city": "Lehi",
   "hq_state": "UT",
   "hq_metro": "SLC",
-  "slc_presence": "HQ",
-  "slc_locations": "",
-  "local_team": "Yes",
+  "metros": {
+   "SLC": {
+    "presence": "HQ",
+    "local_team": "Yes"
+   }
+  },
   "business_model": "Developer; Fund Manager / PE",
   "asset_classes": "Hospitality; Mixed-use",
   "multifamily_focus": "None",
@@ -4892,9 +5390,12 @@
   "hq_city": "",
   "hq_state": "UT",
   "hq_metro": "SLC",
-  "slc_presence": "HQ",
-  "slc_locations": "",
-  "local_team": "Yes",
+  "metros": {
+   "SLC": {
+    "presence": "HQ",
+    "local_team": "Yes"
+   }
+  },
   "business_model": "Owner-Operator",
   "asset_classes": "Multifamily",
   "multifamily_focus": "Primary",
@@ -4925,9 +5426,12 @@
   "hq_city": "",
   "hq_state": "UT",
   "hq_metro": "SLC",
-  "slc_presence": "HQ",
-  "slc_locations": "",
-  "local_team": "Yes",
+  "metros": {
+   "SLC": {
+    "presence": "HQ",
+    "local_team": "Yes"
+   }
+  },
   "business_model": "Owner-Operator",
   "asset_classes": "Multifamily",
   "multifamily_focus": "Primary",
@@ -4958,9 +5462,12 @@
   "hq_city": "",
   "hq_state": "UT",
   "hq_metro": "SLC",
-  "slc_presence": "HQ",
-  "slc_locations": "",
-  "local_team": "Yes",
+  "metros": {
+   "SLC": {
+    "presence": "HQ",
+    "local_team": "Yes"
+   }
+  },
   "business_model": "Developer",
   "asset_classes": "Land / Master-planned; Hospitality",
   "multifamily_focus": "None",
@@ -4991,9 +5498,12 @@
   "hq_city": "",
   "hq_state": "UT",
   "hq_metro": "SLC",
-  "slc_presence": "HQ",
-  "slc_locations": "",
-  "local_team": "Yes",
+  "metros": {
+   "SLC": {
+    "presence": "HQ",
+    "local_team": "Yes"
+   }
+  },
   "business_model": "Owner-Operator; Syndicator",
   "asset_classes": "Multifamily",
   "multifamily_focus": "Primary",
@@ -5024,9 +5534,12 @@
   "hq_city": "Salt Lake City",
   "hq_state": "UT",
   "hq_metro": "SLC",
-  "slc_presence": "HQ",
-  "slc_locations": "",
-  "local_team": "Yes",
+  "metros": {
+   "SLC": {
+    "presence": "HQ",
+    "local_team": "Yes"
+   }
+  },
   "business_model": "Owner-Operator",
   "asset_classes": "Multifamily",
   "multifamily_focus": "Primary",
@@ -5057,9 +5570,12 @@
   "hq_city": "Salt Lake City",
   "hq_state": "UT",
   "hq_metro": "SLC",
-  "slc_presence": "HQ",
-  "slc_locations": "",
-  "local_team": "Yes",
+  "metros": {
+   "SLC": {
+    "presence": "HQ",
+    "local_team": "Yes"
+   }
+  },
   "business_model": "Owner-Operator",
   "asset_classes": "Multifamily",
   "multifamily_focus": "Primary",
@@ -5090,9 +5606,12 @@
   "hq_city": "Salt Lake City",
   "hq_state": "UT",
   "hq_metro": "SLC",
-  "slc_presence": "HQ",
-  "slc_locations": "",
-  "local_team": "Yes",
+  "metros": {
+   "SLC": {
+    "presence": "HQ",
+    "local_team": "Yes"
+   }
+  },
   "business_model": "Owner-Operator",
   "asset_classes": "Multifamily; Hospitality",
   "multifamily_focus": "Primary",
@@ -5123,9 +5642,12 @@
   "hq_city": "Salt Lake City",
   "hq_state": "UT",
   "hq_metro": "SLC",
-  "slc_presence": "HQ",
-  "slc_locations": "",
-  "local_team": "Yes",
+  "metros": {
+   "SLC": {
+    "presence": "HQ",
+    "local_team": "Yes"
+   }
+  },
   "business_model": "Fund Manager / PE",
   "asset_classes": "Manufactured housing",
   "multifamily_focus": "None",
@@ -5156,9 +5678,12 @@
   "hq_city": "Sandy",
   "hq_state": "UT",
   "hq_metro": "SLC",
-  "slc_presence": "HQ",
-  "slc_locations": "",
-  "local_team": "Yes",
+  "metros": {
+   "SLC": {
+    "presence": "HQ",
+    "local_team": "Yes"
+   }
+  },
   "business_model": "Owner-Operator",
   "asset_classes": "SFR / BTR",
   "multifamily_focus": "None",
@@ -5189,9 +5714,12 @@
   "hq_city": "Salt Lake City",
   "hq_state": "UT",
   "hq_metro": "SLC",
-  "slc_presence": "HQ",
-  "slc_locations": "",
-  "local_team": "Yes",
+  "metros": {
+   "SLC": {
+    "presence": "HQ",
+    "local_team": "Yes"
+   }
+  },
   "business_model": "Developer; Owner-Operator",
   "asset_classes": "Industrial",
   "multifamily_focus": "None",
@@ -5222,9 +5750,12 @@
   "hq_city": "",
   "hq_state": "UT",
   "hq_metro": "SLC",
-  "slc_presence": "HQ",
-  "slc_locations": "",
-  "local_team": "Yes",
+  "metros": {
+   "SLC": {
+    "presence": "HQ",
+    "local_team": "Yes"
+   }
+  },
   "business_model": "Developer; Owner-Operator",
   "asset_classes": "Data center",
   "multifamily_focus": "None",
@@ -5255,9 +5786,12 @@
   "hq_city": "Salt Lake City",
   "hq_state": "UT",
   "hq_metro": "SLC",
-  "slc_presence": "HQ",
-  "slc_locations": "",
-  "local_team": "Yes",
+  "metros": {
+   "SLC": {
+    "presence": "HQ",
+    "local_team": "Yes"
+   }
+  },
   "business_model": "Developer",
   "asset_classes": "Mixed-use; Retail",
   "multifamily_focus": "None",
@@ -5287,10 +5821,13 @@
   "parent_company": "",
   "hq_city": "San Diego",
   "hq_state": "CA",
-  "hq_metro": "CA",
-  "slc_presence": "Portfolio only",
-  "slc_locations": "",
-  "local_team": "No",
+  "hq_metro": "CA-other",
+  "metros": {
+   "SLC": {
+    "presence": "Portfolio only",
+    "local_team": "No"
+   }
+  },
   "business_model": "Owner-Operator; Fund Manager / PE",
   "asset_classes": "Retail",
   "multifamily_focus": "None",
@@ -5321,9 +5858,12 @@
   "hq_city": "New York",
   "hq_state": "NY",
   "hq_metro": "NY",
-  "slc_presence": "Portfolio only",
-  "slc_locations": "",
-  "local_team": "No",
+  "metros": {
+   "SLC": {
+    "presence": "Portfolio only",
+    "local_team": "No"
+   }
+  },
   "business_model": "Fund Manager / PE",
   "asset_classes": "Industrial",
   "multifamily_focus": "None",
@@ -5354,9 +5894,12 @@
   "hq_city": "Atlanta",
   "hq_state": "GA",
   "hq_metro": "GA",
-  "slc_presence": "Portfolio only",
-  "slc_locations": "",
-  "local_team": "No",
+  "metros": {
+   "SLC": {
+    "presence": "Portfolio only",
+    "local_team": "No"
+   }
+  },
   "business_model": "Developer",
   "asset_classes": "Industrial",
   "multifamily_focus": "None",
@@ -5387,9 +5930,12 @@
   "hq_city": "Phoenix",
   "hq_state": "AZ",
   "hq_metro": "AZ",
-  "slc_presence": "Portfolio only",
-  "slc_locations": "",
-  "local_team": "No",
+  "metros": {
+   "SLC": {
+    "presence": "Portfolio only",
+    "local_team": "No"
+   }
+  },
   "business_model": "Developer; Owner-Operator",
   "asset_classes": "Industrial",
   "multifamily_focus": "None",
@@ -5420,9 +5966,12 @@
   "hq_city": "Chicago",
   "hq_state": "IL",
   "hq_metro": "IL",
-  "slc_presence": "Portfolio only",
-  "slc_locations": "",
-  "local_team": "No",
+  "metros": {
+   "SLC": {
+    "presence": "Portfolio only",
+    "local_team": "No"
+   }
+  },
   "business_model": "Fund Manager / PE",
   "asset_classes": "Industrial; Multifamily",
   "multifamily_focus": "Secondary",
@@ -5453,9 +6002,12 @@
   "hq_city": "Charlotte",
   "hq_state": "NC",
   "hq_metro": "NC",
-  "slc_presence": "Portfolio only",
-  "slc_locations": "",
-  "local_team": "No",
+  "metros": {
+   "SLC": {
+    "presence": "Portfolio only",
+    "local_team": "No"
+   }
+  },
   "business_model": "Fund Manager / PE",
   "asset_classes": "Retail",
   "multifamily_focus": "None",
@@ -5486,9 +6038,12 @@
   "hq_city": "",
   "hq_state": "",
   "hq_metro": "",
-  "slc_presence": "Portfolio only",
-  "slc_locations": "",
-  "local_team": "No",
+  "metros": {
+   "SLC": {
+    "presence": "Portfolio only",
+    "local_team": "No"
+   }
+  },
   "business_model": "Owner-Operator",
   "asset_classes": "Office",
   "multifamily_focus": "None",
@@ -5519,9 +6074,12 @@
   "hq_city": "St. Louis",
   "hq_state": "MO",
   "hq_metro": "MO",
-  "slc_presence": "Portfolio only",
-  "slc_locations": "",
-  "local_team": "No",
+  "metros": {
+   "SLC": {
+    "presence": "Portfolio only",
+    "local_team": "No"
+   }
+  },
   "business_model": "Developer",
   "asset_classes": "Student housing",
   "multifamily_focus": "None",
@@ -5552,9 +6110,12 @@
   "hq_city": "",
   "hq_state": "",
   "hq_metro": "",
-  "slc_presence": "Portfolio only",
-  "slc_locations": "",
-  "local_team": "No",
+  "metros": {
+   "SLC": {
+    "presence": "Portfolio only",
+    "local_team": "No"
+   }
+  },
   "business_model": "Developer",
   "asset_classes": "Industrial",
   "multifamily_focus": "None",
@@ -5585,9 +6146,12 @@
   "hq_city": "Newark",
   "hq_state": "NJ",
   "hq_metro": "NJ",
-  "slc_presence": "Portfolio only",
-  "slc_locations": "",
-  "local_team": "No",
+  "metros": {
+   "SLC": {
+    "presence": "Portfolio only",
+    "local_team": "No"
+   }
+  },
   "business_model": "Institutional Investor; Fund Manager / PE; Lender / Debt Fund",
   "asset_classes": "Industrial; Multifamily",
   "multifamily_focus": "Secondary",
@@ -5618,9 +6182,12 @@
   "hq_city": "",
   "hq_state": "",
   "hq_metro": "",
-  "slc_presence": "Portfolio only",
-  "slc_locations": "",
-  "local_team": "No",
+  "metros": {
+   "SLC": {
+    "presence": "Portfolio only",
+    "local_team": "No"
+   }
+  },
   "business_model": "Owner-Operator",
   "asset_classes": "Retail",
   "multifamily_focus": "None",
@@ -5650,10 +6217,13 @@
   "parent_company": "",
   "hq_city": "San Diego",
   "hq_state": "CA",
-  "hq_metro": "CA",
-  "slc_presence": "Portfolio only",
-  "slc_locations": "",
-  "local_team": "No",
+  "hq_metro": "CA-other",
+  "metros": {
+   "SLC": {
+    "presence": "Portfolio only",
+    "local_team": "No"
+   }
+  },
   "business_model": "Owner-Operator",
   "asset_classes": "Industrial",
   "multifamily_focus": "None",
@@ -5684,9 +6254,12 @@
   "hq_city": "",
   "hq_state": "AZ",
   "hq_metro": "AZ",
-  "slc_presence": "Portfolio only",
-  "slc_locations": "",
-  "local_team": "No",
+  "metros": {
+   "SLC": {
+    "presence": "Portfolio only",
+    "local_team": "No"
+   }
+  },
   "business_model": "Owner-Operator",
   "asset_classes": "Industrial",
   "multifamily_focus": "None",
@@ -5717,9 +6290,12 @@
   "hq_city": "Boston",
   "hq_state": "MA",
   "hq_metro": "MA",
-  "slc_presence": "Portfolio only",
-  "slc_locations": "",
-  "local_team": "No",
+  "metros": {
+   "SLC": {
+    "presence": "Portfolio only",
+    "local_team": "No"
+   }
+  },
   "business_model": "Fund Manager / PE",
   "asset_classes": "Industrial",
   "multifamily_focus": "None",
@@ -5749,10 +6325,13 @@
   "parent_company": "",
   "hq_city": "",
   "hq_state": "CA",
-  "hq_metro": "CA",
-  "slc_presence": "Portfolio only",
-  "slc_locations": "",
-  "local_team": "No",
+  "hq_metro": "CA-other",
+  "metros": {
+   "SLC": {
+    "presence": "Portfolio only",
+    "local_team": "No"
+   }
+  },
   "business_model": "Owner-Operator",
   "asset_classes": "Industrial",
   "multifamily_focus": "None",
@@ -5783,9 +6362,12 @@
   "hq_city": "",
   "hq_state": "",
   "hq_metro": "",
-  "slc_presence": "Portfolio only",
-  "slc_locations": "",
-  "local_team": "No",
+  "metros": {
+   "SLC": {
+    "presence": "Portfolio only",
+    "local_team": "No"
+   }
+  },
   "business_model": "Developer; Owner-Operator",
   "asset_classes": "Industrial",
   "multifamily_focus": "None",
@@ -5816,9 +6398,12 @@
   "hq_city": "Minneapolis",
   "hq_state": "MN",
   "hq_metro": "MN",
-  "slc_presence": "Portfolio only",
-  "slc_locations": "",
-  "local_team": "No",
+  "metros": {
+   "SLC": {
+    "presence": "Portfolio only",
+    "local_team": "No"
+   }
+  },
   "business_model": "Developer; Owner-Operator",
   "asset_classes": "Industrial",
   "multifamily_focus": "None",
@@ -5848,10 +6433,13 @@
   "parent_company": "",
   "hq_city": "Los Angeles",
   "hq_state": "CA",
-  "hq_metro": "CA",
-  "slc_presence": "Portfolio only",
-  "slc_locations": "",
-  "local_team": "No",
+  "hq_metro": "CA-other",
+  "metros": {
+   "SLC": {
+    "presence": "Portfolio only",
+    "local_team": "No"
+   }
+  },
   "business_model": "Fund Manager / PE",
   "asset_classes": "Industrial",
   "multifamily_focus": "None",
@@ -5882,9 +6470,12 @@
   "hq_city": "Baltimore",
   "hq_state": "MD",
   "hq_metro": "MD",
-  "slc_presence": "Portfolio only",
-  "slc_locations": "",
-  "local_team": "No",
+  "metros": {
+   "SLC": {
+    "presence": "Portfolio only",
+    "local_team": "No"
+   }
+  },
   "business_model": "Fund Manager / PE",
   "asset_classes": "Retail",
   "multifamily_focus": "None",
@@ -5914,10 +6505,13 @@
   "parent_company": "",
   "hq_city": "",
   "hq_state": "CA",
-  "hq_metro": "CA",
-  "slc_presence": "Portfolio only",
-  "slc_locations": "",
-  "local_team": "No",
+  "hq_metro": "CA-other",
+  "metros": {
+   "SLC": {
+    "presence": "Portfolio only",
+    "local_team": "No"
+   }
+  },
   "business_model": "Owner-Operator",
   "asset_classes": "Medical office",
   "multifamily_focus": "None",
@@ -5948,9 +6542,12 @@
   "hq_city": "Minot",
   "hq_state": "ND",
   "hq_metro": "ND",
-  "slc_presence": "Portfolio only",
-  "slc_locations": "",
-  "local_team": "No",
+  "metros": {
+   "SLC": {
+    "presence": "Portfolio only",
+    "local_team": "No"
+   }
+  },
   "business_model": "Public REIT",
   "asset_classes": "Multifamily",
   "multifamily_focus": "Primary",
@@ -5981,9 +6578,12 @@
   "hq_city": "New York",
   "hq_state": "NY",
   "hq_metro": "NY",
-  "slc_presence": "Portfolio only",
-  "slc_locations": "",
-  "local_team": "No",
+  "metros": {
+   "SLC": {
+    "presence": "Portfolio only",
+    "local_team": "No"
+   }
+  },
   "business_model": "Developer",
   "asset_classes": "Hospitality; Mixed-use",
   "multifamily_focus": "None",
@@ -6013,10 +6613,13 @@
   "parent_company": "",
   "hq_city": "Los Angeles",
   "hq_state": "CA",
-  "hq_metro": "CA",
-  "slc_presence": "Portfolio only",
-  "slc_locations": "",
-  "local_team": "No",
+  "hq_metro": "CA-other",
+  "metros": {
+   "SLC": {
+    "presence": "Portfolio only",
+    "local_team": "No"
+   }
+  },
   "business_model": "Fund Manager / PE",
   "asset_classes": "Data center; Diversified",
   "multifamily_focus": "None",
@@ -6047,9 +6650,12 @@
   "hq_city": "Denver",
   "hq_state": "CO",
   "hq_metro": "CO",
-  "slc_presence": "Portfolio only",
-  "slc_locations": "",
-  "local_team": "No",
+  "metros": {
+   "SLC": {
+    "presence": "Portfolio only",
+    "local_team": "No"
+   }
+  },
   "business_model": "Fund Manager / PE",
   "asset_classes": "Industrial",
   "multifamily_focus": "None",
@@ -6080,9 +6686,12 @@
   "hq_city": "Philadelphia",
   "hq_state": "PA",
   "hq_metro": "PA",
-  "slc_presence": "Portfolio only",
-  "slc_locations": "",
-  "local_team": "No",
+  "metros": {
+   "SLC": {
+    "presence": "Portfolio only",
+    "local_team": "No"
+   }
+  },
   "business_model": "Owner-Operator",
   "asset_classes": "Office",
   "multifamily_focus": "None",
@@ -6113,9 +6722,12 @@
   "hq_city": "Boise",
   "hq_state": "ID",
   "hq_metro": "ID",
-  "slc_presence": "Portfolio only",
-  "slc_locations": "",
-  "local_team": "No",
+  "metros": {
+   "SLC": {
+    "presence": "Portfolio only",
+    "local_team": "No"
+   }
+  },
   "business_model": "Fund Manager / PE; Developer",
   "asset_classes": "Office; Land / Master-planned",
   "multifamily_focus": "None",
@@ -6146,9 +6758,12 @@
   "hq_city": "Bellevue",
   "hq_state": "WA",
   "hq_metro": "WA",
-  "slc_presence": "Portfolio only",
-  "slc_locations": "",
-  "local_team": "No",
+  "metros": {
+   "SLC": {
+    "presence": "Portfolio only",
+    "local_team": "No"
+   }
+  },
   "business_model": "Owner-Operator",
   "asset_classes": "Office",
   "multifamily_focus": "None",
@@ -6179,9 +6794,12 @@
   "hq_city": "Baltimore",
   "hq_state": "MD",
   "hq_metro": "MD",
-  "slc_presence": "Portfolio only",
-  "slc_locations": "",
-  "local_team": "No",
+  "metros": {
+   "SLC": {
+    "presence": "Portfolio only",
+    "local_team": "No"
+   }
+  },
   "business_model": "Developer; Owner-Operator",
   "asset_classes": "Office; Industrial",
   "multifamily_focus": "None",
@@ -6212,9 +6830,12 @@
   "hq_city": "St. Louis",
   "hq_state": "MO",
   "hq_metro": "MO",
-  "slc_presence": "Portfolio only",
-  "slc_locations": "",
-  "local_team": "No",
+  "metros": {
+   "SLC": {
+    "presence": "Portfolio only",
+    "local_team": "No"
+   }
+  },
   "business_model": "Developer",
   "asset_classes": "Industrial",
   "multifamily_focus": "None",
@@ -6244,10 +6865,13 @@
   "parent_company": "",
   "hq_city": "",
   "hq_state": "CA",
-  "hq_metro": "CA",
-  "slc_presence": "Portfolio only",
-  "slc_locations": "",
-  "local_team": "No",
+  "hq_metro": "CA-other",
+  "metros": {
+   "SLC": {
+    "presence": "Portfolio only",
+    "local_team": "No"
+   }
+  },
   "business_model": "Developer",
   "asset_classes": "Industrial",
   "multifamily_focus": "None",
@@ -6277,10 +6901,13 @@
   "parent_company": "",
   "hq_city": "",
   "hq_state": "CA",
-  "hq_metro": "CA",
-  "slc_presence": "Portfolio only",
-  "slc_locations": "",
-  "local_team": "No",
+  "hq_metro": "CA-other",
+  "metros": {
+   "SLC": {
+    "presence": "Portfolio only",
+    "local_team": "No"
+   }
+  },
   "business_model": "Owner-Operator; Developer",
   "asset_classes": "Industrial",
   "multifamily_focus": "None",
@@ -6310,10 +6937,13 @@
   "parent_company": "",
   "hq_city": "El Segundo",
   "hq_state": "CA",
-  "hq_metro": "CA",
-  "slc_presence": "Portfolio only",
-  "slc_locations": "",
-  "local_team": "No",
+  "hq_metro": "CA-other",
+  "metros": {
+   "SLC": {
+    "presence": "Portfolio only",
+    "local_team": "No"
+   }
+  },
   "business_model": "Developer; Owner-Operator",
   "asset_classes": "Retail; Mixed-use",
   "multifamily_focus": "None",
@@ -6343,10 +6973,13 @@
   "parent_company": "",
   "hq_city": "Austin",
   "hq_state": "TX",
-  "hq_metro": "TX",
-  "slc_presence": "Portfolio only",
-  "slc_locations": "",
-  "local_team": "No",
+  "hq_metro": "AUS",
+  "metros": {
+   "SLC": {
+    "presence": "Portfolio only",
+    "local_team": "No"
+   }
+  },
   "business_model": "Developer",
   "asset_classes": "Hospitality; Mixed-use",
   "multifamily_focus": "None",
@@ -6377,9 +7010,12 @@
   "hq_city": "",
   "hq_state": "",
   "hq_metro": "",
-  "slc_presence": "Portfolio only",
-  "slc_locations": "",
-  "local_team": "No",
+  "metros": {
+   "SLC": {
+    "presence": "Portfolio only",
+    "local_team": "No"
+   }
+  },
   "business_model": "Developer; Owner-Operator",
   "asset_classes": "Industrial; Office",
   "multifamily_focus": "None",
@@ -6410,9 +7046,12 @@
   "hq_city": "Norfolk",
   "hq_state": "VA",
   "hq_metro": "VA",
-  "slc_presence": "Portfolio only",
-  "slc_locations": "",
-  "local_team": "No",
+  "metros": {
+   "SLC": {
+    "presence": "Portfolio only",
+    "local_team": "No"
+   }
+  },
   "business_model": "Owner-Operator; Fund Manager / PE",
   "asset_classes": "Multifamily",
   "multifamily_focus": "Primary",
@@ -6443,9 +7082,12 @@
   "hq_city": "Denver",
   "hq_state": "CO",
   "hq_metro": "CO",
-  "slc_presence": "Portfolio only",
-  "slc_locations": "",
-  "local_team": "No",
+  "metros": {
+   "SLC": {
+    "presence": "Portfolio only",
+    "local_team": "No"
+   }
+  },
   "business_model": "Owner-Operator",
   "asset_classes": "Multifamily",
   "multifamily_focus": "Primary",
@@ -6476,9 +7118,12 @@
   "hq_city": "Las Vegas",
   "hq_state": "NV",
   "hq_metro": "NV",
-  "slc_presence": "Portfolio only",
-  "slc_locations": "",
-  "local_team": "No",
+  "metros": {
+   "SLC": {
+    "presence": "Portfolio only",
+    "local_team": "No"
+   }
+  },
   "business_model": "Developer; Owner-Operator",
   "asset_classes": "Multifamily",
   "multifamily_focus": "Primary",
@@ -6509,9 +7154,12 @@
   "hq_city": "Scottsdale",
   "hq_state": "AZ",
   "hq_metro": "AZ",
-  "slc_presence": "Office",
-  "slc_locations": "",
-  "local_team": "Yes",
+  "metros": {
+   "SLC": {
+    "presence": "Office",
+    "local_team": "Yes"
+   }
+  },
   "business_model": "Owner-Operator; Property Manager",
   "asset_classes": "SFR / BTR",
   "multifamily_focus": "None",
@@ -6541,10 +7189,13 @@
   "parent_company": "",
   "hq_city": "",
   "hq_state": "CA",
-  "hq_metro": "CA",
-  "slc_presence": "Portfolio only",
-  "slc_locations": "",
-  "local_team": "No",
+  "hq_metro": "CA-other",
+  "metros": {
+   "SLC": {
+    "presence": "Portfolio only",
+    "local_team": "No"
+   }
+  },
   "business_model": "Owner-Operator; Developer",
   "asset_classes": "Multifamily; SFR / BTR",
   "multifamily_focus": "Primary",
@@ -6575,9 +7226,12 @@
   "hq_city": "",
   "hq_state": "",
   "hq_metro": "",
-  "slc_presence": "Portfolio only",
-  "slc_locations": "",
-  "local_team": "No",
+  "metros": {
+   "SLC": {
+    "presence": "Portfolio only",
+    "local_team": "No"
+   }
+  },
   "business_model": "Owner-Operator",
   "asset_classes": "Multifamily",
   "multifamily_focus": "Primary",
@@ -6608,9 +7262,12 @@
   "hq_city": "Salt Lake City",
   "hq_state": "UT",
   "hq_metro": "SLC",
-  "slc_presence": "HQ",
-  "slc_locations": "",
-  "local_team": "Yes",
+  "metros": {
+   "SLC": {
+    "presence": "HQ",
+    "local_team": "Yes"
+   }
+  },
   "business_model": "Family Office; Fund Manager / PE",
   "asset_classes": "Diversified",
   "multifamily_focus": "Unknown",
@@ -6641,9 +7298,12 @@
   "hq_city": "Draper",
   "hq_state": "UT",
   "hq_metro": "SLC",
-  "slc_presence": "HQ",
-  "slc_locations": "",
-  "local_team": "Yes",
+  "metros": {
+   "SLC": {
+    "presence": "HQ",
+    "local_team": "Yes"
+   }
+  },
   "business_model": "Fund Manager / PE; Syndicator",
   "asset_classes": "Diversified",
   "multifamily_focus": "Unknown",
@@ -6674,9 +7334,12 @@
   "hq_city": "Lehi",
   "hq_state": "UT",
   "hq_metro": "SLC",
-  "slc_presence": "HQ",
-  "slc_locations": "",
-  "local_team": "Yes",
+  "metros": {
+   "SLC": {
+    "presence": "HQ",
+    "local_team": "Yes"
+   }
+  },
   "business_model": "Fund Manager / PE; Developer",
   "asset_classes": "Diversified",
   "multifamily_focus": "Unknown",
@@ -6707,9 +7370,12 @@
   "hq_city": "Orem",
   "hq_state": "UT",
   "hq_metro": "SLC",
-  "slc_presence": "HQ",
-  "slc_locations": "",
-  "local_team": "Yes",
+  "metros": {
+   "SLC": {
+    "presence": "HQ",
+    "local_team": "Yes"
+   }
+  },
   "business_model": "Fund Manager / PE",
   "asset_classes": "Diversified",
   "multifamily_focus": "Unknown",
@@ -6740,9 +7406,12 @@
   "hq_city": "Salt Lake City",
   "hq_state": "UT",
   "hq_metro": "SLC",
-  "slc_presence": "HQ",
-  "slc_locations": "",
-  "local_team": "Yes",
+  "metros": {
+   "SLC": {
+    "presence": "HQ",
+    "local_team": "Yes"
+   }
+  },
   "business_model": "Lender / Debt Fund; Non-traded REIT / DST",
   "asset_classes": "RE debt",
   "multifamily_focus": "Unknown",
@@ -6773,9 +7442,12 @@
   "hq_city": "Lehi",
   "hq_state": "UT",
   "hq_metro": "SLC",
-  "slc_presence": "HQ",
-  "slc_locations": "",
-  "local_team": "Yes",
+  "metros": {
+   "SLC": {
+    "presence": "HQ",
+    "local_team": "Yes"
+   }
+  },
   "business_model": "Syndicator",
   "asset_classes": "Diversified",
   "multifamily_focus": "Unknown",
@@ -6806,9 +7478,12 @@
   "hq_city": "Lehi",
   "hq_state": "UT",
   "hq_metro": "SLC",
-  "slc_presence": "HQ",
-  "slc_locations": "",
-  "local_team": "Yes",
+  "metros": {
+   "SLC": {
+    "presence": "HQ",
+    "local_team": "Yes"
+   }
+  },
   "business_model": "Owner-Operator; Developer",
   "asset_classes": "Hospitality",
   "multifamily_focus": "Unknown",
@@ -6839,9 +7514,12 @@
   "hq_city": "Orem",
   "hq_state": "UT",
   "hq_metro": "SLC",
-  "slc_presence": "HQ",
-  "slc_locations": "",
-  "local_team": "Yes",
+  "metros": {
+   "SLC": {
+    "presence": "HQ",
+    "local_team": "Yes"
+   }
+  },
   "business_model": "Owner-Operator",
   "asset_classes": "Manufactured housing",
   "multifamily_focus": "None",
@@ -6872,9 +7550,12 @@
   "hq_city": "Lehi",
   "hq_state": "UT",
   "hq_metro": "SLC",
-  "slc_presence": "HQ",
-  "slc_locations": "",
-  "local_team": "Yes",
+  "metros": {
+   "SLC": {
+    "presence": "HQ",
+    "local_team": "Yes"
+   }
+  },
   "business_model": "Developer",
   "asset_classes": "Office; Land / Master-planned",
   "multifamily_focus": "None",
@@ -6905,9 +7586,12 @@
   "hq_city": "Salt Lake City",
   "hq_state": "UT",
   "hq_metro": "SLC",
-  "slc_presence": "HQ",
-  "slc_locations": "",
-  "local_team": "Yes",
+  "metros": {
+   "SLC": {
+    "presence": "HQ",
+    "local_team": "Yes"
+   }
+  },
   "business_model": "Fund Manager / PE",
   "asset_classes": "Diversified",
   "multifamily_focus": "Unknown",

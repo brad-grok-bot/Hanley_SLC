@@ -1,0 +1,107 @@
+[
+ {
+  "address": "SEGO LILY",
+  "name": null,
+  "firm": "Bridge Investment Group"
+ },
+ {
+  "address": "1245 BRICKYARD",
+  "name": null,
+  "firm": "Cottonwood Communities"
+ },
+ {
+  "address": "FORT UNION",
+  "name": "^Stellar",
+  "firm": "Stellar Senior Living"
+ },
+ {
+  "address": "1240 E(AST|\\.)? 2100",
+  "name": null,
+  "firm": "Sundance Bay"
+ },
+ {
+  "address": "2600 N(ORTH)? ASHTON",
+  "name": null,
+  "firm": "Reef Capital Partners"
+ },
+ {
+  "address": "(2[67]00 EXECUTIVE PARKWAY|4376 FORESTDALE)",
+  "name": null,
+  "firm": "Mercatus Partners"
+ },
+ {
+  "address": "2795 EAST COTTONWOOD",
+  "name": null,
+  "firm": "Extra Space Storage"
+ },
+ {
+  "address": "POWDER RIDGE",
+  "name": null,
+  "firm": "High Boy Ventures"
+ },
+ {
+  "address": "4956 N(ORTH)? 300 W",
+  "name": null,
+  "firm": "Peak Capital Partners"
+ },
+ {
+  "address": "11820 S(OUTH)? STATE|4655 S 2300 E",
+  "name": " NR\\b",
+  "firm": "NorthRock Companies"
+ },
+ {
+  "address": "TRIUMPH|DIGITAL",
+  "name": "\\b168\\b",
+  "firm": "Silver Lands Management"
+ },
+ {
+  "address": "SUNSET STREAM",
+  "name": null,
+  "firm": "TRC Asset Management"
+ },
+ {
+  "address": "CLUB HOUSE",
+  "name": "^Prosper",
+  "firm": "My Prosper Team"
+ },
+ {
+  "address": "60 EAST SOUTH TEMPLE",
+  "name": "^Keystone",
+  "firm": "Keystone Real Estate"
+ },
+ {
+  "address": "WOODBURY",
+  "name": null,
+  "firm": "Woodbury Corporation"
+ },
+ {
+  "address": "THANKSGIVING",
+  "name": "^Axia",
+  "firm": "Axia Partners"
+ },
+ {
+  "address": ".",
+  "name": "^Sandlot",
+  "firm": "Sandlot Partners"
+ },
+ {
+  "address": ".",
+  "name": "^West77",
+  "firm": "West77 Partners"
+ },
+ {
+  "address": "RIVERWOODS",
+  "name": "^Wasatch",
+  "firm": "The Wasatch Group"
+ },
+ {
+  "address": ".",
+  "name": "^Cynosure",
+  "firm": "The Cynosure Group"
+ },
+ {
+  "address": ".",
+  "name": "^Peak Multifamily",
+  "firm": "Peak Capital Partners"
+ }
+]

@@ -90,3 +90,17 @@ The public build found ~93% of CRM firms with Utah multifamily. The 2 misses (Ha
 - Freddie Mac K-deal offering circulars (sponsor names; may need free registration)
 - Local business-journal "largest owners" lists where they aren't paywalled
 - Human-in-browser pull of conference speaker lists (People)
+
+## 5. Added in the v2 database pilot (Dec 2026): all asset classes, people and signals
+All of these are metro-agnostic and scripted in `scripts/pipeline/`. Process of record: `docs/HCG_Metro_Firm_Database_HANDOFF.md`.
+
+| Source | SLC result | Expect elsewhere |
+|---|---|---|
+| **rebusinessonline.com WordPress API** (France Media regional titles: Western, Texas, Southeast and others; robots.txt allows all) | **Strongest new source.** 355 Utah deal posts → 50 new firms across industrial, retail, office, self-storage, seniors and hotels, plus 69 deal signals | Same publisher covers OC and Austin. OC smoke test: 118 posts since Jun 2025. |
+| **SEC Form D quarterly data sets** (address-clustered) | 7 new sponsors, 135 capital-raise signals, and 37 executive-officer names | Works anywhere. Large states need the metro city filter (`all_cities_in_state: false`). |
+| **SEC adviser roster** (IA + ERA monthly files) | 10 SLC advisers with real estate funds; AUM gives a size proxy | Works anywhere |
+| **Office check** on out-of-state firms' own contact and locations pages | 1 upgrade (Vecino). The TruAmerica SLC regional HQ came from its homepage plus NYREJ. | Cheap; run it every metro |
+| **Team-page re-parse for all functions** (not only AM) | People 64 → 421 | Quality depends on site layout; JS sites need the headless render |
+| **Free people-moves pages** (NYREJ, firm press pages, AltsWire, SEC exhibits) | 5 leadership and M&A signals | Low volume; search per target firm |
+| Utah Business, Bisnow, Park Record | **Not used:** their robots.txt disallows AI agents | Check robots.txt for every local outlet before use |
+| CoStar | **Banned;** one accidental fetch was refused | Never |

@@ -1,16 +1,18 @@
 #!/usr/bin/env python3
-"""HCG Firm Database (v2) - metro-agnostic store for target firms, people and signals.
+"""HCG Firm Database - metro-agnostic store for target firms, people and signals (engine v3: multi-metro).
 
 Store: db/firms.json, db/people.json, db/signals.json, db/sources.json
 Rules carried from v1: public sources only, no LinkedIn, no contact details (no emails/phones/home
 addresses), nothing written to the CRM, every firm needs a source URL that was opened.
 
 CLI:
-  hcg.py firm   '<json or list>'   upsert firm (match on name/alias); new firm needs source_url + slc_presence
+  hcg.py firm   '<json or list>'   upsert firm (match on name/alias); new firm needs source_url + metro + presence
+                                   (legacy keys slc_presence/slc_locations are read as metro SLC)
   hcg.py person '<json or list>'   upsert person (match on firm_id + name)
   hcg.py signal '<json or list>'   add signal (dedupe on firm_id + type + date + source_url)
   hcg.py src    '<json>'           log a source run
-  hcg.py stats
+  hcg.py stats [METRO]
+Firm presence lives in firm['metros'] = {CODE: {presence, locations, local_team}}; metro configs in metros/CODE.json.
 """
 import json, sys, os, re, datetime
 from collections import Counter
@@ -20,8 +22,7 @@ TODAY = datetime.date.today().isoformat()
 
 FIRM_FIELDS = [
     'firm_id', 'firm_name', 'aliases', 'website', 'parent_company',
-    'hq_city', 'hq_state', 'hq_metro',
-    'slc_presence', 'slc_locations', 'local_team',
+    'hq_city', 'hq_state', 'hq_metro', 'metros',
     'business_model', 'asset_classes', 'multifamily_focus', 'strategy', 'capital_source',
     'size_units', 'size_aum', 'size_band', 'size_source',
     'functions_seen', 'on_hanley_list', 'v1_id', 'v1_tier', 'added_in',
@@ -46,19 +47,55 @@ SENIORITY = ['Founder / Principal', 'C-suite', 'Head / EVP-SVP', 'VP / Director'
              'Analyst', 'Other']
 SIGNAL_TYPES = ['Capital raise', 'Growth', 'Leadership change', 'M&A', 'Hiring', 'New project', 'Exit / Sale']
 
-SLC_CITIES = set(x.lower() for x in '''Salt Lake City;South Salt Lake;West Valley City;West Jordan;South Jordan;Sandy;Draper;
-Murray;Midvale;Holladay;Millcreek;Cottonwood Heights;Taylorsville;Riverton;Herriman;Bluffdale;Kearns;Magna;Alta;
-Provo;Orem;Lehi;American Fork;Pleasant Grove;Lindon;Springville;Spanish Fork;Vineyard;Saratoga Springs;Eagle Mountain;
-Highland;Alpine;Cedar Hills;Payson;Mapleton;Lindon;Centerville;Bountiful;Farmington;Kaysville;Layton;Clearfield;
-Woods Cross;North Salt Lake;Syracuse;Ogden;Roy;Riverdale;South Ogden;Park City;Heber City;Kamas;Coalville'''.replace('\n', '').split(';'))
+MDIR = os.path.join(os.path.dirname(os.path.abspath(__file__)), '..', 'metros')
+
+
+def metro_configs():
+    out = {}
+    if os.path.isdir(MDIR):
+        for fn in sorted(os.listdir(MDIR)):
+            if fn.endswith('.json') and not fn.startswith('_') and '_' not in fn[:-5]:
+                c = json.load(open(os.path.join(MDIR, fn)))
+                c['_cities'] = {x.lower() for x in c.get('cities', [])}
+                out[c['code']] = c
+    return out
+
+
+METROS = metro_configs()
 
 
 def presence_metro(city, state):
-    c = (city or '').lower()
-    c = re.sub(r'\s*\(.*\)', '', c).strip()
-    if (state or '').upper() != 'UT':
-        return (state or '').upper() or ''
-    return 'SLC' if (c in SLC_CITIES or not c) else 'UT-other'
+    """HQ metro code from HQ city/state using the metro configs; otherwise the state code (or STATE-other)."""
+    c = re.sub(r'\s*\(.*\)', '', (city or '').lower()).strip(); st = (state or '').upper()
+    for code, m in METROS.items():
+        if m.get('state') == st and (c in m['_cities'] or (not c and m.get('blank_city_in_state_counts_as_metro'))):
+            return code
+    if any(m.get('state') == st for m in METROS.values()): return st + '-other'
+    return st
+
+
+def presence(f, metro):
+    return (f.get('metros') or {}).get(metro, {}).get('presence', 'None')
+
+
+def is_local(f, metro):
+    return presence(f, metro) in ('HQ', 'Office')
+
+
+def norm_rec(rec):
+    """Accept legacy SLC keys (slc_presence, slc_locations) and flat keys (metro, presence, locations, local_team)."""
+    rec = dict(rec)
+    if 'slc_presence' in rec or 'slc_locations' in rec:
+        rec.setdefault('metro', 'SLC')
+        if 'slc_presence' in rec: rec['presence'] = rec.pop('slc_presence')
+        if 'slc_locations' in rec: rec['locations'] = rec.pop('slc_locations')
+    m = rec.pop('metro', None); pr = rec.pop('presence', None); loc = rec.pop('locations', None); lt = rec.pop('local_team', None)
+    if m:
+        d = {}
+        if pr: d['presence'] = pr; d['local_team'] = lt or ('Yes' if pr in ('HQ', 'Office') else 'No')
+        if loc: d['locations'] = loc
+        rec['metros'] = {m: d}
+    return rec
 
 
 # ---- store -------------------------------------------------------------------
@@ -113,20 +150,23 @@ def check_vocab(rec):
     for k, vocab in (('business_model', BUSINESS_MODELS), ('asset_classes', ASSET_CLASSES)):
         for v in splitset(rec.get(k)):
             if v not in vocab: bad.append(f'{k}={v}')
-    if rec.get('slc_presence') and rec['slc_presence'] not in PRESENCE: bad.append('slc_presence=' + rec['slc_presence'])
+    for code, d in (rec.get('metros') or {}).items():
+        if d.get('presence') and d['presence'] not in PRESENCE: bad.append(f'presence[{code}]=' + d['presence'])
+        if METROS and code not in METROS: bad.append(f'unknown metro {code} (add metros/{code}.json)')
     if bad: raise SystemExit('Vocab error: ' + ', '.join(bad))
 
 
 def upsert_firm(rec, rows=None, quiet=False):
     own = rows is None
     rows = load('firms') if own else rows
+    rec = norm_rec(rec)
     check_vocab(rec)
     r = find_firm(rows, rec)
     if r is None:
-        if not rec.get('source_url') or not rec.get('slc_presence'):
-            print('SKIP (new firm needs source_url and slc_presence): ' + rec.get('firm_name', '?')); return None
+        if not rec.get('source_url') or not any(d.get('presence') for d in (rec.get('metros') or {}).values()):
+            print('SKIP (new firm needs source_url and metro + presence): ' + rec.get('firm_name', '?')); return None
         n = max([int(x['firm_id'].split('-')[1]) for x in rows] or [0]) + 1
-        r = {f: '' for f in FIRM_FIELDS}; r['firm_id'] = f'HCG-{n:04d}'
+        r = {f: '' for f in FIRM_FIELDS}; r['firm_id'] = f'HCG-{n:04d}'; r['metros'] = {}
         r['verification'] = 'Partial'; r['added_in'] = 'v2'
         rows.append(r); new = True
     else:
@@ -135,9 +175,20 @@ def upsert_firm(rec, rows=None, quiet=False):
         r['aliases'] = merge_list(r.get('aliases'), rec['firm_name'])  # alias match: keep existing name
     for k, v in rec.items():
         if k == 'firm_id' or (k == 'firm_name' and not new): continue
-        if not new and k in ('slc_presence', 'hq_city', 'hq_state') and r.get(k) and not rec.get('_override'):
-            continue  # never silently change presence/HQ of an existing firm; pass _override to do so
         if k == '_override': continue
+        if k == 'metros':
+            cur = r.setdefault('metros', {}) or {}
+            r['metros'] = cur
+            for code, d in v.items():
+                old = cur.setdefault(code, {})
+                for kk, vv in d.items():
+                    if not vv: continue
+                    if kk in ('presence', 'local_team') and old.get(kk) and old[kk] != vv and not rec.get('_override'):
+                        continue  # never silently change presence of an existing firm; pass _override to do so
+                    old[kk] = merge_list(old.get(kk), vv) if kk == 'locations' else vv
+            continue
+        if not new and k in ('hq_city', 'hq_state') and r.get(k) and not rec.get('_override'):
+            continue  # never silently change HQ of an existing firm; pass _override to do so
         if k in ('found_by', 'other_sources', 'aliases', 'business_model', 'asset_classes', 'functions_seen'):
             r[k] = merge_list(r.get(k), v)
         elif k == 'notes' and r.get('notes') and v and v not in r['notes']:
@@ -225,9 +276,11 @@ def add_signal(rec, rows=None, quiet=False):
     return r
 
 
-def stats():
+def stats(metro=None):
     f = load('firms'); p = load('people'); s = load('signals')
-    print('firms', len(f), dict(Counter(x['slc_presence'] for x in f)))
+    for code in ([metro] if metro else sorted({c for x in f for c in (x.get('metros') or {})})):
+        print('firms', code, sum(1 for x in f if presence(x, code) != 'None'), dict(Counter(presence(x, code) for x in f if presence(x, code) != 'None')))
+    print('firms total', len(f))
     print('added_in', dict(Counter(x['added_in'] for x in f)))
     print('people', len(p), dict(Counter(x['function'] for x in p)))
     print('signals', len(s), dict(Counter(x['signal_type'] for x in s)))
@@ -235,7 +288,7 @@ def stats():
 
 def main():
     cmd = sys.argv[1]
-    if cmd == 'stats': return stats()
+    if cmd == 'stats': return stats(sys.argv[2] if len(sys.argv) > 2 else None)
     data = json.loads(sys.argv[2])
     if isinstance(data, dict): data = [data]
     if cmd == 'src':
