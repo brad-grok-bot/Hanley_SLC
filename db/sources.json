@@ -83,5 +83,14 @@
   "yield": "236 firm-domain tests; 97 websites recorded, ~55 HQ addresses/ZIPs read off sites (regions corrected); ~30 false generic-domain hits rejected; robots AI-disallow: imtcapital.com, gortikovcapital.com, havenrc.com; bot walls: hiclp.com, linchousing.org, canyonpartners.com",
   "verdict": "Needed before team pages. Hand review is mandatory: generic names hit unrelated domains.",
   "date": "2026-12-16"
+ },
+ {
+  "channel": "CRM-LAC",
+  "metro": "LAC",
+  "what": "Recruit CRM company list (read-only list_companies, 442 companies; no CRM writes; no contacts stored), matched by normalized name; unmatched names checked on firm sites (site_find.py --extra, robots-checked) and in the REB/LABJ corpus",
+  "yield": "57 LA firms already in the build flagged In CRM; 16 new LA firms confirmed on public sources (12 HQ incl. Rising Realty, Shapell, Nimes, Ocean West, Newport RE Partners, Alliant, IDS; 4 LA offices: CIRE, Hager Pacific, Northwood, QuadReal); 73 LA firms flagged In CRM in total",
+  "verdict": "Worth doing last: the CRM surfaced ~16 LA firms the public pass missed (mostly quiet private owners with little trade-press flow). Most CRM names are national managers, banks, brokers and SLC firms. CRM duplicates seen: Hunt Capital Partners (2), Stockdale Capital Partners (2), McCarthy Cook (2), IRA Capital (2), Dalfen Industrial (2), Buchanan Street (2).",
+  "blocked": "robots AI-disallow: frontrange.co, iqhq.com, maxbenjamin.com, westlakerealty.com, wilshire.com",
+  "date": "2026-12-16"
  }
 ]

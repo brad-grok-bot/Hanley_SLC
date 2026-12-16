@@ -25,7 +25,7 @@ for r in fd:
             k = (x['firm'], r['name'].lower())
             if k not in latest or dt > latest[k][0]: latest[k] = (dt, r)
             break
-sig = hcg.load('signals'); per = collections.Counter(); TAG = f'FORMD-{code}'
+TAG = f'FORMD-{code}'; sig = [x for x in hcg.load('signals') if x['found_by'] != TAG]; per = collections.Counter()  # rerun replaces this metro's Form D rows
 for (firm, _), (dt, r) in sorted(latest.items(), key=lambda x: x[1][0]):
     sold = float(r['sold']) if re.match(r'^[\d.]+$', r['sold'] or '') else 0
     off = float(r['offered']) if re.match(r'^[\d.]+$', r['offered'] or '') else 0

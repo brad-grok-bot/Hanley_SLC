@@ -104,3 +104,23 @@ All of these are metro-agnostic and scripted in `scripts/pipeline/`. Process of 
 | **Free people-moves pages** (NYREJ, firm press pages, AltsWire, SEC exhibits) | 5 leadership and M&A signals | Low volume; search per target firm |
 | Utah Business, Bisnow, Park Record | **Not used:** their robots.txt disallows AI agents | Check robots.txt for every local outlet before use |
 | CoStar | **Banned;** one accidental fetch was refused | Never |
+
+## 6. Los Angeles County (LAC), Dec 2026: verdicts by source
+Metro code **LAC** (not "LA": that collides with the Louisiana state code in `presence_metro`). LA County only; Orange County is its own metro; Ventura and the Inland Empire are out. Five sub-regions in `metros/LAC.json` (Central LA, Westside, South Bay/Long Beach/Gateway, SFV & North County, SGV & East), resolved from HQ ZIP first, then HQ city.
+
+| Source | LA result | Note for the next large metro |
+|---|---|---|
+| **rebusinessonline.com WP API** (22 county search terms) | Strongest again: 2,571 posts, 1,355 in LA, ~200 firms; 136 deal signals | Many LA firms surface through out-of-state deals ("Los Angeles-based X"). In-county posts often omit the sponsor's HQ, so ~25 HQ cities were first set from prior knowledge and flagged for site confirmation. |
+| **LA Business Journal WP API** (category 36, paywalled: headline + excerpt only) | High value: 347 posts; 16 new local firms, 7 HQ confirmations, 28 signals | Excerpts name the neighborhood ("Sawtelle-based", "Century City-based"). Use them to set the sub-region. |
+| **Long Beach Business Journal WP API** | Thin: 22 posts, mostly civic | Low priority |
+| **SEC adviser roster** (ia120126) | 45 LA advisers with RE funds; 10 new firms; AUM bands | ZIP from the roster places the region |
+| **SEC Form D** (2025Q1–2026Q3, 3,401 LA issuers, 214 clusters) | 9 new sponsors; 111 capital-raise signals | Multi-strategy managers (Ares, Oaktree) need a real estate name regex in the map, or credit/PE funds swamp the signals |
+| **EDGAR company list** (`browse-edgar` State=CA + RE SICs → submissions business address) | **New channel.** 18 LA filers; caught **Douglas Emmett** (missed by every other pass), Peakstone, InterGroup; showed Public Storage moved HQ to Frisco TX | Run on day 1 in every metro |
+| **US Census geocoder** (county layer) | Moved Artes Capital and Whitman Peterson (Townsgate Rd, "Westlake Village" mailing) to Ventura County; excluded LTC, CCI and PennyMac | Use for any border mailing city |
+| **Website finder** (`site_find.py`: name-derived domains + robots check + validation, then hand review) | 97 websites; ~55 HQ addresses/ZIPs read off the sites | Hand review is mandatory: ~30 generic-domain false hits (haven.com, champion.com, eagle.com) |
+| Office check (`office_check.py --all`) | 2 LA offices (ACORE, Starwood Capital) + Stotan from its site | National firms in the db mostly lack websites, so yield is low |
+| **Skipped: robots.txt disallows AI agents** | Urbanize LA (GPTBot/ChatGPT-User), Connect CRE, Bisnow, Bizjournals, SCNG (Daily News/Daily Breeze), ULI LA; firm sites resmark.com, imtcapital.com, gortikovcapital.com, havenrc.com | Urbanize blocks only OpenAI agents; it was treated as an AI disallow. Decision for Hanley. |
+| **Skipped: bot wall / 403 / 429** | The Registry SoCal (429), linchousing.org, hiclp.com (Hankey), canyonpartners.com, brasacapital.com, Hines, Weidner, Extra Space | Never retried |
+| The Real Deal | Article pages open (robots blocks only /wp-json/) | Used for single articles only |
+| Recruit CRM (read-only, last step) | 442 companies listed; 57 already in the LA build, 16 new LA firms confirmed on their own sites or REB (Rising Realty, Shapell, Nimes, Ocean West, Newport RE Partners, Steerpoint, Miramar, Prism Places, Alliant, IDS; offices for CIRE, Hager Pacific, Northwood, QuadReal; Hunt Capital and Summit Equity from REB) | Run it last, as a gap check: it catches quiet private owners with little press flow. Store only an In CRM flag; check every unmatched name on a public source before adding. `site_find.py --extra names.txt` tests names not in the db |
+| Not tried in LA | LA City permit open data (data.lacity.org), CTCAC award lists, LA County assessor | Next refresh candidates |

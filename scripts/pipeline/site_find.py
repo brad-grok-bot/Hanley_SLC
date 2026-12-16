@@ -3,7 +3,9 @@
 For each firm: a handful of domains derived from the firm name (.com/.co), robots.txt check (skip and log if it disallows
 AI agents), homepage + /contact fetch, then validation: the page title/site name must carry the firm's distinctive name and the
 page must not be a parked/for-sale domain. Nothing is written to the db: output is work/METRO/site_candidates.json for review.
-Usage: site_find.py METRO [--firms "A|B"] [--try '{"Firm": ["domain.com", ...]}']  (--try: test these domains instead of derived ones)"""
+Usage: site_find.py METRO [--firms "A|B"] [--try '{"Firm": ["domain.com", ...]}'] [--extra names.txt]
+  --try: test these domains instead of derived ones. --extra: names not (yet) in the db, one per line (e.g. a CRM list to
+  check for local HQs); output goes to site_candidates_extra.json."""
 import json, re, subprocess, sys, urllib.robotparser, concurrent.futures as cf
 from common import hcg, metro, wdir, BROWSER_UA
 code = sys.argv[1]; m = metro(code)
@@ -86,9 +88,13 @@ def check(f):
     return res
 
 
-firms = [f for f in hcg.load('firms') if ((f['firm_name'] in ONLY) if ONLY else (hcg.is_local(f, code) and not f.get('website')))]
+EXTRA = sys.argv[sys.argv.index('--extra') + 1] if '--extra' in sys.argv else None
+if EXTRA:
+    firms = [{'firm_id': '', 'firm_name': l.strip()} for l in open(EXTRA) if l.strip()]
+else:
+    firms = [f for f in hcg.load('firms') if ((f['firm_name'] in ONLY) if ONLY else (hcg.is_local(f, code) and not f.get('website')))]
 with cf.ThreadPoolExecutor(8) as ex:
     out = list(ex.map(check, firms))
-p = wdir(code) + ('/site_candidates_try.json' if TRY else '/site_candidates.json'); json.dump(out, open(p, 'w'), indent=1)
+p = wdir(code) + ('/site_candidates_extra.json' if EXTRA else '/site_candidates_try.json' if TRY else '/site_candidates.json'); json.dump(out, open(p, 'w'), indent=1)
 ok = [r for r in out if any(c['status'] == 'OK' for c in r['candidates'])]
 print(f'firms {len(out)} | found {len(ok)} | blocked/robots {sum(1 for r in out if any(c["status"] != "OK" for c in r["candidates"]))} -> {p}')

@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """Step 5a: deal signals (Growth / Exit / New project / Capital raise / M&A) from the metro's REB posts since --since.
-Matches every firm in the database (any metro). Manual role fixes: metros/METRO_signal_fixes.json {"Firm|YYYY-MM-DD": "Growth"}.
+Matches every firm in the database (any metro). Manual role fixes: metros/METRO_signal_fixes.json {"Firm|YYYY-MM-DD": "Growth"} ("DROP" removes the row).
 Usage: reb_signals.py METRO [--since 2024-01-01]"""
 import json, os, re, sys, collections
 from common import hcg, metro, wdir, ROOT
@@ -11,7 +11,8 @@ TAG = f'REB-{code}'
 firms = hcg.load('firms'); sig = [x for x in hcg.load('signals') if x['found_by'] != TAG]
 BAD_ALIAS = {'bridge', 'peak', 'domain', 'hines', 'lowe', 'magna', 'colmena', 'vesta', 'crg', 'mcre', 'seg', 'hgi', 'zrp', 'pgim'}
 GENERIC = {'wasatch', 'highland', 'summit', 'pacific', 'mountain', 'alpine', 'canyon', 'cottonwood', 'gardner', 'flagship', 'keystone',
-           'longpoint', 'westcore', 'stellar', 'triton', 'lotus', 'boulder', 'irvine', 'austin', 'orange', 'newport', 'capitol', 'lone star'}
+           'longpoint', 'westcore', 'stellar', 'triton', 'lotus', 'boulder', 'irvine', 'austin', 'orange', 'newport', 'capitol', 'lone star',
+           'welcome', 'relevant', 'champion', 'element', 'positive', 'universe'}
 pats = []
 for f in firms:
     alts = []
@@ -46,6 +47,7 @@ for o in d:
         if not mm: continue
         if not p.search(o['title']) and not re.search(r'(seller|buyer|developer|owner|sponsor|borrower|joint venture|partnership|acquired|purchased|based)', zone[max(0, mm.start()-160):mm.end()+160], re.I): continue
         k2 = FIX.get(f"{f['firm_name']}|{o['date'][:10]}", role(k, o['title'], zone, mm.group(0)))
+        if k2 == 'DROP': continue  # reviewed: firm only named as lender, PM, prior owner or a false name match
         hcg.add_signal(dict(firm_id=f['firm_id'], signal_type=k2, date=o['date'][:10], headline=o['title'],
                             amount=(re.search(r'\$[\d.,]+\s?[MB]', o['title']) or [''])[0], source_url=o['url'], found_by=TAG), sig, quiet=True)
         n[k2] += 1

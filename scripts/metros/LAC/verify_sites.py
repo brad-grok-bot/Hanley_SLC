@@ -143,6 +143,7 @@ def run():
             f['notes'] = f.get('notes', '').replace(KH, '')
             if 'HQ confirmed on firm site' not in f['notes']:
                 f['notes'] += f' | HQ confirmed on firm site: {note}, {city} {z or ""}'.rstrip()
+            f['verification'] = 'Verified'
             if f['metros'].get('LAC', {}).get('presence') != 'HQ' and f['hq_metro'] == 'LAC':
                 f['metros'].setdefault('LAC', {})['presence'] = 'HQ'; f['metros']['LAC']['local_team'] = 'Yes'
         elif note:
@@ -158,6 +159,7 @@ def run():
         fl = dict(fl); z = fl.pop('zip')
         rec = dict(firm_name=name, metro='LAC', presence='HQ', hq_state='CA', source_url=EDGAR + cik, found_by='EDGAR-LAC', **fl)
         r = hcg.upsert_firm(rec, firms, quiet=True); r['metros']['LAC']['hq_zip'] = z
+        r['verification'] = 'Verified'
         reg = hcg.zip_region(z, 'LAC') or hcg.city_region(fl['hq_city'], 'LAC')
         if reg: r['metros']['LAC']['region'] = reg
     for name, cik, fl in EDGAR_FIX:
@@ -201,6 +203,18 @@ UNRESOLVED = {  # stay Partial: HQ city unconfirmed on a primary source
 }
 
 
+def promote():
+    """Set Verified on firms whose LA HQ was confirmed on the firm site or an EDGAR business address (run() missed this before
+    2026-12-16; this fixes the stored rows without re-running the note edits)."""
+    firms = hcg.load('firms'); n = 0
+    for f in firms:
+        if f.get('verification') == 'Verified' or hcg.presence(f, 'LAC') == 'None': continue
+        edgar = 'EDGAR-LAC' in (f.get('found_by') or '') and hcg.presence(f, 'LAC') == 'HQ' and f.get('metros', {}).get('LAC', {}).get('hq_zip')
+        if 'HQ confirmed on firm site' in (f.get('notes') or '') or edgar:
+            f['verification'] = 'Verified'; n += 1
+    hcg.save('firms', firms); print('promoted to Verified', n)
+
+
 def resolve_kh():
     firms = hcg.load('firms'); by = {f['firm_name']: f for f in firms}
     for name, kind, src, fl, note in KH_RESOLVE:
@@ -224,4 +238,4 @@ def resolve_kh():
 
 
 if __name__ == '__main__':
-    run() if '--kh' not in sys.argv else resolve_kh()
+    promote() if '--promote' in sys.argv else resolve_kh() if '--kh' in sys.argv else run()

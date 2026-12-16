@@ -9,14 +9,15 @@ from openpyxl.utils import get_column_letter
 from common import hcg, metro
 
 ROOT = os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
-CODE = sys.argv[1]; MC = metro(CODE); M = CODE
+CODE = sys.argv[1]; MC = metro(CODE); M = MC.get('short', CODE)  # display label, e.g. LAC -> 'LA'
+REG = bool(MC.get('regions')); o = 1 if REG else 0  # metros split into sub-regions get a Region column
 DATE = sys.argv[2] if len(sys.argv) > 2 else hcg.TODAY
 OUTX = os.path.join(ROOT, 'output', f'HCG_{CODE}_Firm_Database_{DATE}.xlsx')
 firms = [f for f in hcg.load('firms') if hcg.presence(f, CODE) != 'None']
 keep = {f['firm_id'] for f in firms}
 people = [p for p in hcg.load('people') if p['firm_id'] in keep]
 signals = [s for s in hcg.load('signals') if s['firm_id'] in keep]
-sources = hcg.load('sources')
+sources = [s for s in hcg.load('sources') if s.get('metro') in (None, '', CODE)]
 v1p = os.path.join(ROOT, 'data', 'source_log.json')
 v1src = json.load(open(v1p)) if CODE == 'SLC' and os.path.exists(v1p) else []
 cut24 = (datetime.date.fromisoformat(DATE) - datetime.timedelta(days=730)).isoformat()
@@ -58,10 +59,10 @@ def sheet(name, header, rows, widths, wrap=()):
     return ws
 
 # ---- Firms (v1.1 layout per Hanley: clean asset-class dropdown, his columns first, admin columns grouped/hidden at far right)
-FH = ['Firm', f'{M} presence', 'Use for', 'Primary asset class', 'Also invests in', 'People found', 'Functions found', 'Website',
+FH = ['Firm', f'{M} presence'] + (['Region'] if REG else []) + ['Use for', 'Primary asset class', 'Also invests in', 'People found', 'Functions found', 'Website',
       'Business model', 'Multifamily focus', 'Size', 'HQ', 'Signals (24 mo)', 'Latest signal', 'On Hanley list',
       'Manages only (no investing)', 'Summary', 'Source', 'Verification', 'Firm ID', 'Last checked']
-FW = [34, 22, 12, 20, 30, 9, 34, 30, 30, 12, 18, 20, 9, 60, 9, 12, 60, 40, 11, 11, 11]
+FW = [34, 22] + ([24] if REG else []) + [12, 20, 30, 9, 34, 30, 30, 12, 18, 20, 9, 60, 9, 12, 60, 40, 11, 11, 11]
 ADMIN = 3  # last N columns are admin (Verification, Firm ID, Last checked): grouped and collapsed
 frows = []
 for f in firms:
@@ -69,13 +70,13 @@ for f in firms:
     latest = ss[0] if ss else None; prim = hcg.primary_asset(f)
     also = '; '.join(a for a in hcg.splitset(f['asset_classes']) if a != prim and not (prim == 'Multifamily' and a == 'Affordable housing'))
     if prim == 'Multifamily' and 'Affordable housing' in f['asset_classes']: also = ('Affordable housing; ' + also).strip('; ')
-    frows.append([f['firm_name'], pl, 'Talent + BD' if hcg.is_local(f, CODE) else 'BD only', prim, also,
+    frows.append([f['firm_name'], pl] + ([hcg.region(f, CODE)] if REG else []) + ['Talent + BD' if hcg.is_local(f, CODE) else 'BD only', prim, also,
                   pc.get(f['firm_id'], 0), f['functions_seen'], f['website'], f['business_model'], f['multifamily_focus'],
                   '' if f['size_band'] in ('', 'Unknown') else f['size_band'], ', '.join(x for x in (f['hq_city'], f['hq_state']) if x), len(ss),
                   f"{latest['date']} {latest['signal_type']}: {latest['headline'][:110]}" if latest else '',
                   f['on_hanley_list'] or '', 'Yes' if hcg.manages_only(f) else '', summary(f), f['source_url'],
                   f['verification'], f['firm_id'], f['last_checked']])
-frows.sort(key=lambda r: (r[15] == 'Yes', ORDER.get(r[1], 9), -r[12], r[0].lower()))
+frows.sort(key=lambda r: (r[15 + o] == 'Yes', ORDER.get(r[1], 9), -r[12 + o], r[0].lower()))
 def links(ws, cols):
     for row in ws.iter_rows(min_row=2):
         for i in cols:
@@ -85,7 +86,7 @@ def hide_admin(ws, ncols, nadmin):
     for i in range(ncols - nadmin + 1, ncols + 1):
         d = ws.column_dimensions[get_column_letter(i)]; d.outline_level = 1; d.hidden = True
     ws.sheet_properties.outlinePr.summaryRight = False
-ws = sheet('Firms', FH, frows, FW); links(ws, (7, 17)); hide_admin(ws, len(FH), ADMIN)
+ws = sheet('Firms', FH, frows, FW); links(ws, (7 + o, 17 + o)); hide_admin(ws, len(FH), ADMIN)
 # one tab per asset-class group (a firm appears on every tab whose classes it invests in)
 for tab, group in list(hcg.ASSET_TABS.items()) + [('Other assets', None)]:
     allg = set().union(*hcg.ASSET_TABS.values())
@@ -93,10 +94,10 @@ for tab, group in list(hcg.ASSET_TABS.items()) + [('Other assets', None)]:
         cls = set(hcg.splitset(f['asset_classes'])) | {hcg.primary_asset(f)}
         return bool(cls & group) if group else not (cls & allg)
     keep_ids = {f['firm_id'] for f in firms if inn(f)}
-    t = sheet(tab, FH, [r for r in frows if r[19] in keep_ids], FW); links(t, (7, 17)); hide_admin(t, len(FH), ADMIN)
+    t = sheet(tab, FH, [r for r in frows if r[19 + o] in keep_ids], FW); links(t, (7 + o, 17 + o)); hide_admin(t, len(FH), ADMIN)
 
 # ---- People (v1.1: BD contact tiers; legal/compliance/HR/marketing/tech/construction titles cut; firm context on each row)
-PH = ['Firm', f'Firm {M} presence', 'Name', 'Title', 'Contact type', 'Function', 'Seniority', 'Firm primary asset class', 'Firm size',
+PH = ['Firm', f'Firm {M} presence'] + (['Firm region'] if REG else []) + ['Name', 'Title', 'Contact type', 'Function', 'Seniority', 'Firm primary asset class', 'Firm size',
       'Firm HQ', 'Office (if stated)', 'Source page', 'Last checked', 'Person ID', 'Firm ID']
 SEN = {s: i for i, s in enumerate(hcg.SENIORITY)}; CT = {'BD core': 0, 'Key': 1, 'Other': 2}
 prows = []
@@ -104,17 +105,17 @@ for p in people:
     ct = hcg.contact_type(p['title'])
     if ct == 'Cut': continue
     f = byid[p['firm_id']]
-    prows.append([f['firm_name'], presence_label(f), p['person_name'], p['title'], ct, p['function'], p['seniority'], hcg.primary_asset(f),
+    prows.append([f['firm_name'], presence_label(f)] + ([hcg.region(f, CODE)] if REG else []) + [p['person_name'], p['title'], ct, p['function'], p['seniority'], hcg.primary_asset(f),
                   '' if f['size_band'] in ('', 'Unknown') else f['size_band'], ', '.join(x for x in (f['hq_city'], f['hq_state']) if x),
                   p['office'], p['source_url'], p['last_checked'], p['person_id'], p['firm_id']])
-prows.sort(key=lambda r: (ORDER.get(r[1], 9), CT.get(r[4], 9), r[0].lower(), SEN.get(r[6], 9)))
-ws = sheet('People', PH, prows, [30, 20, 22, 44, 12, 20, 18, 18, 16, 18, 16, 46, 11, 10, 10]); links(ws, (11,)); hide_admin(ws, len(PH), 3)
+prows.sort(key=lambda r: (ORDER.get(r[1], 9), CT.get(r[4 + o], 9), r[0].lower(), SEN.get(r[6 + o], 9)))
+ws = sheet('People', PH, prows, [30, 20] + ([24] if REG else []) + [22, 44, 12, 20, 18, 18, 16, 18, 16, 46, 11, 10, 10]); links(ws, (11 + o,)); hide_admin(ws, len(PH), 3)
 
 # ---- Signals
-SH = ['Date', 'Firm', 'Signal type', 'Headline', 'Amount', 'Source', f'Firm {M} presence', 'Found by', 'Firm ID', 'Signal ID']
+SH = ['Date', 'Firm', 'Signal type', 'Headline', 'Amount', 'Source', f'Firm {M} presence'] + (['Firm region'] if REG else []) + ['Found by', 'Firm ID', 'Signal ID']
 srows = sorted([[datetime.date.fromisoformat(s['date']), byid[s['firm_id']]['firm_name'], s['signal_type'], s['headline'], s['amount'], s['source_url'],
-                 presence_label(byid[s['firm_id']]), s['found_by'], s['firm_id'], s['signal_id']] for s in signals], key=lambda r: r[0], reverse=True)
-ws = sheet('Signals', SH, srows, [11, 30, 16, 90, 10, 46, 20, 12, 10, 10]); links(ws, (5,)); hide_admin(ws, len(SH), 3)
+                 presence_label(byid[s['firm_id']])] + ([hcg.region(byid[s['firm_id']], CODE)] if REG else []) + [s['found_by'], s['firm_id'], s['signal_id']] for s in signals], key=lambda r: r[0], reverse=True)
+ws = sheet('Signals', SH, srows, [11, 30, 16, 90, 10, 46, 20] + ([24] if REG else []) + [12, 10, 10]); links(ws, (5,)); hide_admin(ws, len(SH), 3)
 for row in ws.iter_rows(min_row=2): row[0].number_format = 'yyyy-mm-dd'
 
 # ---- Search Recipes (live counts; third-party-manager-only firms excluded)
@@ -125,14 +126,17 @@ hdr = ['Search type', 'Filters to apply (column filter arrows)', f'Local firms (
 ws.append(hdr)
 for c in ws[3]: c.font, c.fill, c.alignment = HFONT, HFILL, Alignment(wrap_text=True, vertical='center')
 LOCAL = [f'"HQ in {M} area"', f'"{M} office"']
-NOPM = ',Firms!$P:$P,"<>Yes"'
+def X(c):  # shift a column letter right by the Region column when present (columns after B); '@C' = the Region column itself
+    if c.startswith('@'): return c[1:]
+    d = c.lstrip('$'); return ('$' if c.startswith('$') else '') + (get_column_letter(ord(d) - 64 + o) if d > 'B' else d)
+NOPM = f',Firms!{X("$P")}:{X("$P")},"<>Yes"'
 def cf(crit):
-    return '=' + '+'.join('COUNTIFS(Firms!$B:$B,' + loc + NOPM + ''.join(f',Firms!{c}:{c},"{v}"' for c, v in crit) + ')' for loc in LOCAL)
+    return '=' + '+'.join('COUNTIFS(Firms!$B:$B,' + loc + NOPM + ''.join(f',Firms!{X(c)}:{X(c)},"{v}"' for c, v in crit) + ')' for loc in LOCAL)
 def ca(crit):
     rng = lambda c: f'Firms!{c}$2:{c}$5000'
-    return '=COUNTIFS(' + rng('$A') + ',"<>"' + f',{rng("$P")},"<>Yes"' + ''.join(f',{rng(c)},"{v}"' for c, v in crit) + ')'
+    return '=COUNTIFS(' + rng('$A') + ',"<>"' + f',{rng(X("$P"))},"<>Yes"' + ''.join(f',{rng(X(c))},"{v}"' for c, v in crit) + ')'
 def cp(alts):  # alts: list of criteria lists, summed; each is ANDed with a local presence
-    return '=' + '+'.join('COUNTIFS(People!$B:$B,' + loc + ''.join(f',People!{c}:{c},"{v}"' for c, v in alt) + ')' for loc in LOCAL for alt in alts)
+    return '=' + '+'.join('COUNTIFS(People!$B:$B,' + loc + ''.join(f',People!{X(c)}:{X(c)},"{v}"' for c, v in alt) + ')' for loc in LOCAL for alt in alts)
 R = [
  ('Business development (owners, CEOs, COOs first)', 'People: Contact type = BD core, then Key. Signals tab: sort by Date for a reason to call', [], [[('$E', 'BD core')], [('$E', 'Key')]], 'Contact type BD core / Key'),
  ('Head of Asset Management - Multifamily', 'Firms or Multifamily tab: Primary asset class = Multifamily; sort by Size / People found', [('$D', 'Multifamily')], [[('$F', 'Asset Management'), ('$H', 'Multifamily')]], 'Function = Asset Management'),
@@ -143,6 +147,8 @@ R = [
  ('Capital markets / Investor relations', 'Business model contains Syndicator, REIT or Fund Manager; Signal type = Capital raise', [('$I', '*Syndicator*')], [[('$F', 'Capital Markets / IR')]], 'Function = Capital Markets / IR'),
  ('RIA / wealth distribution (retail capital)', 'Business model contains Non-traded REIT / DST or Syndicator', [('$I', '*Non-traded REIT*')], [[('$F', 'Capital Markets / IR')]], 'Function = Capital Markets / IR'),
 ]
+if REG:
+    R += [(f'Local bench in {r}', f'Firms: Region = {r}; then Primary asset class / Business model', [('@C', r)], [[('@C', r)]], f'Firm region = {r}') for r in MC['regions']]
 for name, how, crit, alts, pf in R:
     ws.append([name, how, cf(crit), ca(crit), pf, cp(alts)])
 for row in ws.iter_rows(min_row=4, max_row=ws.max_row):
@@ -179,10 +185,14 @@ for t, fnt in lines:
 KC = [('Firms in database', '=COUNTA(Firms!A:A)-1'),
       (f'  HQ in {M} area', f'=COUNTIF(Firms!B:B,"HQ in {M} area")'), (f'  {M} office (national/regional firms)', f'=COUNTIF(Firms!B:B,"{M} office")'),
       (f'  HQ elsewhere in {ST}', f'=COUNTIF(Firms!B:B,"HQ elsewhere in {ST}")'), (f'  Owns/builds in {M} only (BD only)', f'=COUNTIF(Firms!B:B,"Owns/builds in {M} only")'),
-      ('On Hanley list', '=COUNTIF(Firms!O:O,"Yes")'), ('Third-party managers only (bottom of Firms)', '=COUNTIF(Firms!P:P,"Yes")'),
-      ('Named people', '=COUNTA(People!A:A)-1'), ('  BD core (owners, founders, CEO/President, COO)', '=COUNTIF(People!E:E,"BD core")'),
-      ('  Key (Head of AM, CFO, CIO, Head of Acquisitions)', '=COUNTIF(People!E:E,"Key")'), ('Signals', '=COUNTA(Signals!A:A)-1'),
+      ('On Hanley list', f'=COUNTIF(Firms!{X("O")}:{X("O")},"Yes*")'),
+      *([('In Recruit CRM (read-only match)', f'=COUNTIF(Firms!{X("O")}:{X("O")},"*In CRM*")')] if any('In CRM' in (f.get('on_hanley_list') or '') for f in firms) else []), ('Third-party managers only (bottom of Firms)', f'=COUNTIF(Firms!{X("P")}:{X("P")},"Yes")'),
+      ('Named people', '=COUNTA(People!A:A)-1'), ('  BD core (owners, founders, CEO/President, COO)', f'=COUNTIF(People!{X("E")}:{X("E")},"BD core")'),
+      ('  Key (Head of AM, CFO, CIO, Head of Acquisitions)', f'=COUNTIF(People!{X("E")}:{X("E")},"Key")'), ('Signals', '=COUNTA(Signals!A:A)-1'),
       (f'Signals since {cut24}', '=COUNTIF(Signals!A:A,">="&DATE(%s,%s,%s))' % tuple(int(x) for x in cut24.split('-')))]
+if REG:
+    KC += [('Local firms by region (HQ or office)', '')] + [(f'  {r}', '=' + '+'.join(f'COUNTIFS(Firms!B:B,{loc},Firms!C:C,"{r}")' for loc in LOCAL))
+                                                       for r in MC['regions']]
 for k, v in KC:
     ws.append([k, v]); ws.cell(ws.max_row, 1).font = FONT; ws.cell(ws.max_row, 2).font = BOLD
 ws.append([])
@@ -201,7 +211,10 @@ ws.column_dimensions['A'].width = 120; ws.column_dimensions['B'].width = 12
 
 # ---- Sources
 SRH = ['Version', 'Channel', 'Source', 'URL or query', 'Pages reviewed', 'Firms found', 'New firms', 'Notes', 'Date']
-srows = [['v2', s.get('channel'), s.get('source_name'), s.get('url_or_query'), s.get('pages_reviewed'), s.get('firms_found'), s.get('new_firms'), s.get('notes'), s.get('date')] for s in sources]
+def _srow(s):  # two schemas: SLC (source_name/pages_reviewed/notes) and later metros (what/yield/verdict/blocked)
+    notes = s.get('notes') or ' '.join(x for x in [s.get('verdict'), ('Blocked/skipped: ' + s['blocked']) if s.get('blocked') else ''] if x)
+    return ['v2', s.get('channel'), s.get('source_name') or s.get('what'), s.get('url_or_query'), s.get('pages_reviewed') or s.get('yield'), s.get('firms_found'), s.get('new_firms'), notes, s.get('date')]
+srows = [_srow(s) for s in sources]
 srows += [['v1', s.get('channel'), s.get('source_name'), s.get('url_or_query'), s.get('pages_reviewed'), s.get('firms_found'), s.get('new_firms'), s.get('notes'), s.get('date')] for s in v1src]
 sheet('Sources', SRH, srows, [7, 12, 40, 60, 30, 10, 10, 80, 11])
 

@@ -151,6 +151,26 @@ His practice areas, which the role templates cover: CFO and FP&A, asset manageme
 - **Geography:** the broad net stays the default. Out-of-market firms (CO, NV, CA and so on) that own or build locally stay in as "Owns/builds in <metro> only". A combined regional workbook (e.g., Utah + Denver + Las Vegas) is an option once those metros exist; confirm with Hanley.
 - **Firm mix:** small and outside-the-box firms are the goal.
 
+## 12. v1.2 addendum: first large metro (Los Angeles County, Dec 2026)
+Added after the LA build; the v1.0 and v1.1 text above is unchanged.
+- **Metro code and regions.** LA is `LAC` (the code `LA` collides with Louisiana in `presence_metro`; the config has `short: "LA"` for labels). A large metro gets `regions` in its config: `hcg.region()` resolves stored region, then HQ ZIP (`zip_regions`), then HQ city, then `region_default`. The workbook adds a Region column to Firms, People and Signals, region counts on Start Here and one "Local bench in <region>" recipe per region. Metros without `regions` (SLC) build exactly as before.
+- **Build in regions.** The trade-press candidates were split into HQ and deal lists per region (`reb_candidates_*_<region>.txt`) and curated one region at a time. This kept each review pass to about 150 names.
+- **New must-run steps.**
+  - **EDGAR business addresses** (SIC 6798/65xx, state CA, then filtered to metro cities). These caught Douglas Emmett and Peakstone, which the press pass missed, and Public Storage's move to Frisco TX.
+  - **Census geocoder** (Counties layer) for border mailing cities. "Westlake Village" addresses on Townsgate Rd are in Ventura County.
+  - **`site_find.py`** finds and validates firm websites before team pages run. It checks robots for AI agents, rejects parked domains and requires a name match. Every hit still needs hand review.
+  - **`verify_sites.py --promote`** sets Verified where the HQ was confirmed on the firm site or an EDGAR address.
+- **Form D lesson.** Mega-managers (Ares, Oaktree) file dozens of credit and PE funds from the same address. Limit their map rows with a `name` regex to real estate fund names, or Form D signals get swamped. `formd_signals.py` now replaces its own metro rows on rerun.
+- **Signals.** `CODE_signal_fixes.json` accepts `"DROP"` for mismatched rows. Add generic words to `reb_signals.GENERIC` when a short firm name matches ordinary words.
+- **CRM pull-in, last** (with Hanley's approval each time):
+  - **Read:** list CRM companies read-only.
+  - **Match:** match by normalized name and check the matches by hand, because short names collide (the CRM's "Lowe Property Group" is the SLC firm, not LA's Lowe).
+  - **Flag:** store only `on_hanley_list` = "In CRM" (or "Yes; In CRM").
+  - **Add:** add an unmatched CRM firm only after a public source confirms an LA HQ or office. The CRM list stays out of the repo.
+  - **Workbook:** shows an "In Recruit CRM" count.
+- **People hygiene.** Team-page parsing picks up headings ("Recent Posts", "Transaction Value") and board directors of public REITs. Drop them in the 20-row spot check.
+
 ## Changelog
 - **v1.0 (2026-12-11):** locked after the SLC v2 pilot. The database moved from SLC-only fields to per-metro presence, and the generic pipeline was regression-tested on SLC: identical counts of 210 firms, 421 people and 198 signals. OC and Austin configs were drafted, and an OC trade-press pull was smoke-tested (118 posts).
 - **v1.1 (2026-12-16):** Hanley call feedback, implemented in `hcg.py` (primary_asset, manages_only, contact_type), `pipeline/build_workbook.py` (new column order, asset-class tabs, admin columns collapsed, people tiers and firm context, recipes rebuilt) and the new `pipeline/people_core_pass.py`. SLC rebuild: 210 firms, 424 people shown (BD core 190, Key 95), 199 signals, 0 formula errors.
+- **v1.2 (2026-12-16):** LA County build (`LAC`). Added region support (config, `hcg.region`, workbook Region column and recipes), EDGAR, Census geocoder, `site_find.py` (with `--extra`), the `verify_sites.py --promote` step, Form D map name filters, signal DROP fixes, a builder Sources-tab mapping for the newer source schema and the read-only CRM pull-in. LA: 279 firms (193 HQ, 7 office, 79 portfolio only), 245 people shown, 286 signals, 0 formula errors. SLC rebuild unchanged at 210 firms.
