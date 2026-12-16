@@ -44,7 +44,10 @@ Run the pipeline scripts from `scripts/pipeline/`. Work files go to `work/CODE/`
 5. **Office check.**
    - Run `python3 office_check.py CODE`, then upgrade real offices: `python3 scripts/hcg.py firm '{"firm_name":"X","metro":"CODE","presence":"Office","_override":true,"other_sources":"<url>","notes":"..."}'`.
    - Also search "<national firm> <city> office" for NMHC Top 50 owners and big fund managers.
-6. **People.** Run `python3 team_pages.py CODE` (headless render plus parse), then `python3 formd_signals.py CODE --people` for thin sponsors. Spot-check 20 rows.
+6. **People.**
+   - Run `python3 team_pages.py CODE` (headless render plus parse), then `python3 formd_signals.py CODE --people` for thin sponsors.
+   - Run `python3 people_core_pass.py work/CODE/pw` for the COO/owner second pass. Review every candidate; in SLC about half were page headings. Apply only reviewed rows with `hcg.upsert_person`.
+   - Spot-check 20 rows.
 7. **Signals.**
    - Run `python3 reb_signals.py CODE`. Review every Growth and Exit row for buyer vs. seller, and put fixes in `metros/CODE_signal_fixes.json` as `{"Firm|YYYY-MM-DD": "Growth"}`.
    - Run `python3 formd_signals.py CODE`.
@@ -65,6 +68,13 @@ Run the pipeline scripts from `scripts/pipeline/`. Work files go to `work/CODE/`
 |---|---|
 | Monthly | `reb_pull.py CODE --after <last run>`, then `reb_signals.py`; the new Form D quarter (add it to the config), then `formd_pull.py` and `formd_signals.py` |
 | Quarterly | Re-render team pages into a fresh folder and diff names against the People table. Departures and new senior arrivals become `Leadership change` signals with both page URLs. Also rerun the job-posting search, storing each posting URL as a `Hiring` signal. |
+
+## Workbook layout (Hanley v1.1; don't undo without his say)
+- **Firms:** Firm, presence, Use for, Primary asset class (clean dropdown), Also invests in, People found, Functions found, Website, and so on. Verification, Firm ID and Last checked sit at the far right, collapsed.
+- **Asset-class tabs:** Multifamily, Industrial, Office & Medical, Retail & Hospitality, Other assets.
+- **Third-party managers** that don't invest are flagged, put last, and left out of recipe counts.
+- **People:** each row has a Contact type (BD core: owners/CEO/COO; Key: Head of AM/CFO/CIO/Head of Acquisitions; Other) plus firm asset class, size and HQ. Legal, HR, marketing, tech and construction titles are cut.
+- **Manual overrides:** set `primary_asset_class` on a firm when the rule picks the wrong main class.
 
 ## Engine facts that prevent mistakes
 - **Presence is per metro**: `firm['metros'][CODE]['presence']`. Read it with `hcg.presence(f, CODE)` and `hcg.is_local(f, CODE)`.

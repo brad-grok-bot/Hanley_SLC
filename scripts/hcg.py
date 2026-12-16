@@ -23,7 +23,7 @@ TODAY = datetime.date.today().isoformat()
 FIRM_FIELDS = [
     'firm_id', 'firm_name', 'aliases', 'website', 'parent_company',
     'hq_city', 'hq_state', 'hq_metro', 'metros',
-    'business_model', 'asset_classes', 'multifamily_focus', 'strategy', 'capital_source',
+    'business_model', 'primary_asset_class', 'asset_classes', 'multifamily_focus', 'strategy', 'capital_source',
     'size_units', 'size_aum', 'size_band', 'size_source',
     'functions_seen', 'on_hanley_list', 'v1_id', 'v1_tier', 'added_in',
     'verification', 'source_url', 'other_sources', 'found_by', 'notes', 'last_checked']
@@ -45,6 +45,14 @@ FUNCTIONS = ['C-suite', 'Asset Management', 'Acquisitions', 'Capital Markets / I
              'Finance / Accounting', 'Development', 'Portfolio / Fund Mgmt', 'Other']
 SENIORITY = ['Founder / Principal', 'C-suite', 'Head / EVP-SVP', 'VP / Director', 'Manager / Associate',
              'Analyst', 'Other']
+# Primary asset class (one value per firm, for a clean filter dropdown). Affordable housing rolls up to Multifamily.
+PRIMARY_ASSET = ['Multifamily', 'Student housing', 'Senior housing', 'SFR / BTR', 'Manufactured housing', 'For-sale residential',
+                 'Industrial', 'Office', 'Medical office', 'Retail', 'Hospitality', 'Mixed-use', 'Self-storage', 'Data center',
+                 'Land / Master-planned', 'Net lease', 'RE debt', 'Diversified']
+ASSET_TABS = {'Multifamily': {'Multifamily', 'Affordable housing', 'Student housing', 'Senior housing', 'SFR / BTR', 'Manufactured housing'},
+              'Industrial': {'Industrial', 'Data center', 'Self-storage'},
+              'Office & Medical': {'Office', 'Medical office'},
+              'Retail & Hospitality': {'Retail', 'Hospitality', 'Net lease'}}
 SIGNAL_TYPES = ['Capital raise', 'Growth', 'Leadership change', 'M&A', 'Hiring', 'New project', 'Exit / Sale']
 
 MDIR = os.path.join(os.path.dirname(os.path.abspath(__file__)), '..', 'metros')
@@ -205,6 +213,41 @@ def upsert_firm(rec, rows=None, quiet=False):
 
 
 # ---- people classification -----------------------------------------------------
+def primary_asset(f):
+    """Stored value wins (manual override); else rule: multifamily-primary firms -> Multifamily, otherwise the first listed class."""
+    if f.get('primary_asset_class'): return f['primary_asset_class']
+    ac = splitset(f.get('asset_classes'))
+    if not ac: return ''
+    mf = [a for a in ac if a in ('Multifamily', 'Affordable housing')]
+    if mf and (f.get('multifamily_focus') == 'Primary' or ac[0] in ('Multifamily', 'Affordable housing')): return 'Multifamily'
+    first = ac[0]
+    return 'Multifamily' if first == 'Affordable housing' else first
+
+
+def manages_only(f):
+    """Third-party property manager that does not invest, develop or lend."""
+    bm = splitset(f.get('business_model'))
+    return 'Property Manager' in bm and not (set(bm) - {'Property Manager', 'Public / Nonprofit'})
+
+
+# People: business-development contact tiers (Hanley, Dec 2026: owners and COOs are the core; Head of AM and CFO are key)
+CUT_TITLES = re.compile(r'legal|counsel|compliance|people officer|human|talent|culture|marketing|brand|communications|'
+                        r'technology|information officer|digital|\bcto\b|construction|design|engineer|sustainab|impact officer|'
+                        r'administrative|diversity|visioning', re.I)
+
+
+def contact_type(title):
+    t = (title or '').lower()
+    if CUT_TITLES.search(t) and not re.search(r'chief executive|\bceo\b|chief operating|\bcoo\b|founder|owner|managing partner', t): return 'Cut'
+    if re.search(r'founder|owner|principal|managing partner|managing member|chairman|chief executive|\bceo\b|chief operating|\bcoo\b|'
+                 r'executive officer \(sec form d\)', t) or re.search(r'(^|[,&/] ?)president\b', t) and 'vice' not in t:
+        return 'BD core'
+    if re.search(r'chief financial|\bcfo\b|chief investment|\bcio\b|asset manag|portfolio manag|acquisition', t) and \
+       re.search(r'chief|\bc[fi]o\b|head|director|vice president|\bvp\b|svp|evp|managing director|partner|president', t):
+        return 'Key'
+    return 'Other'
+
+
 def classify_title(t):
     s = (t or '').lower()
     if re.search(r'\b(ceo|cfo|coo|cio|cto|chief|president)\b', s) and not re.search(r'vice president|vp', s):

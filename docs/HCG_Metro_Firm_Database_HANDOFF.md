@@ -1,4 +1,4 @@
-# HCG Metro Firm Database: process handoff (LOCKED v1.0, 2026-12-11)
+# HCG Metro Firm Database: process handoff (v1.1, 2026-12-16; v1.0 locked 2026-12-11)
 
 **Purpose:** build and refresh one searchable database of real estate investment firms, their people, and dated news "signals", metro by metro (SLC done; OC, Austin, etc. next). Hanley calls on it when a search starts, filtering by role, asset class, business model, size and local presence instead of commissioning a new list.
 
@@ -126,5 +126,31 @@ His practice areas, which the role templates cover: CFO and FP&A, asset manageme
 | `work/` | Downloads, corpora and renders (gitignored; rebuildable) |
 | `output/HCG_CODE_Firm_Database_DATE.xlsx` | Reader workbook. Tabs: Start Here, Firms, Search Recipes, People, Signals, Sources. Gitignored. |
 
+## 11. Hanley feedback, v1.1 (call, Dec 2026): what changed and why
+**Firms tab**
+- **Asset class dropdown.** A new `primary_asset_class` field holds one value per firm. A stored value wins; otherwise the rule in `hcg.primary_asset()` applies: multifamily-primary firms get Multifamily, with affordable rolled into Multifamily; anything else gets its first listed class. This gives a clean filter dropdown (about 17 values instead of 69 combinations). The remaining classes sit in "Also invests in".
+- **Asset-class tabs.** Multifamily, Industrial, Office & Medical, Retail & Hospitality and Other assets. A firm appears on every tab whose classes it invests in. Each tab is generated from the same rows, so tabs never drift from the Firms tab.
+- **Third-party managers.** These are firms that manage but don't invest (`hcg.manages_only()`; 2 in SLC). They are flagged "Manages only (no investing)", sorted to the bottom, and left out of the Search Recipes counts. They stay on the list. The inclusion rules (§4) already keep pure property managers out of new metros.
+- **Column order.**
+  - **First, after the firm name:** People found, Functions found and Website, the columns Hanley uses.
+  - **Far right, collapsed (click + to show):** Verification, Firm ID and Last checked. He doesn't use them but asked to keep them.
+
+**People tab**
+- **Contact type** (`hcg.contact_type()`):
+  - **BD core:** owners, founders, principals, managing partners, CEO/President, COO, and Form D executive officers.
+  - **Key:** Head of AM (director level or above), CFO, CIO and Head of Acquisitions. These are BD contacts at smaller firms and also candidate pools.
+  - **Other:** everyone else.
+- **Cut from the workbook** (kept in `db/`): legal, counsel, compliance, HR/people, marketing, technology, construction and design titles (18 in SLC). The tab sorts BD core first.
+- **Firm context on each person row:** firm primary asset class, size and HQ. "CFOs at multifamily firms" is now two filters on one tab. For OC/LA, build those metros and filter the same way.
+- **More COOs and owners.** `scripts/pipeline/people_core_pass.py` runs a second pass over saved team pages for core titles only, with a ±3-line name/title window, and retitles Form D "Executive Officer" names where the firm's own site gives a title.
+  - **Manual review is required:** 43 candidates in SLC, 22 kept, plus 2 found by a COO text search.
+  - **Result:** 4 more COOs (22 → 26) and 20 more owners/CEOs. COO coverage stays limited by what firm sites publish. Hanley's LinkedIn Recruiter fills the rest.
+- **Head of AM and CFO:** all kept, tagged Key.
+
+**Left as is (Hanley's call)**
+- **Geography:** the broad net stays the default. Out-of-market firms (CO, NV, CA and so on) that own or build locally stay in as "Owns/builds in <metro> only". A combined regional workbook (e.g., Utah + Denver + Las Vegas) is an option once those metros exist; confirm with Hanley.
+- **Firm mix:** small and outside-the-box firms are the goal.
+
 ## Changelog
 - **v1.0 (2026-12-11):** locked after the SLC v2 pilot. The database moved from SLC-only fields to per-metro presence, and the generic pipeline was regression-tested on SLC: identical counts of 210 firms, 421 people and 198 signals. OC and Austin configs were drafted, and an OC trade-press pull was smoke-tested (118 posts).
+- **v1.1 (2026-12-16):** Hanley call feedback, implemented in `hcg.py` (primary_asset, manages_only, contact_type), `pipeline/build_workbook.py` (new column order, asset-class tabs, admin columns collapsed, people tiers and firm context, recipes rebuilt) and the new `pipeline/people_core_pass.py`. SLC rebuild: 210 firms, 424 people shown (BD core 190, Key 95), 199 signals, 0 formula errors.
