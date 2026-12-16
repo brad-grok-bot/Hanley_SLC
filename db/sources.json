@@ -18,5 +18,70 @@
   "new_firms": "57",
   "notes": "Best free all-asset-class deal source found. robots.txt allows all. Covers industrial/retail/office/self-storage/seniors/hotel buyers, sellers, developers; signals from 2024+.",
   "date": "2026-12-10"
+ },
+ {
+  "channel": "SEC-ADV-LAC",
+  "metro": "LAC",
+  "what": "SEC IA+ERA roster Dec 2026 (ia120126): main office in LA County cities, Any Real Estate Funds=Y",
+  "yield": "45 advisers; 10 new firms; 12 matched (AUM + ZIP region)",
+  "verdict": "Good: names RE fund managers with AUM and ZIP. Website column often LinkedIn/social - never stored. Many wealth managers flagged RE funds - exclude.",
+  "blocked": "brasacap.com, lscapital.com (bot check), ifcadvisors.com (Cloudflare)",
+  "date": "2026-12-16"
+ },
+ {
+  "channel": "FORMD-LAC",
+  "metro": "LAC",
+  "what": "SEC Form D data sets 2025q1-2026q3, CA issuers in LA County cities, RE industry groups, clustered by street",
+  "yield": "3,401 LA County issuers; 592 real-estate; 214 clusters; 9 new sponsors; 13 HQ/region fixes; 32 map rows",
+  "verdict": "Strong for DST/syndicator sponsors (Griffin, Cove, ExchangeRight) and for exact office addresses (region). Many small one-filing clusters unresolved.",
+  "date": "2026-12-16"
+ },
+ {
+  "channel": "REB-LAC",
+  "metro": "LAC",
+  "what": "rebusinessonline.com WP API, 22 LA County search terms, posts since 2022-01-01, filtered by LA County city regex",
+  "yield": "2,571 corpus posts; 1,355 LAC posts; 900 extracted candidate names (reb_extract.py); ~200 firms curated",
+  "verdict": "Strongest source again. Many LA-based firms appear via out-of-state deals (\"Los Angeles-based X\") - good for HQ discovery. In-county deals often omit sponsor HQ, so ~25 HQ cities came from prior knowledge and are flagged for site confirmation.",
+  "date": "2026-12-16"
+ },
+ {
+  "channel": "LABJ-LAC",
+  "metro": "LAC",
+  "what": "labusinessjournal.com WP API category 36 (Real Estate), headline + excerpt only (paywalled), posts since 2024-06-01; lbbusinessjournal.com WP API category 10870 since 2023",
+  "yield": "347 LABJ + 22 LBBJ posts; 28 firm rows (16 new HQ/Office incl. Eagle Partners, K3 Holdings, Regent, MDNI, Arselle, Canyon Partners, Palisade Group; 12 Portfolio only), 29 fixes, 7 kh HQ confirmations",
+  "verdict": "High value for LA: excerpts usually name the firm HQ neighborhood (Sawtelle, Century City, Koreatown), which confirmed 7 kh HQs and moved several firms to Westside. Paywall: use excerpt only. LBBJ thin (mostly civic news).",
+  "date": "2026-12-16"
+ },
+ {
+  "channel": "CENSUS-GEOCODER",
+  "metro": "LAC",
+  "what": "geocoding.geo.census.gov onelineaddress with Counties layer, for Westlake Village mailing addresses",
+  "yield": "2 firms moved out (Artes Capital, Whitman Peterson: Townsgate Rd = Thousand Oaks, Ventura County); LTC Properties excluded",
+  "verdict": "Use for any LA border mailing city (Westlake Village 91361/91362 straddles Ventura County). Free, no key, open.",
+  "date": "2026-12-16"
+ },
+ {
+  "channel": "OFFICE-LAC",
+  "metro": "LAC",
+  "what": "office_check.py LAC --all (Portfolio-only firms + db firms with no LAC presence, own-site contact/offices pages)",
+  "yield": "115 sites checked; 2 LA offices confirmed (ACORE 11601 Wilshire, Starwood Capital 1640 S. Sepulveda); 6 bot-walled (Hines, Weidner, Housing Connect, Edge Homes, Extra Space, Sandlot)",
+  "verdict": "Low yield: most national firms in db lack websites. Stotan El Segundo office confirmed separately on its site.",
+  "date": "2026-12-16"
+ },
+ {
+  "channel": "EDGAR-LAC",
+  "metro": "LAC",
+  "what": "sec.gov browse-edgar State=CA, SIC 6798/6500/6512/6513/6531/6552, then data.sec.gov submissions business address in an LAC city, periodic filing since 2025",
+  "yield": "412 CA filers -> 18 in LAC; new Douglas Emmett, Peakstone Realty Trust, InterGroup; HQ address for Kilroy, Hudson Pacific, Rexford, Macerich, Alexandria, Kennedy-Wilson; Public Storage HQ now Frisco TX",
+  "verdict": "Must-run for any metro: caught a top-10 LA REIT the press pass missed and an HQ relocation.",
+  "date": "2026-12-16"
+ },
+ {
+  "channel": "SITE-LAC",
+  "metro": "LAC",
+  "what": "site_find.py LAC (derived + hand-listed domains, robots AI check, name validation) then hand review",
+  "yield": "236 firm-domain tests; 97 websites recorded, ~55 HQ addresses/ZIPs read off sites (regions corrected); ~30 false generic-domain hits rejected; robots AI-disallow: imtcapital.com, gortikovcapital.com, havenrc.com; bot walls: hiclp.com, linchousing.org, canyonpartners.com",
+  "verdict": "Needed before team pages. Hand review is mandatory: generic names hit unrelated domains.",
+  "date": "2026-12-16"
  }
 ]

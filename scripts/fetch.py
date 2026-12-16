@@ -4,7 +4,8 @@ Fetches each page (cached in scratchpad), prints visible text (truncated) and op
 """
 import sys, os, hashlib, re, subprocess
 from bs4 import BeautifulSoup
-CACHE = '/tmp/claude-0/s/499092863914/scratchpad/cache'
+CACHE = os.environ.get('HCG_CACHE', os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))), 'work', '_cache'))
+os.makedirs(CACHE, exist_ok=True)
 UA = 'Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0 Safari/537.36'
 args = sys.argv[1:]
 links = '--links' in args; args = [a for a in args if a != '--links']

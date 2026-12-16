@@ -90,6 +90,39 @@ def is_local(f, metro):
     return presence(f, metro) in ('HQ', 'Office')
 
 
+def city_region(city, metro):
+    """Sub-region for a city in a metro whose config has 'regions' (e.g. LA); '' if the metro has none or the city is unknown."""
+    m = METROS.get(metro) or {}
+    c = re.sub(r'\s*\(.*\)', '', (city or '').lower()).strip()
+    for reg, cs in (m.get('regions') or {}).items():
+        if c in {x.lower() for x in cs}: return reg
+    return ''
+
+
+def zip_region(z, metro):
+    """Region for a 5-digit ZIP using metros/METRO.json zip_regions; LA-city 900xx ZIPs not listed fall to region_default."""
+    m = METROS.get(metro) or {}; z = (z or '')[:5]
+    for reg, zs in (m.get('zip_regions') or {}).items():
+        if z in zs: return reg
+    return m.get('region_default', '') if z.startswith('900') and m.get('zip_regions') else ''
+
+
+def region(f, metro):
+    """Sub-region of a firm's local presence: stored firm['metros'][metro]['region'] wins (manual override, e.g. Century City ->
+    Westside); else the HQ city if HQ is in the metro; else the first listed location; else the metro's region_default for local firms."""
+    m = METROS.get(metro) or {}
+    if not m.get('regions'): return ''
+    d = (f.get('metros') or {}).get(metro, {})
+    if d.get('region'): return d['region']
+    if f.get('hq_metro') == metro:
+        r = city_region(f.get('hq_city'), metro)
+        if r: return r
+    for loc in splitset(d.get('locations')):
+        r = city_region(loc.split(',')[0], metro)
+        if r: return r
+    return m.get('region_default', '') if d.get('presence') in ('HQ', 'Office') else ''
+
+
 def norm_rec(rec):
     """Accept legacy SLC keys (slc_presence, slc_locations) and flat keys (metro, presence, locations, local_team)."""
     rec = dict(rec)
@@ -98,8 +131,9 @@ def norm_rec(rec):
         if 'slc_presence' in rec: rec['presence'] = rec.pop('slc_presence')
         if 'slc_locations' in rec: rec['locations'] = rec.pop('slc_locations')
     m = rec.pop('metro', None); pr = rec.pop('presence', None); loc = rec.pop('locations', None); lt = rec.pop('local_team', None)
+    rg = rec.pop('region', None)
     if m:
-        d = {}
+        d = {'region': rg} if rg else {}
         if pr: d['presence'] = pr; d['local_team'] = lt or ('Yes' if pr in ('HQ', 'Office') else 'No')
         if loc: d['locations'] = loc
         rec['metros'] = {m: d}
