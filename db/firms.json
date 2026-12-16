@@ -62,7 +62,7 @@
   "size_band": "M (1k–5k units)",
   "size_source": "https://www.walkerdunlop.com/news/170-million-salt-lake-city-financing",
   "functions_seen": "Acquisitions; C-suite; Finance / Accounting",
-  "on_hanley_list": "Yes",
+  "on_hanley_list": "Yes; In CRM",
   "v1_id": "SLC-002",
   "v1_tier": "Tier 1",
   "added_in": "v1c",
@@ -542,7 +542,7 @@
   "size_band": "Unknown",
   "size_source": "",
   "functions_seen": "C-suite",
-  "on_hanley_list": "Yes",
+  "on_hanley_list": "Yes; In CRM",
   "v1_id": "SLC-021",
   "v1_tier": "Tier 1",
   "added_in": "v1c",
@@ -1156,6 +1156,11 @@
    "SLC": {
     "presence": "Portfolio only",
     "local_team": "No"
+   },
+   "LAC": {
+    "presence": "Portfolio only",
+    "local_team": "No",
+    "locations": "Los Angeles (DTLA); Wilmington"
    }
   },
   "business_model": "Syndicator",
@@ -1174,9 +1179,9 @@
   "added_in": "v1c",
   "verification": "Verified",
   "source_url": "https://buildingsaltlake.com/developers-get-tax-credits-for-hundreds-of-new-low-income-units-in-salt-lake-city/",
-  "other_sources": "https://rebusinessonline.com/canterbury-partners-completes-affordable-seniors-housing-community-in-ogden-utah/; https://www.nmhc.org/research-insight/the-nmhc-50/top-50-lists/2026-top-owners/; https://www.nmhc.org/research-insight/the-nmhc-50/top-50-lists/2026-top-synidcators/",
-  "found_by": "S1; S2",
-  "notes": "Tax credit syndicator on SLC LIHTC deal. No Utah office known.",
+  "other_sources": "https://rebusinessonline.com/canterbury-partners-completes-affordable-seniors-housing-community-in-ogden-utah/; https://www.nmhc.org/research-insight/the-nmhc-50/top-50-lists/2026-top-owners/; https://www.nmhc.org/research-insight/the-nmhc-50/top-50-lists/2026-top-synidcators/; https://prnewswire.com/news-releases/the-richman-group-affordable-housing-corp-opens-largest-housing-development-for-unhoused-in-la-302183216.html; https://prnewswire.com/news-releases/the-richman-group-and-brilliant-corners-announce-grand-opening-of-las-palmas-apartments-302264875.html",
+  "found_by": "S1; S2; INDEP-LAC",
+  "notes": "Tax credit syndicator on SLC LIHTC deal. No Utah office known. | LAC: LIHTC developer/syndicator: Weingart Tower 1, 275u for formerly unhoused, DTLA (2024-06); Las Palmas, 53u supportive housing, Wilmington (2024-10). LA office not confirmed.",
   "last_checked": "2026-12-04"
  },
  {
@@ -1205,7 +1210,7 @@
   "size_band": "M ($500M–2B AUM)",
   "size_source": "https://sixridgepartners.com/",
   "functions_seen": "Asset Management; C-suite; Capital Markets / IR; Finance / Accounting",
-  "on_hanley_list": "Yes",
+  "on_hanley_list": "Yes; In CRM",
   "v1_id": "SLC-042",
   "v1_tier": "Tier 1",
   "added_in": "v1c",
@@ -1242,7 +1247,7 @@
   "size_band": "XL (15k+ units)",
   "size_source": "https://www.nmhc.org/research-insight/the-nmhc-50/top-50-lists/2026-top-owners/",
   "functions_seen": "C-suite; Capital Markets / IR; Finance / Accounting; Portfolio / Fund Mgmt",
-  "on_hanley_list": "Yes",
+  "on_hanley_list": "Yes; In CRM",
   "v1_id": "SLC-043",
   "v1_tier": "Tier 2",
   "added_in": "v1c",
@@ -1646,7 +1651,7 @@
   "size_band": "XL (15k+ units)",
   "size_source": "https://www.nmhc.org/research-insight/the-nmhc-50/top-50-lists/2026-top-owners/",
   "functions_seen": "",
-  "on_hanley_list": "Yes",
+  "on_hanley_list": "Yes; In CRM",
   "v1_id": "SLC-062",
   "v1_tier": "Tier 2",
   "added_in": "v1c",
@@ -2088,7 +2093,7 @@
   "size_band": "L (5k–15k units)",
   "size_source": "https://www.multifamilybiz.com/pressreleases/2881/peak_capital_partners_acquires_330unit_apartment_c",
   "functions_seen": "Asset Management; C-suite; Capital Markets / IR; Finance / Accounting",
-  "on_hanley_list": "Yes",
+  "on_hanley_list": "Yes; In CRM",
   "v1_id": "SLC-082",
   "v1_tier": "Tier 1",
   "added_in": "v1c",
@@ -2157,7 +2162,8 @@
    "LAC": {
     "presence": "HQ",
     "local_team": "Yes",
-    "locations": "Los Angeles"
+    "locations": "Los Angeles",
+    "region": "San Fernando Valley & North County"
    }
   },
   "business_model": "Syndicator; Fund Manager / PE",
@@ -2177,8 +2183,8 @@
   "verification": "Verified",
   "source_url": "https://rebusinessonline.com/gelt-venture-partners-buys-117-unit-drexler-townhomes-in-lehi-utah/",
   "other_sources": "https://rebusinessonline.com/gelt-venture-partners-buys-142-unit-apartment-community-in-american-fork-utah/; https://rebusinessonline.com/gelt-ventures-sells-3999-unit-self-storage-portfolio-in-tennessee-and-mississippi/; https://rebusinessonline.com/gelt-ventures-sells-677-unit-south-pasadena-storage-in-california/; https://rebusinessonline.com/gelt-buys-149-unit-apartment-property-in-studio-city-california-for-76m/; https://rebusinessonline.com/gelt-acquires-volta-on-pine-apartment-property-in-downtown-long-beach-for-156m/",
-  "found_by": "S2; S9; SEED-LAC; REB-LAC",
-  "notes": "Alvera at the Meadows 142 units American Fork (2025); Drexler Townhomes 117 units Lehi (2026).  (LA) | HQ LA area (Tarzana) per press coverage snippet | v1.c: HQ confirmed on own site (https://www.geltventurepartners.com/). | LAC REB: LA-based MF investor (Gelt Ventures).",
+  "found_by": "S2; S9; SEED-LAC; REB-LAC; INDEP-LAC",
+  "notes": "Alvera at the Meadows 142 units American Fork (2025); Drexler Townhomes 117 units Lehi (2026).  (LA) | HQ LA area (Tarzana) per press coverage snippet | v1.c: HQ confirmed on own site (https://www.geltventurepartners.com/). | LAC REB: LA-based MF investor (Gelt Ventures). | Region: Tarzana per press coverage.",
   "last_checked": "2026-12-16"
  },
  {
@@ -2784,6 +2790,12 @@
     "presence": "Office",
     "locations": "Provo (Salt Lake City office, 180 N University Ave)",
     "local_team": "Yes"
+   },
+   "LAC": {
+    "presence": "Office",
+    "local_team": "Yes",
+    "locations": "Los Angeles",
+    "region": "Westside"
    }
   },
   "business_model": "Developer",
@@ -2802,9 +2814,9 @@
   "added_in": "v1c",
   "verification": "Verified",
   "source_url": "https://woodpartners.com/wood-partners-expands-upscale-living-options-in-salt-lake-city-with-alta-vista",
-  "other_sources": "https://buildingsaltlake.com/in-pictures-downtown-construction-update-see-the-latest-from-the-air-and-the-street/; https://www.woodpartners.com/office/salt-lake-city/; https://www.woodpartners.com/contact/",
-  "found_by": "S1; S2; S7; S9",
-  "notes": "Alta Vista 304 units Lehi (2025); earlier Gateway 505 SLC. Release says multiple Utah projects in pipeline - check for SLC office (Tier 2) | Search snippet: Alta Vista release quotes a Director of Development, Utah -> possible Utah team (Tier 2). Confirm Phase 4 | Upgraded Tier 3 -> Tier 2: own site lists Salt Lake City office at Provo address; regional EMD oversees development, finance, construction and asset management for Central region | S9: REEP-WP Gateway TAB JV owns Gateway (565 W 100 S) | v1.c: HQ confirmed on own site (https://www.woodpartners.com/contact/).",
+  "other_sources": "https://buildingsaltlake.com/in-pictures-downtown-construction-update-see-the-latest-from-the-air-and-the-street/; https://www.woodpartners.com/office/salt-lake-city/; https://www.woodpartners.com/contact/; https://www.woodpartners.com/office/los-angeles/",
+  "found_by": "S1; S2; S7; S9; INDEP-LAC",
+  "notes": "Alta Vista 304 units Lehi (2025); earlier Gateway 505 SLC. Release says multiple Utah projects in pipeline - check for SLC office (Tier 2) | Search snippet: Alta Vista release quotes a Director of Development, Utah -> possible Utah team (Tier 2). Confirm Phase 4 | Upgraded Tier 3 -> Tier 2: own site lists Salt Lake City office at Provo address; regional EMD oversees development, finance, construction and asset management for Central region | S9: REEP-WP Gateway TAB JV owns Gateway (565 W 100 S) | v1.c: HQ confirmed on own site (https://www.woodpartners.com/contact/). | LAC: Site: Los Angeles office, 8929 S. Sepulveda Blvd Ste 308, Los Angeles 90064.",
   "last_checked": "2026-12-04"
  },
  {
@@ -2943,7 +2955,7 @@
   "size_band": "M ($500M–2B AUM)",
   "size_source": "SelectLeaders VP of Asset Management posting (firm self-description)",
   "functions_seen": "Acquisitions; Asset Management; Finance / Accounting",
-  "on_hanley_list": "",
+  "on_hanley_list": "In CRM",
   "v1_id": "SLC-119",
   "v1_tier": "Tier 1",
   "added_in": "v1c",
@@ -3377,7 +3389,7 @@
   "size_band": "Unknown",
   "size_source": "",
   "functions_seen": "C-suite; Capital Markets / IR; Finance / Accounting",
-  "on_hanley_list": "",
+  "on_hanley_list": "In CRM",
   "v1_id": "SLC-130",
   "v1_tier": "Tier 1",
   "added_in": "v1c",
@@ -3485,7 +3497,7 @@
   "size_band": "Unknown",
   "size_source": "",
   "functions_seen": "Acquisitions; Asset Management; C-suite; Capital Markets / IR; Finance / Accounting",
-  "on_hanley_list": "Yes",
+  "on_hanley_list": "Yes; In CRM",
   "v1_id": "SLC-133",
   "v1_tier": "Tier 1",
   "added_in": "v1c",
@@ -3594,7 +3606,7 @@
   "size_band": "Unknown",
   "size_source": "",
   "functions_seen": "C-suite; Finance / Accounting",
-  "on_hanley_list": "Yes",
+  "on_hanley_list": "Yes; In CRM",
   "v1_id": "SLC-136",
   "v1_tier": "Tier 1",
   "added_in": "v1c",
@@ -4051,6 +4063,12 @@
     "presence": "Office",
     "locations": "Salt Lake City",
     "local_team": "Yes"
+   },
+   "LAC": {
+    "presence": "Office",
+    "local_team": "Yes",
+    "locations": "Los Angeles",
+    "region": "LA city, area not confirmed"
    }
   },
   "business_model": "Developer; Owner-Operator; Fund Manager / PE",
@@ -4067,11 +4085,11 @@
   "v1_id": "SLC-149",
   "v1_tier": "Tier 2",
   "added_in": "v1c",
-  "verification": "Partial",
+  "verification": "Verified",
   "source_url": "https://millcreekplaces.com/2023/08/mill-creek-announces-expansion-into-utah-market/",
-  "other_sources": "",
-  "found_by": "S5",
-  "notes": "Aug 2023: expansion into Utah with a Salt Lake City regional office. National developer/owner-operator/investment manager. HQ city from own knowledge - confirm in Phase 4. Utah projects to confirm.",
+  "other_sources": "https://millcreekplaces.com/Ryan-Guthrie/",
+  "found_by": "S5; INDEP-LAC",
+  "notes": "Aug 2023: expansion into Utah with a Salt Lake City regional office. National developer/owner-operator/investment manager. HQ city from own knowledge - confirm in Phase 4. Utah projects to confirm. | LAC: Site team page: Senior Managing Director of Development for Mill Creek's Los Angeles office (no street address on the page).",
   "last_checked": "2026-12-04"
  },
  {
@@ -4407,7 +4425,7 @@
   "size_band": "Unknown",
   "size_source": "",
   "functions_seen": "",
-  "on_hanley_list": "",
+  "on_hanley_list": "In CRM",
   "v1_id": "SLC-157",
   "v1_tier": "Tier 1",
   "added_in": "v1c",
@@ -4701,7 +4719,7 @@
   "size_band": "Unknown",
   "size_source": "",
   "functions_seen": "",
-  "on_hanley_list": "",
+  "on_hanley_list": "In CRM",
   "v1_id": "SLC-118",
   "v1_tier": "Tier 3",
   "added_in": "v1c",
@@ -5214,7 +5232,7 @@
   "size_band": "Unknown",
   "size_source": "",
   "functions_seen": "",
-  "on_hanley_list": "Yes",
+  "on_hanley_list": "Yes; In CRM",
   "v1_id": "SLC-175",
   "v1_tier": "Tier 1",
   "added_in": "v1c",
@@ -5359,7 +5377,7 @@
   "size_band": "",
   "size_source": "",
   "functions_seen": "",
-  "on_hanley_list": "Yes",
+  "on_hanley_list": "Yes; In CRM",
   "v1_id": "",
   "v1_tier": "",
   "added_in": "v2",
@@ -5940,7 +5958,7 @@
   "size_band": "",
   "size_source": "",
   "functions_seen": "",
-  "on_hanley_list": "",
+  "on_hanley_list": "In CRM",
   "v1_id": "",
   "v1_tier": "",
   "added_in": "v2",
@@ -6048,7 +6066,7 @@
   "size_band": "",
   "size_source": "",
   "functions_seen": "",
-  "on_hanley_list": "",
+  "on_hanley_list": "In CRM",
   "v1_id": "",
   "v1_tier": "",
   "added_in": "v2",
@@ -6216,6 +6234,12 @@
    "SLC": {
     "presence": "Portfolio only",
     "local_team": "No"
+   },
+   "LAC": {
+    "presence": "Office",
+    "local_team": "Yes",
+    "locations": "Los Angeles",
+    "region": "Westside"
    }
   },
   "business_model": "Institutional Investor; Fund Manager / PE; Lender / Debt Fund",
@@ -6228,15 +6252,15 @@
   "size_band": "",
   "size_source": "",
   "functions_seen": "",
-  "on_hanley_list": "Yes",
+  "on_hanley_list": "Yes; In CRM",
   "v1_id": "",
   "v1_tier": "",
   "added_in": "v2",
   "verification": "Partial",
   "source_url": "https://rebusinessonline.com/pgim-dakota-pacific-to-develop-450000-sf-spec-industrial-project-in-salt-lake-city/",
-  "other_sources": "https://rebusinessonline.com/pgim-real-estate-provides-18-5m-mezzanine-loan-for-mixed-use-portfolio-in-layton-utah/",
-  "found_by": "V2-REB",
-  "notes": "V2 (REB): JV with Dakota Pacific, 450k SF SLC spec industrial (2026); mezz loan Layton. On Hanley list (was v1 lead).",
+  "other_sources": "https://rebusinessonline.com/pgim-real-estate-provides-18-5m-mezzanine-loan-for-mixed-use-portfolio-in-layton-utah/; https://www.pgim.com/us/en/financing/private-credit/working-with-us/locations-regions/los-angeles",
+  "found_by": "V2-REB; INDEP-LAC",
+  "notes": "V2 (REB): JV with Dakota Pacific, 450k SF SLC spec industrial (2026); mezz loan Layton. On Hanley list (was v1 lead). | LAC: PGIM Los Angeles office, 2029 Century Park East Ste 860 (Century City), founded 2008; page is PGIM private credit, real estate staffing there not confirmed on an opened page.",
   "last_checked": "2026-12-10"
  },
  {
@@ -6300,7 +6324,7 @@
   "size_band": "",
   "size_source": "",
   "functions_seen": "",
-  "on_hanley_list": "",
+  "on_hanley_list": "In CRM",
   "v1_id": "",
   "v1_tier": "",
   "added_in": "v2",
@@ -6699,7 +6723,8 @@
    "LAC": {
     "presence": "HQ",
     "local_team": "Yes",
-    "locations": "Los Angeles"
+    "locations": "Los Angeles",
+    "region": "Central LA"
    }
   },
   "business_model": "Fund Manager / PE",
@@ -6719,8 +6744,8 @@
   "verification": "Partial",
   "source_url": "https://rebusinessonline.com/j-p-morgan-starwood-provide-2b-in-financing-for-data-center-project-near-salt-lake-city/",
   "other_sources": "https://rebusinessonline.com/finmarc-purchases-twin-office-towers-in-northern-virginia-for-77-5m/; https://rebusinessonline.com/virgin-hotels-to-anchor-5b-centennial-yards-development-in-downtown-atlanta/; https://rebusinessonline.com/cim-group-provides-154m-loan-to-blackstone-for-refinancing-of-miamicentral-office-towers/; https://www.cim.com/; https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=908311",
-  "found_by": "V2-REB; SEED-LAC; REB-LAC; EDGAR-LAC",
-  "notes": "V2 (REB): Partner with Novva on SLC data center campus ($2B financing, 2025). | LAC REB: LA-based; frequent REB lender/owner. | CIM-managed public REIT Creative Media & Community Trust (CMCT), 4700 Wilshire Blvd (EDGAR).",
+  "found_by": "V2-REB; SEED-LAC; REB-LAC; EDGAR-LAC; INDEP-LAC",
+  "notes": "V2 (REB): Partner with Novva on SLC data center campus ($2B financing, 2025). | LAC REB: LA-based; frequent REB lender/owner. | CIM-managed public REIT Creative Media & Community Trust (CMCT), 4700 Wilshire Blvd (EDGAR). | Region: EDGAR business address 4700 Wilshire Blvd (Mid-Wilshire).",
   "last_checked": "2026-12-16"
  },
  {
@@ -6964,7 +6989,7 @@
   "size_band": "",
   "size_source": "",
   "functions_seen": "",
-  "on_hanley_list": "",
+  "on_hanley_list": "In CRM",
   "v1_id": "",
   "v1_tier": "",
   "added_in": "v2",
@@ -7264,7 +7289,7 @@
   "size_band": "",
   "size_source": "",
   "functions_seen": "",
-  "on_hanley_list": "Yes",
+  "on_hanley_list": "Yes; In CRM",
   "v1_id": "",
   "v1_tier": "",
   "added_in": "v2",
@@ -7336,7 +7361,7 @@
   "size_band": "",
   "size_source": "",
   "functions_seen": "",
-  "on_hanley_list": "",
+  "on_hanley_list": "In CRM",
   "v1_id": "",
   "v1_tier": "",
   "added_in": "v2",
@@ -8179,7 +8204,9 @@
   "metros": {
    "LAC": {
     "presence": "HQ",
-    "local_team": "Yes"
+    "local_team": "Yes",
+    "region": "Central LA",
+    "hq_zip": "90048"
    }
   },
   "business_model": "Owner-Operator",
@@ -8200,8 +8227,8 @@
   "verification": "Partial",
   "source_url": "https://rebusinessonline.com/decron-properties-acquires-apartment-property-in-los-angeles-for-114m/",
   "other_sources": "https://rebusinessonline.com/decron-properties-receives-14m-loan-for-refinancing-of-los-angeles-retail-center/; https://rebusinessonline.com/decron-properties-acquires-334-unit-citizen-house-pflugerville-apartments-in-metro-austin/; https://labusinessjournal.com/featured/decron-pays-114m-for-miracle-mile-complex/; https://labusinessjournal.com/real-estate/decron-lands-financing/; https://www.decron.com/",
-  "found_by": "REB-LAC; LABJ-LAC",
-  "notes": "LAC REB (Central LA HQ): LA-based; 5550 Wilshire 163u $114M (2026); Playa Lincoln retail refi (2026). | LAC LABJ: Miracle Mile complex $114M, first hometown MF buy in two years (2026-09); River Ranch Simi Valley 398u ~$83M financing (2026-03).",
+  "found_by": "REB-LAC; LABJ-LAC; INDEP-LAC",
+  "notes": "LAC REB (Central LA HQ): LA-based; 5550 Wilshire 163u $114M (2026); Playa Lincoln retail refi (2026). | LAC LABJ: Miracle Mile complex $114M, first hometown MF buy in two years (2026-09); River Ranch Simi Valley 398u ~$83M financing (2026-03). | Region: firm site contact page, 6222 Wilshire Blvd Ste 400, Los Angeles 90048.",
   "last_checked": "2026-12-16"
  },
  {
@@ -10323,15 +10350,10 @@
   "aliases": "",
   "website": "https://www.squarehousecapital.com/",
   "parent_company": "",
-  "hq_city": "Los Angeles",
-  "hq_state": "CA",
-  "hq_metro": "LAC",
-  "metros": {
-   "LAC": {
-    "presence": "HQ",
-    "local_team": "Yes"
-   }
-  },
+  "hq_city": "New York",
+  "hq_state": "NY",
+  "hq_metro": "NY",
+  "metros": {},
   "business_model": "Owner-Operator",
   "primary_asset_class": "",
   "asset_classes": "Multifamily",
@@ -10351,7 +10373,7 @@
   "source_url": "https://rebusinessonline.com/newmark-arranges-sale-of-156-unit-radius-on-grove-apartments-in-austin/",
   "other_sources": "https://www.squarehousecapital.com/",
   "found_by": "REB-LAC",
-  "notes": "LAC REB (Central LA HQ): LA-based value-add buyer, Radius on Grove Austin (2022).",
+  "notes": "LAC REB (Central LA HQ): LA-based value-add buyer, Radius on Grove Austin (2022). | Site lists only 15 West 38th St, New York (2026-12); 2022 REB \"LA-based\" superseded; no LA asset found -> off the LA list.",
   "last_checked": "2026-12-16"
  },
  {
@@ -12153,7 +12175,8 @@
   "metros": {
    "LAC": {
     "presence": "HQ",
-    "local_team": "Yes"
+    "local_team": "Yes",
+    "region": "Central LA"
    }
   },
   "business_model": "Owner-Operator",
@@ -12174,8 +12197,8 @@
   "verification": "Partial",
   "source_url": "https://rebusinessonline.com/hankey-investment-barker-pacific-buy-sunset-media-center-in-los-angeles-for-61m/",
   "other_sources": "https://labusinessjournal.com/real-estate/sunset-media-sold/",
-  "found_by": "REB-LAC; LABJ-LAC",
-  "notes": "LAC REB (Central LA deals): Sunset Media Center $61M with Barker Pacific (2026). Hankey Group affiliate (Hankey Capital = lending arm). HQ city from prior knowledge, not the post: confirm on firm site. | LAC LABJ: Sunset Media Center Echo Park 22-story office $61M from Kilroy, JV with Barker Pacific (2026-01). | HQ check: Firm site hiclp.com is behind Cloudflare (skipped). Directory lists 4751 Wilshire Blvd (Koreatown); not opened. Unconfirmed.",
+  "found_by": "REB-LAC; LABJ-LAC; INDEP-LAC",
+  "notes": "LAC REB (Central LA deals): Sunset Media Center $61M with Barker Pacific (2026). Hankey Group affiliate (Hankey Capital = lending arm). HQ city from prior knowledge, not the post: confirm on firm site. | LAC LABJ: Sunset Media Center Echo Park 22-story office $61M from Kilroy, JV with Barker Pacific (2026-01). | HQ check: Firm site hiclp.com is behind Cloudflare (skipped). Directory lists 4751 Wilshire Blvd (Koreatown); not opened. Unconfirmed. | Region: directory address 4751 Wilshire Blvd (Koreatown); HQ still unconfirmed on a primary source.",
   "last_checked": "2026-12-16"
  },
  {
@@ -12190,7 +12213,8 @@
   "metros": {
    "LAC": {
     "presence": "HQ",
-    "local_team": "Yes"
+    "local_team": "Yes",
+    "region": "Central LA"
    }
   },
   "business_model": "Owner-Operator; Developer",
@@ -12211,8 +12235,8 @@
   "verification": "Partial",
   "source_url": "https://rebusinessonline.com/kennedy-wilson-jamison-plan-to-develop-4000-affordable-housing-units-in-los-angeles/",
   "other_sources": "https://labusinessjournal.com/featured/power-play-five-women-run-jamison/",
-  "found_by": "REB-LAC; LABJ-LAC",
-  "notes": "LAC REB (Central LA deals): Koreatown-based owner; 4,000 affordable units plan with Kennedy Wilson (2026). | HQ confirmed by LABJ excerpt (\"Koreatown-based multifamily developer Jamison Properties LP (family entity)\").",
+  "found_by": "REB-LAC; LABJ-LAC; INDEP-LAC",
+  "notes": "LAC REB (Central LA deals): Koreatown-based owner; 4,000 affordable units plan with Kennedy Wilson (2026). | HQ confirmed by LABJ excerpt (\"Koreatown-based multifamily developer Jamison Properties LP (family entity)\"). | Region: LABJ \"Koreatown-based\".",
   "last_checked": "2026-12-16"
  },
  {
@@ -14021,7 +14045,8 @@
   "metros": {
    "LAC": {
     "presence": "HQ",
-    "local_team": "Yes"
+    "local_team": "Yes",
+    "region": "Central LA"
    }
   },
   "business_model": "Owner-Operator",
@@ -14042,8 +14067,8 @@
   "verification": "Partial",
   "source_url": "https://rebusinessonline.com/cbre-arranges-29m-sale-of-medical-office-building-in-long-beach-california/",
   "other_sources": "https://labusinessjournal.com/real-estate/jamison-starts-mixed-use-conversion/",
-  "found_by": "REB-LAC; LABJ-LAC",
-  "notes": "LAC REB (Other regions deals): Long Beach MOB $29M (2023). Jamison family entity (see Jamison Services). | HQ confirmed by LABJ excerpt (\"Koreatown-based Jamison Properties LP\").",
+  "found_by": "REB-LAC; LABJ-LAC; INDEP-LAC",
+  "notes": "LAC REB (Other regions deals): Long Beach MOB $29M (2023). Jamison family entity (see Jamison Services). | HQ confirmed by LABJ excerpt (\"Koreatown-based Jamison Properties LP\"). | Region: LABJ \"Koreatown-based\".",
   "last_checked": "2026-12-16"
  },
  {
@@ -16179,7 +16204,8 @@
   "metros": {
    "LAC": {
     "presence": "HQ",
-    "local_team": "Yes"
+    "local_team": "Yes",
+    "region": "Central LA"
    }
   },
   "business_model": "Developer",
@@ -16200,8 +16226,8 @@
   "verification": "Partial",
   "source_url": "https://labusinessjournal.com/special-reports/whos-who-in-real-estate-kacy-keys/",
   "other_sources": "",
-  "found_by": "LABJ-LAC",
-  "notes": "LAC LABJ/LBBJ: Mid-City-based; founded 2019 by Kacy Keys; JV-with-landowner model (1601 Vine, The Vermont, The Clark).",
+  "found_by": "LABJ-LAC; INDEP-LAC",
+  "notes": "LAC LABJ/LBBJ: Mid-City-based; founded 2019 by Kacy Keys; JV-with-landowner model (1601 Vine, The Vermont, The Clark). | Region: LABJ \"Mid-City-based\".",
   "last_checked": "2026-12-16"
  },
  {
@@ -16216,7 +16242,8 @@
   "metros": {
    "LAC": {
     "presence": "HQ",
-    "local_team": "Yes"
+    "local_team": "Yes",
+    "region": "Central LA"
    }
   },
   "business_model": "Developer",
@@ -16237,8 +16264,8 @@
   "verification": "Partial",
   "source_url": "https://labusinessjournal.com/real-estate/visionary-developments-lands-project-financing/",
   "other_sources": "https://www.visionary-developments.com/",
-  "found_by": "LABJ-LAC",
-  "notes": "LAC LABJ/LBBJ: Echo Park-based; $46.6M construction financing for first affordable project, The Court Residences (2025-09).",
+  "found_by": "LABJ-LAC; INDEP-LAC",
+  "notes": "LAC LABJ/LBBJ: Echo Park-based; $46.6M construction financing for first affordable project, The Court Residences (2025-09). | Region: LABJ \"Echo Park-based\".",
   "last_checked": "2026-12-16"
  },
  {

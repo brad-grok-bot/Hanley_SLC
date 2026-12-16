@@ -528,5 +528,8 @@
    "90305"
   ]
  },
- "zip_regions_note": "ZIP -> region for addresses whose city is Los Angeles (or ambiguous); any other 900xx LA-city ZIP is Central LA. Used to set firm metros.LAC.region from SEC roster / Form D / site-footer ZIPs."
+ "zip_regions_note": "ZIP -> region for addresses whose city is Los Angeles (or ambiguous); any other 900xx LA-city ZIP is Central LA. Used to set firm metros.LAC.region from SEC roster / Form D / site-footer ZIPs.",
+ "core_city": "Los Angeles",
+ "region_unconfirmed": "LA city, area not confirmed",
+ "region_unconfirmed_note": "HQ city is Los Angeles but no street address/ZIP or neighborhood was found on a public source; shown as its own bucket instead of defaulting to Central LA."
 }

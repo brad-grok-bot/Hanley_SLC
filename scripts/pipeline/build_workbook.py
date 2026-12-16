@@ -11,6 +11,7 @@ from common import hcg, metro
 ROOT = os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
 CODE = sys.argv[1]; MC = metro(CODE); M = MC.get('short', CODE)  # display label, e.g. LAC -> 'LA'
 REG = bool(MC.get('regions')); o = 1 if REG else 0  # metros split into sub-regions get a Region column
+REGS = list(MC.get('regions') or {}) + ([MC['region_unconfirmed']] if MC.get('region_unconfirmed') else [])  # incl. 'area not confirmed' bucket
 DATE = sys.argv[2] if len(sys.argv) > 2 else hcg.TODAY
 OUTX = os.path.join(ROOT, 'output', f'HCG_{CODE}_Firm_Database_{DATE}.xlsx')
 firms = [f for f in hcg.load('firms') if hcg.presence(f, CODE) != 'None']
@@ -148,7 +149,7 @@ R = [
  ('RIA / wealth distribution (retail capital)', 'Business model contains Non-traded REIT / DST or Syndicator', [('$I', '*Non-traded REIT*')], [[('$F', 'Capital Markets / IR')]], 'Function = Capital Markets / IR'),
 ]
 if REG:
-    R += [(f'Local bench in {r}', f'Firms: Region = {r}; then Primary asset class / Business model', [('@C', r)], [[('@C', r)]], f'Firm region = {r}') for r in MC['regions']]
+    R += [(f'Local bench in {r}', f'Firms: Region = {r}; then Primary asset class / Business model', [('@C', r)], [[('@C', r)]], f'Firm region = {r}') for r in REGS]
 for name, how, crit, alts, pf in R:
     ws.append([name, how, cf(crit), ca(crit), pf, cp(alts)])
 for row in ws.iter_rows(min_row=4, max_row=ws.max_row):
@@ -192,7 +193,7 @@ KC = [('Firms in database', '=COUNTA(Firms!A:A)-1'),
       (f'Signals since {cut24}', '=COUNTIF(Signals!A:A,">="&DATE(%s,%s,%s))' % tuple(int(x) for x in cut24.split('-')))]
 if REG:
     KC += [('Local firms by region (HQ or office)', '')] + [(f'  {r}', '=' + '+'.join(f'COUNTIFS(Firms!B:B,{loc},Firms!C:C,"{r}")' for loc in LOCAL))
-                                                       for r in MC['regions']]
+                                                       for r in REGS]
 for k, v in KC:
     ws.append([k, v]); ws.cell(ws.max_row, 1).font = FONT; ws.cell(ws.max_row, 2).font = BOLD
 ws.append([])

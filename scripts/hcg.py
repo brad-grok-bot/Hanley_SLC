@@ -109,11 +109,14 @@ def zip_region(z, metro):
 
 def region(f, metro):
     """Sub-region of a firm's local presence: stored firm['metros'][metro]['region'] wins (manual override, e.g. Century City ->
-    Westside); else the HQ city if HQ is in the metro; else the first listed location; else the metro's region_default for local firms."""
+    Westside); else, for an HQ in the metro's core_city with no ZIP, region_unconfirmed if the config has one; else the HQ city if HQ is in the metro; else the first listed location; else the metro's region_default for local firms."""
     m = METROS.get(metro) or {}
     if not m.get('regions'): return ''
     d = (f.get('metros') or {}).get(metro, {})
     if d.get('region'): return d['region']
+    if (m.get('region_unconfirmed') and f.get('hq_metro') == metro and d.get('presence') == 'HQ' and not d.get('hq_zip')
+            and (f.get('hq_city') or '').strip().lower() == (m.get('core_city') or '').lower()):
+        return m['region_unconfirmed']  # core city with no address found: don't guess the neighborhood
     if f.get('hq_metro') == metro:
         r = city_region(f.get('hq_city'), metro)
         if r: return r
