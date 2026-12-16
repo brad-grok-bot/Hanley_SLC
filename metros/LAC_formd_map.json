@@ -158,5 +158,20 @@
   "address": "2829 TOWNSGATE",
   "name": "(?i)artes",
   "firm": "Artes Capital"
+ },
+ {
+  "address": "2424 HUNTINGTON",
+  "name": "(?i)WT Realty",
+  "firm": "WT Realty Group"
+ },
+ {
+  "address": "100 N(ORTH)? CITRUS",
+  "name": "(?i)Williams Capital",
+  "firm": "Williams Capital Group"
+ },
+ {
+  "address": "77 LAS TUNAS",
+  "name": "(?i)IBIS",
+  "firm": "IBIS Financial"
  }
 ]

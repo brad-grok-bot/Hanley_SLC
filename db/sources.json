@@ -92,5 +92,14 @@
   "verdict": "Worth doing last: the CRM surfaced ~16 LA firms the public pass missed (mostly quiet private owners with little trade-press flow). Most CRM names are national managers, banks, brokers and SLC firms. CRM duplicates seen: Hunt Capital Partners (2), Stockdale Capital Partners (2), McCarthy Cook (2), IRA Capital (2), Dalfen Industrial (2), Buchanan Street (2).",
   "blocked": "robots AI-disallow: frontrange.co, iqhq.com, maxbenjamin.com, westlakerealty.com, wilshire.com",
   "date": "2026-12-16"
+ },
+ {
+  "channel": "THIN-LAC",
+  "metro": "LAC",
+  "what": "Thin-area pass (Gateway, Long Beach/Harbor, SGV east of Pasadena, Santa Clarita/Antelope Valley, interior SFV): LB Post + LB Business Journal WP API (real estate + development) and full articles; The Signal (signalscv.com) Business category (758 posts since 2024-06) and deal articles; firm-site address checks (curl + Playwright, robots-checked); targeted web searches; Form D thin-city issuers; placement pass on the 41 'LA city, area not confirmed' firms",
+  "yield": "19 new firms (15 HQ: Watson Land, Continental Development, Paragon Commercial, Overton Moore, Jerico, Pacific6, J.F. Shea, Arteco, Williams Homes, MHC Capital, WT Realty, Williams Capital, IBIS Financial, Montage, HSJ; 1 office: New Urban West; 3 portfolio only: Covington Group (Palmdale/Santa Clarita), Intracorp Homes, Intercontinental RE); CenterCal corrected to Costa Mesa HQ with El Segundo office; Muinzer corrected to Indiana HQ with LA office; Redcar placed in Santa Monica; 59 people from new team pages; 13 thin-area signals",
+  "verdict": "Worth it but low yield: these submarkets hold few institutional RE HQs; most capital there is out-of-area owners (Portfolio only). Local outlets that allow AI fetch (LB Post, LBBJ, The Signal) give names but excerpts rarely do, so open the articles. Most 'area not confirmed' LA firms post no street address anywhere public: only 2 of 41 resolved",
+  "blocked": "robots AI disallow: avpress.com, hometownstation.com, scvnews.com, dailybreeze.com, ocbj.com, intracorphomes.com, faring.com; bot wall: commercialsearch.com, cbre.com press release. Pasadena Now and valley.labusinessjournal.com APIs returned ~nothing since 2024-06",
+  "date": "2026-12-16"
  }
 ]
