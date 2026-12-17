@@ -25,6 +25,17 @@ cut24 = (datetime.date.fromisoformat(DATE) - datetime.timedelta(days=730)).isofo
 byid = {f['firm_id']: f for f in firms}
 
 ST = MC['state_name']; MN = MC['name']
+# v1.3a (Hanley: 'a mix of MF and commercial'): residential rental vs commercial, from the firm's asset classes
+MFSET = hcg.ASSET_TABS['Multifamily']
+COMSET = {'Office', 'Industrial', 'Retail', 'Hospitality', 'Medical office', 'Self-storage', 'Data center', 'Net lease', 'Mixed-use'}
+MIXV = ['MF + Commercial', 'MF only', 'Commercial only', 'Diversified (not broken out)', 'Other']
+def mix(f):
+    cls = set(hcg.splitset(f['asset_classes'])) | {hcg.primary_asset(f)}
+    m, c = bool(cls & MFSET), bool(cls & COMSET)
+    if m and c: return MIXV[0]
+    if m: return MIXV[1]
+    if c: return MIXV[2]
+    return MIXV[3] if 'Diversified' in cls else (MIXV[4] if cls - {''} else '')
 def presence_label(f):
     p = hcg.presence(f, CODE)
     if p == 'HQ': return f'HQ in {M} area' if f['hq_metro'] == CODE else f'HQ elsewhere in {ST}'
@@ -60,10 +71,10 @@ def sheet(name, header, rows, widths, wrap=()):
     return ws
 
 # ---- Firms (v1.1 layout per Hanley: clean asset-class dropdown, his columns first, admin columns grouped/hidden at far right)
-FH = ['Firm', f'{M} presence'] + (['Region'] if REG else []) + ['Use for', 'Primary asset class', 'Also invests in', 'People found', 'Functions found', 'Website',
+FH = ['Firm', f'{M} presence'] + (['Region'] if REG else []) + ['Use for', 'Primary asset class', 'Also invests in', 'MF / Commercial', 'People found', 'Functions found', 'Website',
       'Business model', 'Multifamily focus', 'Size', 'HQ', 'Signals (24 mo)', 'Latest signal', 'On Hanley list',
       'Manages only (no investing)', 'Summary', 'Source', 'Verification', 'Firm ID', 'Last checked']
-FW = [34, 22] + ([24] if REG else []) + [12, 20, 30, 9, 34, 30, 30, 12, 18, 20, 9, 60, 9, 12, 60, 40, 11, 11, 11]
+FW = [34, 22] + ([24] if REG else []) + [12, 20, 30, 18, 9, 34, 30, 30, 12, 18, 20, 9, 60, 9, 12, 60, 40, 11, 11, 11]
 ADMIN = 3  # last N columns are admin (Verification, Firm ID, Last checked): grouped and collapsed
 frows = []
 for f in firms:
@@ -71,13 +82,13 @@ for f in firms:
     latest = ss[0] if ss else None; prim = hcg.primary_asset(f)
     also = '; '.join(a for a in hcg.splitset(f['asset_classes']) if a != prim and not (prim == 'Multifamily' and a == 'Affordable housing'))
     if prim == 'Multifamily' and 'Affordable housing' in f['asset_classes']: also = ('Affordable housing; ' + also).strip('; ')
-    frows.append([f['firm_name'], pl] + ([hcg.region(f, CODE)] if REG else []) + ['Talent + BD' if hcg.is_local(f, CODE) else 'BD only', prim, also,
+    frows.append([f['firm_name'], pl] + ([hcg.region(f, CODE)] if REG else []) + ['Talent + BD' if hcg.is_local(f, CODE) else 'BD only', prim, also, mix(f),
                   pc.get(f['firm_id'], 0), f['functions_seen'], f['website'], f['business_model'], f['multifamily_focus'],
                   '' if f['size_band'] in ('', 'Unknown') else f['size_band'], ', '.join(x for x in (f['hq_city'], f['hq_state']) if x), len(ss),
                   f"{latest['date']} {latest['signal_type']}: {latest['headline'][:110]}" if latest else '',
                   f['on_hanley_list'] or '', 'Yes' if hcg.manages_only(f) else '', summary(f), f['source_url'],
                   f['verification'], f['firm_id'], f['last_checked']])
-frows.sort(key=lambda r: (r[15 + o] == 'Yes', ORDER.get(r[1], 9), -r[12 + o], r[0].lower()))
+frows.sort(key=lambda r: (r[16 + o] == 'Yes', ORDER.get(r[1], 9), -r[13 + o], r[0].lower()))
 def links(ws, cols):
     for row in ws.iter_rows(min_row=2):
         for i in cols:
@@ -87,7 +98,7 @@ def hide_admin(ws, ncols, nadmin):
     for i in range(ncols - nadmin + 1, ncols + 1):
         d = ws.column_dimensions[get_column_letter(i)]; d.outline_level = 1; d.hidden = True
     ws.sheet_properties.outlinePr.summaryRight = False
-ws = sheet('Firms', FH, frows, FW); links(ws, (7 + o, 17 + o)); hide_admin(ws, len(FH), ADMIN)
+ws = sheet('Firms', FH, frows, FW); links(ws, (8 + o, 18 + o)); hide_admin(ws, len(FH), ADMIN)
 # one tab per asset-class group (a firm appears on every tab whose classes it invests in)
 for tab, group in list(hcg.ASSET_TABS.items()) + [('Other assets', None)]:
     allg = set().union(*hcg.ASSET_TABS.values())
@@ -95,10 +106,10 @@ for tab, group in list(hcg.ASSET_TABS.items()) + [('Other assets', None)]:
         cls = set(hcg.splitset(f['asset_classes'])) | {hcg.primary_asset(f)}
         return bool(cls & group) if group else not (cls & allg)
     keep_ids = {f['firm_id'] for f in firms if inn(f)}
-    t = sheet(tab, FH, [r for r in frows if r[19 + o] in keep_ids], FW); links(t, (7 + o, 17 + o)); hide_admin(t, len(FH), ADMIN)
+    t = sheet(tab, FH, [r for r in frows if r[20 + o] in keep_ids], FW); links(t, (8 + o, 18 + o)); hide_admin(t, len(FH), ADMIN)
 
 # ---- People (v1.1: BD contact tiers; legal/compliance/HR/marketing/tech/construction titles cut; firm context on each row)
-PH = ['Firm', f'Firm {M} presence'] + (['Firm region'] if REG else []) + ['Name', 'Title', 'Contact type', 'Function', 'Seniority', 'Firm primary asset class', 'Firm size',
+PH = ['Firm', f'Firm {M} presence'] + (['Firm region'] if REG else []) + ['Name', 'Title', 'Contact type', 'Function', 'Seniority', 'Firm primary asset class', 'Firm MF / Commercial', 'Firm size',
       'Firm HQ', 'Office (if stated)', 'Source page', 'Last checked', 'Person ID', 'Firm ID']
 SEN = {s: i for i, s in enumerate(hcg.SENIORITY)}; CT = {'BD core': 0, 'Key': 1, 'Other': 2}
 prows = []
@@ -106,11 +117,11 @@ for p in people:
     ct = hcg.contact_type(p['title'])
     if ct == 'Cut': continue
     f = byid[p['firm_id']]
-    prows.append([f['firm_name'], presence_label(f)] + ([hcg.region(f, CODE)] if REG else []) + [p['person_name'], p['title'], ct, p['function'], p['seniority'], hcg.primary_asset(f),
+    prows.append([f['firm_name'], presence_label(f)] + ([hcg.region(f, CODE)] if REG else []) + [p['person_name'], p['title'], ct, p['function'], p['seniority'], hcg.primary_asset(f), mix(f),
                   '' if f['size_band'] in ('', 'Unknown') else f['size_band'], ', '.join(x for x in (f['hq_city'], f['hq_state']) if x),
                   p['office'], p['source_url'], p['last_checked'], p['person_id'], p['firm_id']])
 prows.sort(key=lambda r: (ORDER.get(r[1], 9), CT.get(r[4 + o], 9), r[0].lower(), SEN.get(r[6 + o], 9)))
-ws = sheet('People', PH, prows, [30, 20] + ([24] if REG else []) + [22, 44, 12, 20, 18, 18, 16, 18, 16, 46, 11, 10, 10]); links(ws, (11 + o,)); hide_admin(ws, len(PH), 3)
+ws = sheet('People', PH, prows, [30, 20] + ([24] if REG else []) + [22, 44, 12, 20, 18, 18, 18, 16, 18, 16, 46, 11, 10, 10]); links(ws, (12 + o,)); hide_admin(ws, len(PH), 3)
 
 # ---- Signals
 SH = ['Date', 'Firm', 'Signal type', 'Headline', 'Amount', 'Source', f'Firm {M} presence'] + (['Firm region'] if REG else []) + ['Found by', 'Firm ID', 'Signal ID']
@@ -130,12 +141,12 @@ LOCAL = [f'"HQ in {M} area"', f'"{M} office"']
 def X(c):  # shift a column letter right by the Region column when present (columns after B); '@C' = the Region column itself
     if c.startswith('@'): return c[1:]
     d = c.lstrip('$'); return ('$' if c.startswith('$') else '') + (get_column_letter(ord(d) - 64 + o) if d > 'B' else d)
-NOPM = f',Firms!{X("$P")}:{X("$P")},"<>Yes"'
+NOPM = f',Firms!{X("$Q")}:{X("$Q")},"<>Yes"'
 def cf(crit):
     return '=' + '+'.join('COUNTIFS(Firms!$B:$B,' + loc + NOPM + ''.join(f',Firms!{X(c)}:{X(c)},"{v}"' for c, v in crit) + ')' for loc in LOCAL)
 def ca(crit):
     rng = lambda c: f'Firms!{c}$2:{c}$5000'
-    return '=COUNTIFS(' + rng('$A') + ',"<>"' + f',{rng(X("$P"))},"<>Yes"' + ''.join(f',{rng(X(c))},"{v}"' for c, v in crit) + ')'
+    return '=COUNTIFS(' + rng('$A') + ',"<>"' + f',{rng(X("$Q"))},"<>Yes"' + ''.join(f',{rng(X(c))},"{v}"' for c, v in crit) + ')'
 def cp(alts):  # alts: list of criteria lists, summed; each is ANDed with a local presence
     return '=' + '+'.join('COUNTIFS(People!$B:$B,' + loc + ''.join(f',People!{X(c)}:{X(c)},"{v}"' for c, v in alt) + ')' for loc in LOCAL for alt in alts)
 R = [
@@ -144,9 +155,12 @@ R = [
  ('Head of AM - Industrial', 'Industrial tab (or Primary asset class = Industrial)', [('$D', 'Industrial')], [[('$F', 'Asset Management'), ('$H', 'Industrial')]], 'Function = Asset Management'),
  ('CFO (candidate sourcing)', 'People: Title contains CFO / Chief Financial; add Firm primary asset class (e.g. Multifamily)', [], [[('$D', '*Chief Financial*')], [('$D', '*CFO*')]], 'Title contains CFO'),
  ('Controller / FP&A', 'People: Function = Finance / Accounting', [], [[('$F', 'Finance / Accounting')]], 'Function = Finance / Accounting'),
- ('Acquisitions (VP / Director)', 'Business model contains Fund Manager or Owner-Operator; Signals (24 mo) > 0 = active buyers', [('$I', '*Fund Manager*')], [[('$F', 'Acquisitions')]], 'Function = Acquisitions'),
- ('Capital markets / Investor relations', 'Business model contains Syndicator, REIT or Fund Manager; Signal type = Capital raise', [('$I', '*Syndicator*')], [[('$F', 'Capital Markets / IR')]], 'Function = Capital Markets / IR'),
- ('RIA / wealth distribution (retail capital)', 'Business model contains Non-traded REIT / DST or Syndicator', [('$I', '*Non-traded REIT*')], [[('$F', 'Capital Markets / IR')]], 'Function = Capital Markets / IR'),
+ ('Acquisitions (VP / Director)', 'Business model contains Fund Manager or Owner-Operator; Signals (24 mo) > 0 = active buyers', [('$J', '*Fund Manager*')], [[('$F', 'Acquisitions')]], 'Function = Acquisitions'),
+ ('Capital markets / Investor relations', 'Business model contains Syndicator, REIT or Fund Manager; Signal type = Capital raise', [('$J', '*Syndicator*')], [[('$F', 'Capital Markets / IR')]], 'Function = Capital Markets / IR'),
+ ('RIA / wealth distribution (retail capital)', 'Business model contains Non-traded REIT / DST or Syndicator', [('$J', '*Non-traded REIT*')], [[('$F', 'Capital Markets / IR')]], 'Function = Capital Markets / IR'),
+ ('Mixed MF + commercial operators', 'Firms: MF / Commercial = MF + Commercial (portfolio spans apartments and office/industrial/retail)', [('$F', 'MF + Commercial')], [[('$I', 'MF + Commercial')]], 'Firm MF / Commercial = MF + Commercial'),
+ ('Multifamily-only operators', 'Firms: MF / Commercial = MF only', [('$F', 'MF only')], [[('$I', 'MF only')]], 'Firm MF / Commercial = MF only'),
+ ('Commercial-only operators', 'Firms: MF / Commercial = Commercial only', [('$F', 'Commercial only')], [[('$I', 'Commercial only')]], 'Firm MF / Commercial = Commercial only'),
 ]
 if REG:
     R += [(f'Local bench in {r}', f'Firms: Region = {r}; then Primary asset class / Business model', [('@C', r)], [[('@C', r)]], f'Firm region = {r}') for r in REGS]
@@ -186,11 +200,12 @@ for t, fnt in lines:
 KC = [('Firms in database', '=COUNTA(Firms!A:A)-1'),
       (f'  HQ in {M} area', f'=COUNTIF(Firms!B:B,"HQ in {M} area")'), (f'  {M} office (national/regional firms)', f'=COUNTIF(Firms!B:B,"{M} office")'),
       (f'  HQ elsewhere in {ST}', f'=COUNTIF(Firms!B:B,"HQ elsewhere in {ST}")'), (f'  Owns/builds in {M} only (BD only)', f'=COUNTIF(Firms!B:B,"Owns/builds in {M} only")'),
-      ('On Hanley list', f'=COUNTIF(Firms!{X("O")}:{X("O")},"Yes*")'),
-      *([('In Recruit CRM (read-only match)', f'=COUNTIF(Firms!{X("O")}:{X("O")},"*In CRM*")')] if any('In CRM' in (f.get('on_hanley_list') or '') for f in firms) else []), ('Third-party managers only (bottom of Firms)', f'=COUNTIF(Firms!{X("P")}:{X("P")},"Yes")'),
+      ('On Hanley list', f'=COUNTIF(Firms!{X("P")}:{X("P")},"Yes*")'),
+      *([('In Recruit CRM (read-only match)', f'=COUNTIF(Firms!{X("P")}:{X("P")},"*In CRM*")')] if any('In CRM' in (f.get('on_hanley_list') or '') for f in firms) else []), ('Third-party managers only (bottom of Firms)', f'=COUNTIF(Firms!{X("Q")}:{X("Q")},"Yes")'),
       ('Named people', '=COUNTA(People!A:A)-1'), ('  BD core (owners, founders, CEO/President, COO)', f'=COUNTIF(People!{X("E")}:{X("E")},"BD core")'),
       ('  Key (Head of AM, CFO, CIO, Head of Acquisitions)', f'=COUNTIF(People!{X("E")}:{X("E")},"Key")'), ('Signals', '=COUNTA(Signals!A:A)-1'),
       (f'Signals since {cut24}', '=COUNTIF(Signals!A:A,">="&DATE(%s,%s,%s))' % tuple(int(x) for x in cut24.split('-')))]
+KC += [('Local firms by MF / Commercial mix (HQ or office)', '')] + [(f'  {v}', '=' + '+'.join(f'COUNTIFS(Firms!B:B,{loc},Firms!{X("F")}:{X("F")},"{v}")' for loc in LOCAL)) for v in MIXV]
 if REG:
     KC += [('Local firms by region (HQ or office)', '')] + [(f'  {r}', '=' + '+'.join(f'COUNTIFS(Firms!B:B,{loc},Firms!C:C,"{r}")' for loc in LOCAL))
                                                        for r in REGS]
@@ -200,6 +215,7 @@ ws.append([])
 for t in ['Column guide (Firms)', f'{M} presence: HQ in {M} area / {M} office / HQ elsewhere in {ST} / Owns/builds in {M} only.',
           f'Use for: "Talent + BD" when the firm has staff in the {M} area; "BD only" when it only owns or builds there.',
           'Primary asset class: the main one (affordable rolls into Multifamily); Also invests in: the rest. Asset-class tabs include every firm active in that class.',
+          'MF / Commercial: MF + Commercial = invests in both rental housing (incl. affordable, senior, student) and commercial (office, industrial, retail, hotel, storage, mixed-use); MF only; Commercial only; Diversified = says diversified without naming classes; Other = land, for-sale, debt only.',
           'Manages only (no investing) = third-party property managers; kept at the bottom and left out of Search Recipes counts.',
           'Size: units or AUM band where a public source gave one; blank = not found.', 'Signals (24 mo): count of dated news items in the last two years; Latest signal shows the newest.',
           'Verification: Verified = HQ/presence confirmed on the firm site or a primary record; Partial = from news or filings only.',

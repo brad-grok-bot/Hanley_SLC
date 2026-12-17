@@ -144,3 +144,12 @@ Metro code **OC** (Orange County only; LA County is `LAC`). Four sub-regions in 
 | **Skipped: robots.txt disallows AI agents** | OCBJ (ocbj.com), OC Register / SCNG, Voice of OC, Laguna Beach Indy, newportbeachca.gov, Connect CRE, Bisnow, Bizjournals, Urbanize; firm sites borsteinenterprises.com, caretrustreit.com, spaceip.com, resmark.com, smartstop.com, starboardrealtyadvisors.com, talonvest.com, gid.com | OCBJ is the main OC people/leadership source. Without it, leadership signals rely on The Registry, so expect thin Leadership-change coverage |
 | **Skipped: bot walls** | Hines, Weidner, Kayne Anderson, Housing Connect, Edge Homes, Extra Space, Sandlot, Marble, Storm | Never retried |
 | **Gaps** | West OC & Beach Cities is thin: 2 local firms (Olson Co in Seal Beach, Xebec office) and 13 Portfolio-only owners. 5 OC HQs have no city ("Orange County-based" in REB) | Next refresh: city planning agendas (Huntington Beach, Costa Mesa), CTCAC awards, Form D by West OC city |
+
+## 8. MF + commercial pass (OC and LA, Dec 2026)
+| Source | Result | Verdict |
+|---|---|---|
+| **Firm sites: property-type menus and portfolio filters** (saved renders, `asset_mix.py`) | OC: 23 firms gained classes; LA: 37 | The best evidence of a mixed book. Bios, news and "services" pages give false hits, so skip those page types and review every hit before `--apply` |
+| **Known-operator check** (`add_mix_firms.py`) | OC: Steadfast, Lyon Living, Arnel, Jamboree Housing, Craig Realty, Koll, Dahn added; LA: Watt, Ratkovich, Worthe, Veleta, Abode Communities, Onni (office) added | Owners that trade rarely (long-hold family companies, nonprofits) are missed by deal-driven sources; check a list of known names in every metro |
+| **National firms' city office pages** | Lincoln Property (El Segundo), Related California (Newport Beach, West LA) | A firm's own office page is enough for an Office upgrade |
+| **Skipped/unreachable** | donahueschriber.com (TLS name mismatch, not bypassed), kor.com (403), tnpre.com (401), a JS-only site, four sites with no connection | Logged in `sources.json` under MIX-OC |
+

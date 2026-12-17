@@ -1,0 +1,9 @@
+{
+  "_note": "Reviewed false hits for scripts/pipeline/asset_mix.py OC (2026-12-17): executive bios, news about tenants, legacy assets sold, advisory services.",
+  "Rexford Industrial": ["Multifamily", "Retail"],
+  "Provender Partners": ["Multifamily", "Office", "Retail"],
+  "Outrigger Industrial": ["Data center"],
+  "Bixby Land Company": ["Retail"],
+  "Kraemer Land Company": ["Office"],
+  "Lincoln Property Company": ["Medical office"]
+}

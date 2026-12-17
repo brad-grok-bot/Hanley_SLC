@@ -11,13 +11,15 @@ HEADINGS = {'Additional Resources', 'All Projects', 'Frequently Asked Questions'
 # (firm, person): outside board/community figures and duplicate spellings
 DROP = {('Kilroy Realty', 'Daryl J. Carter'), ('Kilroy Realty', 'Jolie A. Hunt'), ('Majestic Realty Co.', 'Jane Taylor'),
         ('Kilroy Realty', 'Angela Aman'), ('AMCAL Housing', 'Percival Vaz')}
+# board-officer titles on nonprofit people pages (board, not staff); match on firm + exact title, no names
+DROP_TITLE = {('Abode Communities', 'Treasurer'), ('Abode Communities', 'Secretary')}
 
 
 def run():
     names = {f['firm_id']: f['firm_name'] for f in hcg.load('firms')}
     rows = hcg.load('people'); keep = []
     for p in rows:
-        if p['person_name'] in HEADINGS or (names.get(p['firm_id']), p['person_name']) in DROP: continue
+        if p['person_name'] in HEADINGS or (names.get(p['firm_id']), p['person_name']) in DROP or (names.get(p['firm_id']), p['title'].strip()) in DROP_TITLE: continue
         keep.append(p)
     hcg.save('people', keep)
     print('people', len(rows), '->', len(keep))

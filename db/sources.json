@@ -182,5 +182,23 @@
   "verdict": "Skipped (robots disallow AI agents): ocbj.com, ocregister.com/SCNG, voiceofoc.org, lagunabeachindy.com, newportbeachca.gov, plus Connect CRE, Bisnow, Bizjournals, Urbanize. OCBJ is the main OC leadership/people source, so leadership-change coverage relies on The Registry.",
   "blocked": "ocbj.com; ocregister.com; voiceofoc.org; lagunabeachindy.com; newportbeachca.gov",
   "date": "2026-12-17"
+ },
+ {
+  "channel": "MIX-OC",
+  "metro": "OC",
+  "what": "MF + commercial completeness pass: known mixed/commercial/MF operators checked on own sites; asset classes enriched from saved own-site renders (scripts/pipeline/asset_mix.py, reviewed rejects in metros/OC_asset_mix_reject.json)",
+  "yield": "7 new firms, Avenida set to HQ, Related CA upgraded to office; 23 firms gained asset classes",
+  "verdict": "Useful. Own-site property-type menus are the best evidence of a mixed MF/commercial book; bios, news and services pages give false hits and are excluded.",
+  "blocked": "donahueschriber.com (TLS mismatch); kor.com (403); tnpre.com (401); tarsadia (JS only); alere, topa, highridge costa, sandstone (no connection)",
+  "date": "2026-12-17"
+ },
+ {
+  "channel": "MIX-LAC",
+  "metro": "LAC",
+  "what": "MF + commercial completeness pass: known mixed/commercial/MF operators checked on own sites; asset classes enriched from saved own-site renders (scripts/pipeline/asset_mix.py, reviewed rejects in metros/LAC_asset_mix_reject.json)",
+  "yield": "6 new local firms + 2 portfolio-only, Halferty merged, LPC and Related CA upgraded to office; 37 firms gained asset classes",
+  "verdict": "Useful. Own-site property-type menus are the best evidence of a mixed MF/commercial book; bios, news and services pages give false hits and are excluded.",
+  "blocked": "",
+  "date": "2026-12-17"
  }
 ]

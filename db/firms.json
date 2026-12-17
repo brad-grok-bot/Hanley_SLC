@@ -1785,7 +1785,7 @@
    }
   },
   "business_model": "Owner-Operator; Property Manager",
-  "asset_classes": "Multifamily",
+  "asset_classes": "Multifamily; Retail",
   "multifamily_focus": "Primary",
   "strategy": "",
   "capital_source": "",
@@ -1800,9 +1800,9 @@
   "added_in": "v1c",
   "verification": "Verified",
   "source_url": "https://rebusinessonline.com/truamerica-multifamily-acquires-276-unit-multifamily-community-near-salt-lake-city/",
-  "other_sources": "https://rebusinessonline.com/ipa-brokers-sale-of-348-unit-broadmoor-village-apartments-near-salt-lake-city/; https://www.wasatchgroup.com/contact-us/; https://slco.org/assessor/new/valuationInfoExpanded.cfm?parcel_id=21264510030000; https://slco.org/assessor/new/valuationInfoExpanded.cfm?parcel_id=27114260100000; https://slco.org/assessor/new/valuationInfoExpanded.cfm?parcel_id=28304260370000; https://slco.org/assessor/new/valuationInfoExpanded.cfm?parcel_id=21264010060000; https://www.utahcounty.gov/landrecords/Abstract.asp?av_serial=515740001; https://www.wasatchgroup.com/contact",
+  "other_sources": "https://rebusinessonline.com/ipa-brokers-sale-of-348-unit-broadmoor-village-apartments-near-salt-lake-city/; https://www.wasatchgroup.com/contact-us/; https://slco.org/assessor/new/valuationInfoExpanded.cfm?parcel_id=21264510030000; https://slco.org/assessor/new/valuationInfoExpanded.cfm?parcel_id=27114260100000; https://slco.org/assessor/new/valuationInfoExpanded.cfm?parcel_id=28304260370000; https://slco.org/assessor/new/valuationInfoExpanded.cfm?parcel_id=21264010060000; https://www.utahcounty.gov/landrecords/Abstract.asp?av_serial=515740001; https://www.wasatchgroup.com/contact; https://www.wasatchgroup.com/",
   "found_by": "S2; S9; OFFICE-OC",
-  "notes": "Sold Falls at Hunters Pointe 276 units (Sandy) and Broadmoor Village 348 units (West Jordan, as Wasatch Property Group). HQ to confirm. Check link to Wasatch Residential Group. | S9: Wasatch Soleil Apartments (Herriman, ~$157M), Wasatch Riverton Holdings. | v1.c: Own contact page - corporate HQ 595 S Riverwoods Pkwy Ste 400, Logan (Cache Co., just outside the 5 counties); Residential Division HQ Wasatch Premier Communities, West Valley City -> moved Tier 1 to Tier 2 (HQ outside area, residential HQ office in area; treat as local priority). Entity trace: San Moritz (Midvale ~$96M), San Marino (South Jordan ~$94M), Day Dairy Holdings (Draper ~$80M), Talavera at the Junction (Midvale ~$76M) and Rivulet Apartment Holdings (American Fork ~$60M, mailing) all tie to this Logan suite. SEC adviser data (Dec 2026): Wasatch Investment Fund Manager LLC (CRD 325037) at the same suite, 1 real estate fund, ~$255M gross assets. ~18,000 apartment homes / 80+ communities per profile snippet. | Lock decision (Hanley, Dec 2026): Tier 1 - multifamily business is run from the Residential Division HQ in West Valley City; corporate HQ Logan is just outside the 5 counties. | OC office (firm site): Wasatch Advantage Group office, 26440 La Alameda, Suite 370.",
+  "notes": "Sold Falls at Hunters Pointe 276 units (Sandy) and Broadmoor Village 348 units (West Jordan, as Wasatch Property Group). HQ to confirm. Check link to Wasatch Residential Group. | S9: Wasatch Soleil Apartments (Herriman, ~$157M), Wasatch Riverton Holdings. | v1.c: Own contact page - corporate HQ 595 S Riverwoods Pkwy Ste 400, Logan (Cache Co., just outside the 5 counties); Residential Division HQ Wasatch Premier Communities, West Valley City -> moved Tier 1 to Tier 2 (HQ outside area, residential HQ office in area; treat as local priority). Entity trace: San Moritz (Midvale ~$96M), San Marino (South Jordan ~$94M), Day Dairy Holdings (Draper ~$80M), Talavera at the Junction (Midvale ~$76M) and Rivulet Apartment Holdings (American Fork ~$60M, mailing) all tie to this Logan suite. SEC adviser data (Dec 2026): Wasatch Investment Fund Manager LLC (CRD 325037) at the same suite, 1 real estate fund, ~$255M gross assets. ~18,000 apartment homes / 80+ communities per profile snippet. | Lock decision (Hanley, Dec 2026): Tier 1 - multifamily business is run from the Residential Division HQ in West Valley City; corporate HQ Logan is just outside the 5 counties. | OC office (firm site): Wasatch Advantage Group office, 26440 La Alameda, Suite 370. | Asset classes added from own site (OC asset_mix): Retail",
   "last_checked": "2026-12-17"
  },
  {
@@ -1833,7 +1833,7 @@
    }
   },
   "business_model": "Fund Manager / PE; Owner-Operator",
-  "asset_classes": "Multifamily",
+  "asset_classes": "Multifamily; Affordable housing",
   "multifamily_focus": "Primary",
   "strategy": "",
   "capital_source": "",
@@ -1848,9 +1848,9 @@
   "added_in": "v1c",
   "verification": "Verified",
   "source_url": "https://rebusinessonline.com/truamerica-buys-288-unit-the-falls-at-canyon-rim-apartments-in-south-ogden-utah/",
-  "other_sources": "https://rebusinessonline.com/truamerica-multifamily-acquires-276-unit-multifamily-community-near-salt-lake-city/; https://slco.org/assessor/new/valuationInfoExpanded.cfm?parcel_id=08362050470000; https://truamerica.com/?p=1480; https://nyrej.com/print/56926; https://rebusinessonline.com/truamerica-multifamily-breaks-ground-on-154-unit-townhome-community-in-santa-clarita-california/; https://rebusinessonline.com/jll-secures-255-3m-refinancing-for-truamerica-oaktree-capital-management-multifamily-portfolio/; https://rebusinessonline.com/truamerica-purchases-20-story-apartment-high-rise-in-atlantas-buckhead-district/; https://www.sec.gov/Archives/edgar/data/1958276/000195827625000001/; https://rebusinessonline.com/truamerica-acquires-nineteen01-apartment-complex-in-santa-ana-california-for-102-9m/",
+  "other_sources": "https://rebusinessonline.com/truamerica-multifamily-acquires-276-unit-multifamily-community-near-salt-lake-city/; https://slco.org/assessor/new/valuationInfoExpanded.cfm?parcel_id=08362050470000; https://truamerica.com/?p=1480; https://nyrej.com/print/56926; https://rebusinessonline.com/truamerica-multifamily-breaks-ground-on-154-unit-townhome-community-in-santa-clarita-california/; https://rebusinessonline.com/jll-secures-255-3m-refinancing-for-truamerica-oaktree-capital-management-multifamily-portfolio/; https://rebusinessonline.com/truamerica-purchases-20-story-apartment-high-rise-in-atlantas-buckhead-district/; https://www.sec.gov/Archives/edgar/data/1958276/000195827625000001/; https://rebusinessonline.com/truamerica-acquires-nineteen01-apartment-complex-in-santa-ana-california-for-102-9m/; https://www.truamerica.com/",
   "found_by": "S2; S9; V2-NEWS; SEED-LAC; REB-LAC; FORMD-LAC; REB-OC",
-  "notes": "V2: site lists Salt Lake City as a regional headquarters; Western acquisitions team based in SLC (Feb 2026). Upgraded from Portfolio only. | LAC REB: Santa Clarita 154 townhomes groundbreaking (2026); $255.3M refi with Oaktree. | Form D issuer address (TruAmerica Workforce Housing Fund II-A, L.P.) places the firm in Westside. | OC: Nineteen01 Santa Ana $102.9M (2023).",
+  "notes": "V2: site lists Salt Lake City as a regional headquarters; Western acquisitions team based in SLC (Feb 2026). Upgraded from Portfolio only. | LAC REB: Santa Clarita 154 townhomes groundbreaking (2026); $255.3M refi with Oaktree. | Form D issuer address (TruAmerica Workforce Housing Fund II-A, L.P.) places the firm in Westside. | OC: Nineteen01 Santa Ana $102.9M (2023). | Asset classes added from own site (LAC asset_mix): Affordable housing",
   "last_checked": "2026-12-17"
  },
  {
@@ -2168,7 +2168,7 @@
    }
   },
   "business_model": "Fund Manager / PE; Owner-Operator",
-  "asset_classes": "Multifamily",
+  "asset_classes": "Multifamily; Senior housing",
   "multifamily_focus": "Primary",
   "strategy": "",
   "capital_source": "",
@@ -2183,9 +2183,9 @@
   "added_in": "v1c",
   "verification": "Verified",
   "source_url": "https://rebusinessonline.com/tablerock-capital-sells-96-unit-meridian-heights-multifamily-property-in-sandy-utah/",
-  "other_sources": "https://prnewswire.com/news-releases/orion-real-estate-partners-acquires-115-unit-value-add-apartment-complex-in-provo-utah-301080468.html",
+  "other_sources": "https://prnewswire.com/news-releases/orion-real-estate-partners-acquires-115-unit-value-add-apartment-complex-in-provo-utah-301080468.html; https://orionrep.com/",
   "found_by": "S2; S9; SEED-LAC",
-  "notes": "Bought Meridian Heights 96 units Sandy (2024). HQ unknown. | Also Lookout Pointe 115 units Provo (2020); targets Western US value-add.",
+  "notes": "Bought Meridian Heights 96 units Sandy (2024). HQ unknown. | Also Lookout Pointe 115 units Provo (2020); targets Western US value-add. | Asset classes added from own site (LAC asset_mix): Senior housing",
   "last_checked": "2026-12-04"
  },
  {
@@ -2215,7 +2215,7 @@
    }
   },
   "business_model": "Syndicator; Fund Manager / PE",
-  "asset_classes": "Multifamily",
+  "asset_classes": "Multifamily; Self-storage",
   "multifamily_focus": "Primary",
   "strategy": "",
   "capital_source": "",
@@ -2230,9 +2230,9 @@
   "added_in": "v1c",
   "verification": "Verified",
   "source_url": "https://rebusinessonline.com/gelt-venture-partners-buys-117-unit-drexler-townhomes-in-lehi-utah/",
-  "other_sources": "https://rebusinessonline.com/gelt-venture-partners-buys-142-unit-apartment-community-in-american-fork-utah/; https://rebusinessonline.com/gelt-ventures-sells-3999-unit-self-storage-portfolio-in-tennessee-and-mississippi/; https://rebusinessonline.com/gelt-ventures-sells-677-unit-south-pasadena-storage-in-california/; https://rebusinessonline.com/gelt-buys-149-unit-apartment-property-in-studio-city-california-for-76m/; https://rebusinessonline.com/gelt-acquires-volta-on-pine-apartment-property-in-downtown-long-beach-for-156m/; https://rebusinessonline.com/gelt-venture-partners-buys-union-place-apartments-in-placentia-california-for-63-1m/",
+  "other_sources": "https://rebusinessonline.com/gelt-venture-partners-buys-142-unit-apartment-community-in-american-fork-utah/; https://rebusinessonline.com/gelt-ventures-sells-3999-unit-self-storage-portfolio-in-tennessee-and-mississippi/; https://rebusinessonline.com/gelt-ventures-sells-677-unit-south-pasadena-storage-in-california/; https://rebusinessonline.com/gelt-buys-149-unit-apartment-property-in-studio-city-california-for-76m/; https://rebusinessonline.com/gelt-acquires-volta-on-pine-apartment-property-in-downtown-long-beach-for-156m/; https://rebusinessonline.com/gelt-venture-partners-buys-union-place-apartments-in-placentia-california-for-63-1m/; https://www.geltventurepartners.com/",
   "found_by": "S2; S9; SEED-LAC; REB-LAC; INDEP-LAC; REB-OC",
-  "notes": "Alvera at the Meadows 142 units American Fork (2025); Drexler Townhomes 117 units Lehi (2026).  (LA) | HQ LA area (Tarzana) per press coverage snippet | v1.c: HQ confirmed on own site (https://www.geltventurepartners.com/). | LAC REB: LA-based MF investor (Gelt Ventures). | Region: Tarzana per press coverage. | OC: Union Place Apartments Placentia $63.1M (2023).",
+  "notes": "Alvera at the Meadows 142 units American Fork (2025); Drexler Townhomes 117 units Lehi (2026).  (LA) | HQ LA area (Tarzana) per press coverage snippet | v1.c: HQ confirmed on own site (https://www.geltventurepartners.com/). | LAC REB: LA-based MF investor (Gelt Ventures). | Region: Tarzana per press coverage. | OC: Union Place Apartments Placentia $63.1M (2023). | Asset classes added from own site (LAC asset_mix): Self-storage",
   "last_checked": "2026-12-17"
  },
  {
@@ -4166,7 +4166,7 @@
    }
   },
   "business_model": "Fund Manager / PE",
-  "asset_classes": "Multifamily; Hospitality; Diversified",
+  "asset_classes": "Multifamily; Hospitality; Diversified; Data center",
   "multifamily_focus": "Secondary",
   "strategy": "",
   "capital_source": "",
@@ -4181,9 +4181,9 @@
   "added_in": "v1c",
   "verification": "Verified",
   "source_url": "https://rebusinessonline.com/magna-investment-divests-of-264-unit-apartment-community-in-salt-lake-valley/",
-  "other_sources": "https://www.starwoodnav.reit/wp-content/uploads/Avida-Apartments.pdf; https://www.sec.gov/Archives/edgar/data/1711929/000095017023008601/ck0001711929-20221231.htm; https://www.sec.gov/Archives/edgar/data/1711929/000095017025043128/ck0001711929-20241231.htm; https://www.starwoodcapital.com/contact",
+  "other_sources": "https://www.starwoodnav.reit/wp-content/uploads/Avida-Apartments.pdf; https://www.sec.gov/Archives/edgar/data/1711929/000095017023008601/ck0001711929-20221231.htm; https://www.sec.gov/Archives/edgar/data/1711929/000095017025043128/ck0001711929-20241231.htm; https://www.starwoodcapital.com/contact; https://www.starwoodcapital.com/who-we-are/",
   "found_by": "S2; S5; S8; S9; OFFICE-LAC",
-  "notes": "Bought Icon 9700, Sandy, 264 units (2021). | Also Avida Apartments 400u (SLC metro, SREIT, acq. Dec 2019, 100%). 2 Utah assets: meets Tier 3 bar; re-promoted. | S8 (SREIT 10-K): Utah MF incl. Kalina Way 264u (SLC), Avida 400u, Maisons Landing 492u (Taylorsville), Mayflower Harbor (Lehi), Sugar Flats SLC, Rose Cove (Farmington, affordable senior) + Icon 9700 (Sandy). Large Utah MF portfolio; no Utah office known. | LAC office: 1640 S. Sepulveda Blvd, Suite 460, Los Angeles 90025 (firm contact page).",
+  "notes": "Bought Icon 9700, Sandy, 264 units (2021). | Also Avida Apartments 400u (SLC metro, SREIT, acq. Dec 2019, 100%). 2 Utah assets: meets Tier 3 bar; re-promoted. | S8 (SREIT 10-K): Utah MF incl. Kalina Way 264u (SLC), Avida 400u, Maisons Landing 492u (Taylorsville), Mayflower Harbor (Lehi), Sugar Flats SLC, Rose Cove (Farmington, affordable senior) + Icon 9700 (Sandy). Large Utah MF portfolio; no Utah office known. | LAC office: 1640 S. Sepulveda Blvd, Suite 460, Los Angeles 90025 (firm contact page). | Asset classes added from own site (LAC asset_mix): Data center",
   "last_checked": "2026-12-16"
  },
  {
@@ -4209,7 +4209,7 @@
    }
   },
   "business_model": "Developer; Owner-Operator; Property Manager",
-  "asset_classes": "Multifamily",
+  "asset_classes": "Multifamily; Senior housing; Mixed-use",
   "multifamily_focus": "Primary",
   "strategy": "",
   "capital_source": "",
@@ -4224,9 +4224,9 @@
   "added_in": "v1c",
   "verification": "Partial",
   "source_url": "https://www.multifamilyexecutive.com/news/alliance-residential-reenters-salt-lake-city-market_o",
-  "other_sources": "https://www.utah.gov/pmn/files/1265765.pdf; https://rebusinessonline.com/alliance-residential-opens-403-unit-broadstone-archive-apartment-community-in-santa-ana/; https://allresco.com/locations",
+  "other_sources": "https://www.utah.gov/pmn/files/1265765.pdf; https://rebusinessonline.com/alliance-residential-opens-403-unit-broadstone-archive-apartment-community-in-santa-ana/; https://allresco.com/locations; https://allresco.com/; https://allresco.com/alliance-residential-company-announces-new-managing-director-to-support-southeast-growth/",
   "found_by": "S5; S3; REB-OC; OFFICE-OC",
-  "notes": "May 2021: reentered SLC market; reopened SLC office in its Mountain Region (office/leader detail from search snippet; article body not visible). Confirm current SLC office and projects in Phase 4. | S3: West Jordan COW May 2025 - Prose RiverPark 195-345u apartments on S Redwood Rd; applicant Alliance Realty Partners (Ryan Barker) - local Alliance team active. | OC: Broadstone Archive 403u Santa Ana (2021). | OC office (firm site): Southern California office, 2462 Dupont Dr.",
+  "notes": "May 2021: reentered SLC market; reopened SLC office in its Mountain Region (office/leader detail from search snippet; article body not visible). Confirm current SLC office and projects in Phase 4. | S3: West Jordan COW May 2025 - Prose RiverPark 195-345u apartments on S Redwood Rd; applicant Alliance Realty Partners (Ryan Barker) - local Alliance team active. | OC: Broadstone Archive 403u Santa Ana (2021). | OC office (firm site): Southern California office, 2462 Dupont Dr. | Asset classes added from own site (OC asset_mix): Senior housing; Mixed-use",
   "last_checked": "2026-12-17"
  },
  {
@@ -4353,9 +4353,10 @@
     "local_team": "Yes"
    },
    "LAC": {
-    "presence": "Portfolio only",
-    "local_team": "No",
-    "locations": "Culver City; Playa Vista"
+    "presence": "Office",
+    "local_team": "Yes",
+    "locations": "El Segundo",
+    "region": "South Bay, Long Beach & Gateway"
    },
    "OC": {
     "presence": "Office",
@@ -4380,9 +4381,9 @@
   "added_in": "v1c",
   "verification": "Verified",
   "source_url": "https://lpc.com/office/salt-lake-city/",
-  "other_sources": "https://buildingsaltlake.com/the-point-utah-groundbreaking/; https://lpc.com/what-we-do/property-types/; https://labusinessjournal.com/real-estate/developers-score-132-7-million-loan/; https://labusinessjournal.com/featured/playa-vista-campus-sells/; https://rebusinessonline.com/lpc-west-trigate-capital-acquire-420000-sf-square-on-main-office-campus-in-orange-california/; https://lpc.com/office/orange-county/",
+  "other_sources": "https://buildingsaltlake.com/the-point-utah-groundbreaking/; https://lpc.com/what-we-do/property-types/; https://labusinessjournal.com/real-estate/developers-score-132-7-million-loan/; https://labusinessjournal.com/featured/playa-vista-campus-sells/; https://rebusinessonline.com/lpc-west-trigate-capital-acquire-420000-sf-square-on-main-office-campus-in-orange-california/; https://lpc.com/office/orange-county/; https://lpc.com/office/los-angeles/",
   "found_by": "S7; S1; LABJ-LAC; REB-OC; OFFICE-OC",
-  "notes": "SLC office: development, investment and management; master developer partner at The Point (Draper) incl. housing. National MF developer/manager. S7 search snippet: a VP leads Mountain West dev/acq/asset management incl. Utah. Utah MF holdings to confirm | v1.c: HQ confirmed on own site (https://lpc.com/what-we-do/property-types/). | LAC LABJ: $132.7M construction loan for Culver City MF with McCourt Partners (2026-10); The Bluffs Playa Vista ~$188M with SVP (2024-11). Office check pending. | OC: LPC West: Square on Main office campus Orange with TriGate (2022). | OC office (firm site): Orange County office, 4041 MacArthur Blvd, Suite 510.",
+  "notes": "LAC office (site): LA office 390 N. Pacific Coast Hwy Ste 3100, El Segundo.",
   "last_checked": "2026-12-17"
  },
  {
@@ -4408,7 +4409,7 @@
    }
   },
   "business_model": "Owner-Operator; Fund Manager / PE",
-  "asset_classes": "Multifamily; Diversified",
+  "asset_classes": "Multifamily; Diversified; Student housing",
   "multifamily_focus": "Secondary",
   "strategy": "",
   "capital_source": "",
@@ -4423,9 +4424,9 @@
   "added_in": "v1c",
   "verification": "Verified",
   "source_url": "https://www.sec.gov/Archives/edgar/data/1408100/000140810024000071/kw-20231231.htm",
-  "other_sources": "https://slco.org/assessor/new/valuationInfoExpanded.cfm?parcel_id=16231010040000; https://slco.org/assessor/new/valuationInfoExpanded.cfm?parcel_id=22093010320000; https://slco.org/assessor/new/valuationInfoExpanded.cfm?parcel_id=22213530200000; https://slco.org/assessor/new/valuationInfoExpanded.cfm?parcel_id=28051550010000; https://www.multifamilybiz.com/news/8469/agerestricted_277unit_rosegate_draper_multifamily_...; https://rebusinessonline.com/kennedy-wilson-sells-334-unit-atlas-apartments-in-issaquah-washington-for-149m/; https://rebusinessonline.com/kennedy-wilson-partners-acquire-312-unit-multifamily-community-in-san-jose-for-176m/; https://rebusinessonline.com/kennedy-wilson-jamison-plan-to-develop-4000-affordable-housing-units-in-los-angeles/; https://rebusinessonline.com/fairfax-financial-agrees-to-acquire-kennedy-wilson-for-1-6b-take-company-private/; https://labusinessjournal.com/finance/kennedy-wilson-makes-237m-ny-buy/; https://labusinessjournal.com/featured/pair-team-up-on-housing/; https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=1408100",
+  "other_sources": "https://slco.org/assessor/new/valuationInfoExpanded.cfm?parcel_id=16231010040000; https://slco.org/assessor/new/valuationInfoExpanded.cfm?parcel_id=22093010320000; https://slco.org/assessor/new/valuationInfoExpanded.cfm?parcel_id=22213530200000; https://slco.org/assessor/new/valuationInfoExpanded.cfm?parcel_id=28051550010000; https://www.multifamilybiz.com/news/8469/agerestricted_277unit_rosegate_draper_multifamily_...; https://rebusinessonline.com/kennedy-wilson-sells-334-unit-atlas-apartments-in-issaquah-washington-for-149m/; https://rebusinessonline.com/kennedy-wilson-partners-acquire-312-unit-multifamily-community-in-san-jose-for-176m/; https://rebusinessonline.com/kennedy-wilson-jamison-plan-to-develop-4000-affordable-housing-units-in-los-angeles/; https://rebusinessonline.com/fairfax-financial-agrees-to-acquire-kennedy-wilson-for-1-6b-take-company-private/; https://labusinessjournal.com/finance/kennedy-wilson-makes-237m-ny-buy/; https://labusinessjournal.com/featured/pair-team-up-on-housing/; https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=1408100; https://www.kennedywilson.com/",
   "found_by": "S8; S9; SEED-LAC; REB-LAC; LABJ-LAC; EDGAR-LAC",
-  "notes": "KW 10-K fund schedule: Alpine, SLC 222u. SL County assessor owners KW Foothill Place (SLC), KW Sandpiper (Holladay), KW Cottonwood (Cottonwood Hts), KW Alpine Meadow (Sandy) - KW-prefixed LLCs attributed to Kennedy-Wilson by name + 10-K match (confirm). HQ from own knowledge. | Search snippet: KW portfolio includes six multifamily properties in Utah; bought Rosegate Draper 277u age-restricted (older deal). | LAC REB: Fairfax Financial agreed to acquire Kennedy Wilson for $1.6B, taking it private (2026); 4,000 affordable units plan in LA with Jamison. | LAC LABJ: Beverly Hills-based, $37B firm; Carraway NY 421u $237M (2026-07); 4,000+ unit affordable/conversion program with Jamison (2026-09). | EDGAR: 151 S El Camino Dr, Beverly Hills.",
+  "notes": "KW 10-K fund schedule: Alpine, SLC 222u. SL County assessor owners KW Foothill Place (SLC), KW Sandpiper (Holladay), KW Cottonwood (Cottonwood Hts), KW Alpine Meadow (Sandy) - KW-prefixed LLCs attributed to Kennedy-Wilson by name + 10-K match (confirm). HQ from own knowledge. | Search snippet: KW portfolio includes six multifamily properties in Utah; bought Rosegate Draper 277u age-restricted (older deal). | LAC REB: Fairfax Financial agreed to acquire Kennedy Wilson for $1.6B, taking it private (2026); 4,000 affordable units plan in LA with Jamison. | LAC LABJ: Beverly Hills-based, $37B firm; Carraway NY 421u $237M (2026-07); 4,000+ unit affordable/conversion program with Jamison (2026-09). | EDGAR: 151 S El Camino Dr, Beverly Hills. | Asset classes added from own site (LAC asset_mix): Student housing",
   "last_checked": "2026-12-16"
  },
  {
@@ -7110,7 +7111,7 @@
    }
   },
   "business_model": "Owner-Operator; Developer",
-  "asset_classes": "Industrial; Office",
+  "asset_classes": "Industrial; Office; Multifamily",
   "multifamily_focus": "None",
   "strategy": "",
   "capital_source": "",
@@ -7125,9 +7126,9 @@
   "added_in": "v2",
   "verification": "Verified",
   "source_url": "https://rebusinessonline.com/gardner-batt-divests-of-200000-sf-logistics-building-near-salt-lake-city-for-103-8m/",
-  "other_sources": "https://theregistrysocal.com/greenlaw-partners-buys-346000-sqft-100-bayview-in-newport-beach-from-granite-properties-for-98mm/; https://www.greenlawpartners.com/",
+  "other_sources": "https://theregistrysocal.com/greenlaw-partners-buys-346000-sqft-100-bayview-in-newport-beach-from-granite-properties-for-98mm/; https://www.greenlawpartners.com/; https://www.greenlawpartners.com/services/",
   "found_by": "V2-REB; REB-OC; SITE-OC",
-  "notes": "V2 (REB): $291.5M three-building SLC logistics portfolio with Mirae (2022). | OC REB/Registry (Irvine/Newport HQ): Newport Beach-based; bought 100 Bayview (346k SF) Newport Beach $98M (2026). | OC site check: HQ 2211 Michelson Dr, Suite 200 (site: Greenlaw Headquarters), Irvine.",
+  "notes": "V2 (REB): $291.5M three-building SLC logistics portfolio with Mirae (2022). | OC REB/Registry (Irvine/Newport HQ): Newport Beach-based; bought 100 Bayview (346k SF) Newport Beach $98M (2026). | OC site check: HQ 2211 Michelson Dr, Suite 200 (site: Greenlaw Headquarters), Irvine. | Asset classes added from own site (OC asset_mix): Multifamily",
   "last_checked": "2026-12-17"
  },
  {
@@ -7859,7 +7860,7 @@
   },
   "business_model": "Owner-Operator",
   "primary_asset_class": "",
-  "asset_classes": "Industrial",
+  "asset_classes": "Industrial; Multifamily",
   "multifamily_focus": "",
   "strategy": "",
   "capital_source": "",
@@ -7874,9 +7875,9 @@
   "added_in": "v2",
   "verification": "Partial",
   "source_url": "https://rebusinessonline.com/dunleer-acquires-multi-tenant-industrial-building-in-van-nuys-california-for-10-5m/",
-  "other_sources": "https://rebusinessonline.com/dunleer-buys-two-building-warehouse-property-in-burbank-california-for-5m/; https://rebusinessonline.com/dunleer-buys-industrial-park-in-huntington-beach-california-for-5-8m/; https://labusinessjournal.com/real-estate/dunleer-buys-industrial-valley-asset/; https://www.dunleer.com/; https://rebusinessonline.com/dunleer-sells-outdoor-storage-building-in-santa-ana-california-for-10-5m/; https://rebusinessonline.com/dunleer-buys-two-outdoor-storage-yards-in-southern-california-for-13m/",
+  "other_sources": "https://rebusinessonline.com/dunleer-buys-two-building-warehouse-property-in-burbank-california-for-5m/; https://rebusinessonline.com/dunleer-buys-industrial-park-in-huntington-beach-california-for-5-8m/; https://labusinessjournal.com/real-estate/dunleer-buys-industrial-valley-asset/; https://www.dunleer.com/; https://rebusinessonline.com/dunleer-sells-outdoor-storage-building-in-santa-ana-california-for-10-5m/; https://rebusinessonline.com/dunleer-buys-two-outdoor-storage-yards-in-southern-california-for-13m/; https://dunleer.com/",
   "found_by": "REB-LAC; LABJ-LAC; REB-OC",
-  "notes": "LAC REB (Central LA HQ): LA-based industrial investor; Van Nuys $10.5M (2026), Burbank warehouses (2025); repeat SFV/LA infill buyer. | LAC LABJ: Beverly Hills-based MF/industrial investor-developer; Van Nuys industrial $10.6M (2026-04). | OC: Huntington Beach industrial park $5.8M (2024); Santa Ana outdoor storage sale (2023).",
+  "notes": "LAC REB (Central LA HQ): LA-based industrial investor; Van Nuys $10.5M (2026), Burbank warehouses (2025); repeat SFV/LA infill buyer. | LAC LABJ: Beverly Hills-based MF/industrial investor-developer; Van Nuys industrial $10.6M (2026-04). | OC: Huntington Beach industrial park $5.8M (2024); Santa Ana outdoor storage sale (2023). | Asset classes added from own site (LAC asset_mix): Multifamily",
   "last_checked": "2026-12-17"
  },
  {
@@ -8099,7 +8100,7 @@
   },
   "business_model": "Fund Manager / PE",
   "primary_asset_class": "",
-  "asset_classes": "Office; Retail",
+  "asset_classes": "Office; Retail; Multifamily; Medical office",
   "multifamily_focus": "",
   "strategy": "",
   "capital_source": "",
@@ -8114,9 +8115,9 @@
   "added_in": "v2",
   "verification": "Verified",
   "source_url": "https://rebusinessonline.com/sunstrong-management-signs-18280-sf-office-lease-at-greenway-plaza-in-houston/",
-  "other_sources": "https://rebusinessonline.com/stockdale-capital-acquires-297-unit-apartment-complex-in-downtown-dallas/; https://rebusinessonline.com/stockdale-capital-partners-acquires-129382-sf-medical-office-building-in-austin/; https://www.sec.gov/Archives/edgar/data/1932235/000192284625000002/; https://labusinessjournal.com/featured/stockdale-capital-scales-up/; https://www.stockdalecapitalpartners.com/",
+  "other_sources": "https://rebusinessonline.com/stockdale-capital-acquires-297-unit-apartment-complex-in-downtown-dallas/; https://rebusinessonline.com/stockdale-capital-partners-acquires-129382-sf-medical-office-building-in-austin/; https://www.sec.gov/Archives/edgar/data/1932235/000192284625000002/; https://labusinessjournal.com/featured/stockdale-capital-scales-up/; https://www.stockdalecapitalpartners.com/; https://stockdalecapital.com/",
   "found_by": "REB-LAC; FORMD-LAC; LABJ-LAC",
-  "notes": "LAC REB (Central LA HQ): LA-based; owns Greenway Plaza Houston (office). | Form D issuer address (SCP Real Estate Opportunities Fund II-A, L.P.) places the firm in Westside. | LAC LABJ: Westwood-based; senior hires, upcoming fund, AI integration (2026-05). | HQ confirmed on firm site: Wilshire Blvd, Suite 1750, Los Angeles 90025",
+  "notes": "LAC REB (Central LA HQ): LA-based; owns Greenway Plaza Houston (office). | Form D issuer address (SCP Real Estate Opportunities Fund II-A, L.P.) places the firm in Westside. | LAC LABJ: Westwood-based; senior hires, upcoming fund, AI integration (2026-05). | HQ confirmed on firm site: Wilshire Blvd, Suite 1750, Los Angeles 90025 | Asset classes added from own site (LAC asset_mix): Multifamily; Medical office",
   "last_checked": "2026-12-16"
  },
  {
@@ -8215,7 +8216,7 @@
   },
   "business_model": "Owner-Operator; Developer",
   "primary_asset_class": "",
-  "asset_classes": "Industrial; Retail",
+  "asset_classes": "Industrial; Retail; Mixed-use",
   "multifamily_focus": "",
   "strategy": "",
   "capital_source": "",
@@ -8232,7 +8233,7 @@
   "source_url": "https://rebusinessonline.com/sachem-capital-irg-enter-into-agreement-to-create-3-4b-industrial-reit/",
   "other_sources": "https://rebusinessonline.com/irg-prep-funds-acquire-washington-crown-center-in-suburban-pittsburgh-plan-redevelopment/; https://rebusinessonline.com/irg-completes-227500-sf-warehouse-in-suffolk-virginia-for-roadone-intermodalogistics/; https://www.industrialrealtygroup.com/",
   "found_by": "REB-LAC",
-  "notes": "LAC REB (Central LA HQ): LA-based; 150+ properties in 31 states; contribution deal with Sachem Capital to form $3.4B industrial REIT (2026). | HQ confirmed on firm site: Santa Monica Blvd, Suite 800, Los Angeles 90025",
+  "notes": "LAC REB (Central LA HQ): LA-based; 150+ properties in 31 states; contribution deal with Sachem Capital to form $3.4B industrial REIT (2026). | HQ confirmed on firm site: Santa Monica Blvd, Suite 800, Los Angeles 90025 | Asset classes added from own site (LAC asset_mix): Mixed-use",
   "last_checked": "2026-12-16"
  },
  {
@@ -8292,7 +8293,7 @@
   },
   "business_model": "Fund Manager / PE",
   "primary_asset_class": "",
-  "asset_classes": "Industrial; Multifamily",
+  "asset_classes": "Industrial; Multifamily; Retail",
   "multifamily_focus": "",
   "strategy": "",
   "capital_source": "",
@@ -8307,9 +8308,9 @@
   "added_in": "v2",
   "verification": "Partial",
   "source_url": "https://rebusinessonline.com/skb-arc-capital-partners-buy-two-industrial-buildings-in-gilbert-arizona-for-19m/",
-  "other_sources": "https://rebusinessonline.com/midway-arc-capital-acquire-198-unit-sabine-street-lofts-apartments-in-houston/; https://rebusinessonline.com/ipa-negotiates-sale-of-201-unit-sylvan-thirty-apartments-in-west-dallas/; https://www.sec.gov/data-research/sec-markets-data/information-about-registered-investment-advisers-exempt-reporting-advisers",
+  "other_sources": "https://rebusinessonline.com/midway-arc-capital-acquire-198-unit-sabine-street-lofts-apartments-in-houston/; https://rebusinessonline.com/ipa-negotiates-sale-of-201-unit-sylvan-thirty-apartments-in-west-dallas/; https://www.sec.gov/data-research/sec-markets-data/information-about-registered-investment-advisers-exempt-reporting-advisers; https://arccapitalpartners.com/portfolio/",
   "found_by": "REB-LAC; SEC-ADV-LAC",
-  "notes": "LAC REB (Central LA HQ): LA-based investment firm; JV buys in AZ and Houston.",
+  "notes": "LAC REB (Central LA HQ): LA-based investment firm; JV buys in AZ and Houston. | Asset classes added from own site (LAC asset_mix): Retail",
   "last_checked": "2026-12-16"
  },
  {
@@ -8557,7 +8558,7 @@
   },
   "business_model": "Fund Manager / PE",
   "primary_asset_class": "",
-  "asset_classes": "Office",
+  "asset_classes": "Office; Multifamily; Senior housing",
   "multifamily_focus": "",
   "strategy": "",
   "capital_source": "",
@@ -8572,9 +8573,9 @@
   "added_in": "v2",
   "verification": "Verified",
   "source_url": "https://rebusinessonline.com/consor-engineers-signs-26074-sf-office-lease-in-houstons-energy-corridor/",
-  "other_sources": "https://rebusinessonline.com/tmeic-signs-39698-sf-office-headquarters-lease-in-houstons-energy-corridor/; https://www.broadshore.com/",
+  "other_sources": "https://rebusinessonline.com/tmeic-signs-39698-sf-office-headquarters-lease-in-houstons-energy-corridor/; https://www.broadshore.com/; https://broadshore.com/",
   "found_by": "REB-LAC",
-  "notes": "LAC REB (Central LA HQ): LA-based; renovated Energy Corridor office, Houston (2024). | HQ confirmed on firm site: Wilshire Blvd, Suite 1350, Los Angeles 90025",
+  "notes": "LAC REB (Central LA HQ): LA-based; renovated Energy Corridor office, Houston (2024). | HQ confirmed on firm site: Wilshire Blvd, Suite 1350, Los Angeles 90025 | Asset classes added from own site (LAC asset_mix): Multifamily; Senior housing",
   "last_checked": "2026-12-16"
  },
  {
@@ -8671,7 +8672,7 @@
   },
   "business_model": "Fund Manager / PE",
   "primary_asset_class": "",
-  "asset_classes": "Industrial",
+  "asset_classes": "Industrial; Multifamily",
   "multifamily_focus": "",
   "strategy": "",
   "capital_source": "",
@@ -8688,7 +8689,7 @@
   "source_url": "https://rebusinessonline.com/nai-robert-lynn-brokers-sale-of-96000-sf-industrial-flex-building-in-metro-dallas/",
   "other_sources": "https://rebusinessonline.com/vasa-tech-north-america-signs-34997-sf-industrial-lease-in-northwest-houston/; https://www.entradapartners.com/",
   "found_by": "REB-LAC",
-  "notes": "LAC REB (Central LA HQ): LA-based industrial investor (DFW, Houston). | HQ confirmed on firm site: S Sepulveda Blvd, Suite 218, Los Angeles 90025",
+  "notes": "LAC REB (Central LA HQ): LA-based industrial investor (DFW, Houston). | HQ confirmed on firm site: S Sepulveda Blvd, Suite 218, Los Angeles 90025 | Asset classes added from own site (LAC asset_mix): Multifamily",
   "last_checked": "2026-12-16"
  },
  {
@@ -8863,7 +8864,7 @@
   },
   "business_model": "Developer",
   "primary_asset_class": "",
-  "asset_classes": "Mixed-use; Multifamily",
+  "asset_classes": "Mixed-use; Multifamily; Office; Retail",
   "multifamily_focus": "",
   "strategy": "",
   "capital_source": "",
@@ -8878,9 +8879,9 @@
   "added_in": "v2",
   "verification": "Verified",
   "source_url": "https://rebusinessonline.com/lincoln-property-co-mccourt-partners-receive-132-7m-construction-loan-for-multifamily-project-in-culver-city/",
-  "other_sources": "https://rebusinessonline.com/kane-realty-breaks-ground-on-332-unit-tributary-apartments-in-raleighs-north-hills-district/; https://www.mccourtpartners.com/",
+  "other_sources": "https://rebusinessonline.com/kane-realty-breaks-ground-on-332-unit-tributary-apartments-in-raleighs-north-hills-district/; https://www.mccourtpartners.com/; https://mccourtpartners.com/who-we-are/",
   "found_by": "REB-LAC",
-  "notes": "LAC REB (Central LA HQ): LA-based; ElevenOneEleven Culver City with Lincoln Property ($132.7M construction loan, 2026); North Hills Raleigh partner. | HQ confirmed on firm site: 1201 N Broadway, Los Angeles 90012",
+  "notes": "LAC REB (Central LA HQ): LA-based; ElevenOneEleven Culver City with Lincoln Property ($132.7M construction loan, 2026); North Hills Raleigh partner. | HQ confirmed on firm site: 1201 N Broadway, Los Angeles 90012 | Asset classes added from own site (LAC asset_mix): Office; Retail",
   "last_checked": "2026-12-16"
  },
  {
@@ -9138,7 +9139,7 @@
   },
   "business_model": "Developer",
   "primary_asset_class": "",
-  "asset_classes": "Industrial; Office",
+  "asset_classes": "Industrial; Office; Mixed-use",
   "multifamily_focus": "",
   "strategy": "",
   "capital_source": "",
@@ -9153,9 +9154,9 @@
   "added_in": "v2",
   "verification": "Verified",
   "source_url": "https://rebusinessonline.com/uncommon-developers-buys-601-s-figueroa-street-office-tower-in-downtown-los-angeles-for-210m/",
-  "other_sources": "https://rebusinessonline.com/uncommon-developers-receives-full-entitlement-for-1-1-msf-distribution-project-in-apple-valley-california/; https://www.uncommondevelopers.com/",
+  "other_sources": "https://rebusinessonline.com/uncommon-developers-receives-full-entitlement-for-1-1-msf-distribution-project-in-apple-valley-california/; https://www.uncommondevelopers.com/; https://uncommondevelopers.com/",
   "found_by": "REB-LAC",
-  "notes": "LAC REB (Central LA HQ): LA-based; bought 601 S. Figueroa DTLA office tower $210M (2025); Apple Valley 1.1 MSF DC. | HQ confirmed on firm site: 9220 Winnetka Ave, Chatsworth 91311",
+  "notes": "LAC REB (Central LA HQ): LA-based; bought 601 S. Figueroa DTLA office tower $210M (2025); Apple Valley 1.1 MSF DC. | HQ confirmed on firm site: 9220 Winnetka Ave, Chatsworth 91311 | Asset classes added from own site (LAC asset_mix): Mixed-use",
   "last_checked": "2026-12-16"
  },
  {
@@ -9214,7 +9215,7 @@
   },
   "business_model": "Owner-Operator",
   "primary_asset_class": "",
-  "asset_classes": "Hospitality",
+  "asset_classes": "Hospitality; Multifamily",
   "multifamily_focus": "",
   "strategy": "",
   "capital_source": "",
@@ -9229,9 +9230,9 @@
   "added_in": "v2",
   "verification": "Partial",
   "source_url": "https://rebusinessonline.com/ascendant-purchases-eight-hotel-portfolio-across-virginia-beach-outer-banks/",
-  "other_sources": "https://www.sec.gov/data-research/sec-markets-data/information-about-registered-investment-advisers-exempt-reporting-advisers",
+  "other_sources": "https://www.sec.gov/data-research/sec-markets-data/information-about-registered-investment-advisers-exempt-reporting-advisers; https://ascendantcapital.com/",
   "found_by": "REB-LAC; SEC-ADV-LAC",
-  "notes": "LAC REB (Central LA HQ): LA-based; eight-hotel portfolio Virginia Beach/Outer Banks (2026).",
+  "notes": "LAC REB (Central LA HQ): LA-based; eight-hotel portfolio Virginia Beach/Outer Banks (2026). | Asset classes added from own site (LAC asset_mix): Multifamily",
   "last_checked": "2026-12-16"
  },
  {
@@ -9672,7 +9673,7 @@
   },
   "business_model": "Owner-Operator",
   "primary_asset_class": "",
-  "asset_classes": "Multifamily",
+  "asset_classes": "Multifamily; Affordable housing",
   "multifamily_focus": "",
   "strategy": "",
   "capital_source": "",
@@ -9689,7 +9690,7 @@
   "source_url": "https://rebusinessonline.com/grea-negotiates-sale-of-63-unit-apartment-complex-in-east-dallas/",
   "other_sources": "https://www.gomelcapital.com/",
   "found_by": "REB-LAC",
-  "notes": "LAC REB (Central LA HQ): LA-based; sold 63-unit East Dallas complex (2023).",
+  "notes": "LAC REB (Central LA HQ): LA-based; sold 63-unit East Dallas complex (2023). | Asset classes added from own site (LAC asset_mix): Affordable housing",
   "last_checked": "2026-12-16"
  },
  {
@@ -9976,7 +9977,7 @@
   },
   "business_model": "Owner-Operator",
   "primary_asset_class": "",
-  "asset_classes": "Industrial",
+  "asset_classes": "Industrial; Multifamily",
   "multifamily_focus": "",
   "strategy": "",
   "capital_source": "",
@@ -9993,7 +9994,7 @@
   "source_url": "https://rebusinessonline.com/lunada-rose-partners-buys-185413-sf-industrial-building-in-south-houston/",
   "other_sources": "https://www.lunadarose.com/",
   "found_by": "REB-LAC",
-  "notes": "LAC REB (Central LA HQ): LA-based; 185k SF Houston industrial (2024). | HQ confirmed on firm site: Wilshire Blvd #220, Beverly Hills 90212",
+  "notes": "LAC REB (Central LA HQ): LA-based; 185k SF Houston industrial (2024). | HQ confirmed on firm site: Wilshire Blvd #220, Beverly Hills 90212 | Asset classes added from own site (LAC asset_mix): Multifamily",
   "last_checked": "2026-12-16"
  },
  {
@@ -10547,7 +10548,7 @@
   },
   "business_model": "Owner-Operator",
   "primary_asset_class": "",
-  "asset_classes": "Office",
+  "asset_classes": "Office; Industrial",
   "multifamily_focus": "",
   "strategy": "",
   "capital_source": "",
@@ -10562,9 +10563,9 @@
   "added_in": "v2",
   "verification": "Verified",
   "source_url": "https://rebusinessonline.com/cbre-arranges-five-office-leases-totaling-22823-sf-near-downtown-austin/",
-  "other_sources": "https://rebusinessonline.com/criado-associates-signs-16000-sf-office-headquarters-lease-in-north-dallas/; https://www.stantonroadcapital.com/",
+  "other_sources": "https://rebusinessonline.com/criado-associates-signs-16000-sf-office-headquarters-lease-in-north-dallas/; https://www.stantonroadcapital.com/; https://stantonroadcapital.com/company-news/",
   "found_by": "REB-LAC",
-  "notes": "LAC REB (Central LA HQ): LA-based office owner (Austin, Dallas). | HQ confirmed on firm site: Pacific Coast Hwy, Suite 500, El Segundo 90245",
+  "notes": "LAC REB (Central LA HQ): LA-based office owner (Austin, Dallas). | HQ confirmed on firm site: Pacific Coast Hwy, Suite 500, El Segundo 90245 | Asset classes added from own site (LAC asset_mix): Industrial",
   "last_checked": "2026-12-16"
  },
  {
@@ -10623,7 +10624,7 @@
   },
   "business_model": "Owner-Operator",
   "primary_asset_class": "",
-  "asset_classes": "Multifamily",
+  "asset_classes": "Multifamily; Mixed-use",
   "multifamily_focus": "",
   "strategy": "",
   "capital_source": "",
@@ -10640,7 +10641,7 @@
   "source_url": "https://rebusinessonline.com/kidder-mathews-brokers-35-2m-sale-of-three-property-multifamily-portfolio-in-seattle/",
   "other_sources": "https://www.vistainvestmentgroup.com/",
   "found_by": "REB-LAC",
-  "notes": "LAC REB (Central LA HQ): LA-based; Seattle three-property MF portfolio $35.2M (2025). | Site check: CONFLICT: site footer shows San Diego, CA 92110; REB called it LA-based. HQ unconfirmed",
+  "notes": "LAC REB (Central LA HQ): LA-based; Seattle three-property MF portfolio $35.2M (2025). | Site check: CONFLICT: site footer shows San Diego, CA 92110; REB called it LA-based. HQ unconfirmed | Asset classes added from own site (LAC asset_mix): Mixed-use",
   "last_checked": "2026-12-16"
  },
  {
@@ -10701,7 +10702,7 @@
   },
   "business_model": "Fund Manager / PE",
   "primary_asset_class": "",
-  "asset_classes": "Diversified",
+  "asset_classes": "Diversified; Retail",
   "multifamily_focus": "",
   "strategy": "",
   "capital_source": "",
@@ -10716,9 +10717,9 @@
   "added_in": "v2",
   "verification": "Verified",
   "source_url": "https://rebusinessonline.com/cbre-brokers-sale-of-200-unit-apartment-complex-in-east-boston/",
-  "other_sources": "https://www.sec.gov/Archives/edgar/data/1270500/000127050025000001/; https://www.aracapital.com/",
+  "other_sources": "https://www.sec.gov/Archives/edgar/data/1270500/000127050025000001/; https://www.aracapital.com/; https://www.aracapital.com/investment-approach/investment-criteria/",
   "found_by": "REB-LAC; FORMD-LAC",
-  "notes": "LAC REB (Central LA HQ): LA-area institutional RE investment manager (REB: LA-based). HQ address to confirm on site (region). | Form D issuer address (ARA Core Property Fund, LP) places the firm in Central LA. | HQ confirmed on firm site: 515 S. Flower St, 49th Floor, Los Angeles 90071",
+  "notes": "LAC REB (Central LA HQ): LA-area institutional RE investment manager (REB: LA-based). HQ address to confirm on site (region). | Form D issuer address (ARA Core Property Fund, LP) places the firm in Central LA. | HQ confirmed on firm site: 515 S. Flower St, 49th Floor, Los Angeles 90071 | Asset classes added from own site (LAC asset_mix): Retail",
   "last_checked": "2026-12-16"
  },
  {
@@ -10821,7 +10822,7 @@
   },
   "business_model": "Owner-Operator",
   "primary_asset_class": "",
-  "asset_classes": "Industrial; Office",
+  "asset_classes": "Industrial; Office; Mixed-use",
   "multifamily_focus": "",
   "strategy": "",
   "capital_source": "",
@@ -10836,9 +10837,9 @@
   "added_in": "v2",
   "verification": "Verified",
   "source_url": "https://rebusinessonline.com/blt-enterprises-expands-california-holdings-with-seven-building-acquisition-for-130m/",
-  "other_sources": "https://rebusinessonline.com/blt-enterprises-divests-of-industrial-building-in-los-angeles-to-expo-flooring/; https://rebusinessonline.com/commercial-real-estate-goes-hollywood-as-investors-buy-studios-soundstages/; https://www.blt-enterprises.com/; https://theregistrysocal.com/blt-enterprises-lists-for-sale-penske-leased-auto-dealerships-totaling-61000-sqft-in-santa-ana-at-combined-35-1mm/",
+  "other_sources": "https://rebusinessonline.com/blt-enterprises-divests-of-industrial-building-in-los-angeles-to-expo-flooring/; https://rebusinessonline.com/commercial-real-estate-goes-hollywood-as-investors-buy-studios-soundstages/; https://www.blt-enterprises.com/; https://theregistrysocal.com/blt-enterprises-lists-for-sale-penske-leased-auto-dealerships-totaling-61000-sqft-in-santa-ana-at-combined-35-1mm/; https://blt-enterprises.com/",
   "found_by": "REB-LAC; LOCAL-OC",
-  "notes": "LAC REB (Westside HQ): Santa Monica-based; seven-building CA acquisition $130M (2022); studios/soundstages investor. | HQ confirmed on firm site: 1714 16th Street, Santa Monica 90404 | OC local (Registry/site): Penske-leased dealerships Santa Ana 61k SF (2025); Costa Mesa transportation facility (2023).",
+  "notes": "LAC REB (Westside HQ): Santa Monica-based; seven-building CA acquisition $130M (2022); studios/soundstages investor. | HQ confirmed on firm site: 1714 16th Street, Santa Monica 90404 | OC local (Registry/site): Penske-leased dealerships Santa Ana 61k SF (2025); Costa Mesa transportation facility (2023). | Asset classes added from own site (LAC asset_mix): Mixed-use",
   "last_checked": "2026-12-17"
  },
  {
@@ -10941,7 +10942,7 @@
   },
   "business_model": "Owner-Operator; Developer",
   "primary_asset_class": "",
-  "asset_classes": "Office",
+  "asset_classes": "Office; Industrial; Mixed-use",
   "multifamily_focus": "",
   "strategy": "",
   "capital_source": "",
@@ -10958,7 +10959,7 @@
   "source_url": "https://rebusinessonline.com/anderson-real-estate-completes-550m-refinancing-for-two-office-towers-in-los-angeles/",
   "other_sources": "https://labusinessjournal.com/real-estate/anderson-lands-550-million-refi/; https://www.andersonrealestate.com/",
   "found_by": "REB-LAC; LABJ-LAC",
-  "notes": "LAC REB (Westside HQ): Family-owned developer/manager; $550M refi of Anderson Towers, Century City (2026). | LAC LABJ: $550M CMBS refi of Anderson Towers, 1800/1900 Avenue of the Stars, Century City; family-owned (2026-10). | HQ confirmed on firm site: Avenue of the Stars, Suite 200, Los Angeles 90067",
+  "notes": "LAC REB (Westside HQ): Family-owned developer/manager; $550M refi of Anderson Towers, Century City (2026). | LAC LABJ: $550M CMBS refi of Anderson Towers, 1800/1900 Avenue of the Stars, Century City; family-owned (2026-10). | HQ confirmed on firm site: Avenue of the Stars, Suite 200, Los Angeles 90067 | Asset classes added from own site (LAC asset_mix): Industrial; Mixed-use",
   "last_checked": "2026-12-16"
  },
  {
@@ -11015,7 +11016,7 @@
   },
   "business_model": "Owner-Operator",
   "primary_asset_class": "",
-  "asset_classes": "Retail",
+  "asset_classes": "Retail; Multifamily",
   "multifamily_focus": "",
   "strategy": "",
   "capital_source": "",
@@ -11032,7 +11033,7 @@
   "source_url": "https://rebusinessonline.com/combined-properties-sells-three-grocery-anchored-shopping-centers-in-los-angeles-county-for-136-8m/",
   "other_sources": "https://www.combinedproperties.com/",
   "found_by": "REB-LAC",
-  "notes": "LAC REB (Westside HQ): Beverly Hills-based; sold three grocery-anchored LA County centers 400k+ SF (2022).",
+  "notes": "LAC REB (Westside HQ): Beverly Hills-based; sold three grocery-anchored LA County centers 400k+ SF (2022). | Asset classes added from own site (LAC asset_mix): Multifamily",
   "last_checked": "2026-12-16"
  },
  {
@@ -11246,7 +11247,7 @@
   },
   "business_model": "Owner-Operator; Developer",
   "primary_asset_class": "",
-  "asset_classes": "Hospitality",
+  "asset_classes": "Hospitality; Industrial",
   "multifamily_focus": "",
   "strategy": "",
   "capital_source": "",
@@ -11263,7 +11264,7 @@
   "source_url": "https://rebusinessonline.com/washington-holdings-sells-hyatt-place-el-segundo-to-welcome-group-for-49m/",
   "other_sources": "https://rebusinessonline.com/jll-arranges-36-8m-construction-financing-for-ac-hotel-by-marriott-in-pasadena-california/; https://www.welcomegroup.com/",
   "found_by": "REB-LAC",
-  "notes": "LAC REB (South Bay HQ): El Segundo-based hotel owner/developer; Hyatt Place El Segundo $49M (2022); AC Hotel Pasadena ($36.8M construction loan, 2023).",
+  "notes": "LAC REB (South Bay HQ): El Segundo-based hotel owner/developer; Hyatt Place El Segundo $49M (2022); AC Hotel Pasadena ($36.8M construction loan, 2023). | Asset classes added from own site (LAC asset_mix): Industrial",
   "last_checked": "2026-12-16"
  },
  {
@@ -11590,7 +11591,7 @@
   },
   "business_model": "Owner-Operator",
   "primary_asset_class": "",
-  "asset_classes": "Retail; Net lease",
+  "asset_classes": "Retail; Net lease; Office; Industrial",
   "multifamily_focus": "",
   "strategy": "",
   "capital_source": "",
@@ -11605,9 +11606,9 @@
   "added_in": "v2",
   "verification": "Verified",
   "source_url": "https://rebusinessonline.com/hanley-investment-group-arranges-2-7m-sale-of-starbucks-occupied-retail-property-in-moreno-valley-california/",
-  "other_sources": "https://rebusinessonline.com/hanley-investment-group-negotiates-8-2m-sales-of-7-eleven-starbucks-drive-thru-properties-in-merced-california/; https://www.chasepartners.com/",
+  "other_sources": "https://rebusinessonline.com/hanley-investment-group-negotiates-8-2m-sales-of-7-eleven-starbucks-drive-thru-properties-in-merced-california/; https://www.chasepartners.com/; https://chasepartners.com/portfolio/; https://chasepartners.com/",
   "found_by": "REB-LAC",
-  "notes": "LAC REB (SFV HQ): Glendale-based net-lease retail seller (2025). | HQ confirmed on firm site: , Glendale",
+  "notes": "LAC REB (SFV HQ): Glendale-based net-lease retail seller (2025). | HQ confirmed on firm site: , Glendale | Asset classes added from own site (LAC asset_mix): Office; Industrial",
   "last_checked": "2026-12-16"
  },
  {
@@ -11840,8 +11841,8 @@
  {
   "firm_id": "HCG-0315",
   "firm_name": "Halferty Development Co.",
-  "aliases": "",
-  "website": "https://www.halferty.com/",
+  "aliases": "Halferty Development",
+  "website": "https://halferty.com/",
   "parent_company": "",
   "hq_city": "Pasadena",
   "hq_state": "CA",
@@ -11854,9 +11855,9 @@
     "region": "San Gabriel Valley & East"
    }
   },
-  "business_model": "Developer",
+  "business_model": "Developer; Owner-Operator",
   "primary_asset_class": "",
-  "asset_classes": "Retail; Net lease",
+  "asset_classes": "Retail; Net lease; Office",
   "multifamily_focus": "",
   "strategy": "",
   "capital_source": "",
@@ -11871,10 +11872,10 @@
   "added_in": "v2",
   "verification": "Verified",
   "source_url": "https://rebusinessonline.com/hanley-investment-group-brokers-19-3m-sales-of-four-single-tenant-investments-at-retail-center-in-rosamond-california/",
-  "other_sources": "https://www.halferty.com/",
-  "found_by": "REB-LAC",
-  "notes": "LAC REB (SGV HQ): Pasadena-based retail developer; Rosamond single-tenant sales $19.3M (2022). | HQ confirmed on firm site: Suite 840, Pasadena 91101",
-  "last_checked": "2026-12-16"
+  "other_sources": "https://www.halferty.com/; https://halferty.com/contact; https://halferty.com/",
+  "found_by": "REB-LAC; MIX-LAC",
+  "notes": "LAC MF/commercial check: Site: founded 1980 to develop mid-rise office buildings and neighborhood shopping centers held long term; 199 S. Los Robles Ave Ste 840, Pasadena.",
+  "last_checked": "2026-12-17"
  },
  {
   "firm_id": "HCG-0316",
@@ -12060,7 +12061,7 @@
   },
   "business_model": "Developer; Owner-Operator; Fund Manager / PE",
   "primary_asset_class": "",
-  "asset_classes": "Hospitality; Office; Multifamily",
+  "asset_classes": "Hospitality; Office; Multifamily; Mixed-use",
   "multifamily_focus": "",
   "strategy": "",
   "capital_source": "",
@@ -12075,9 +12076,9 @@
   "added_in": "v2",
   "verification": "Verified",
   "source_url": "https://rebusinessonline.com/lowe-develops-113000-sf-office-building-in-los-angeles-arts-district/",
-  "other_sources": "https://rebusinessonline.com/lowe-related-fund-complete-113000-sf-office-building-in-la-arts-district/; https://rebusinessonline.com/lowe-centennial-open-309-unit-paloma-apartments-at-mainplace-mixed-use-redevelopment-in-santa-ana-california/; https://www.lowe-re.com/; https://www.lowe-re.com/contact-us",
+  "other_sources": "https://rebusinessonline.com/lowe-related-fund-complete-113000-sf-office-building-in-la-arts-district/; https://rebusinessonline.com/lowe-centennial-open-309-unit-paloma-apartments-at-mainplace-mixed-use-redevelopment-in-santa-ana-california/; https://www.lowe-re.com/; https://www.lowe-re.com/contact-us; https://lowe-re.com/",
   "found_by": "REB-LAC; OFFICE-OC",
-  "notes": "LAC REB (Central LA deals): LA-based (REB); 113k SF office in Arts District (2023). | HQ confirmed on firm site: 11777 San Vicente Blvd #900, Los Angeles 90049 | OC office (firm site): Orange office, 725 Town and Country Rd #140.",
+  "notes": "LAC REB (Central LA deals): LA-based (REB); 113k SF office in Arts District (2023). | HQ confirmed on firm site: 11777 San Vicente Blvd #900, Los Angeles 90049 | OC office (firm site): Orange office, 725 Town and Country Rd #140. | Asset classes added from own site (OC asset_mix): Mixed-use",
   "last_checked": "2026-12-17"
  },
  {
@@ -12803,7 +12804,7 @@
   },
   "business_model": "Owner-Operator",
   "primary_asset_class": "",
-  "asset_classes": "Multifamily",
+  "asset_classes": "Multifamily; Industrial",
   "multifamily_focus": "",
   "strategy": "",
   "capital_source": "",
@@ -12818,9 +12819,9 @@
   "added_in": "v2",
   "verification": "Partial",
   "source_url": "https://rebusinessonline.com/concord-capital-partners-acquires-apartment-community-in-los-angeles-for-52-1m/",
-  "other_sources": "https://rebusinessonline.com/concord-capital-partners-buys-the-park-wilshire-apartments-in-los-angeles/; https://labusinessjournal.com/real-estate/concord-capital-lands-79m-multifamily-deals/; https://www.concordcapitalpartners.com/",
+  "other_sources": "https://rebusinessonline.com/concord-capital-partners-buys-the-park-wilshire-apartments-in-los-angeles/; https://labusinessjournal.com/real-estate/concord-capital-lands-79m-multifamily-deals/; https://www.concordcapitalpartners.com/; https://www.concordcapitalpartners.com/properties",
   "found_by": "REB-LAC; LABJ-LAC",
-  "notes": "LAC REB (Central LA deals): LA apartment community $52.1M (2025). | LAC LABJ: Beverly Hills-based; five Koreatown/Hollywood MF for $79M, first LA deals since refocusing on SoCal (2025-08).",
+  "notes": "LAC REB (Central LA deals): LA apartment community $52.1M (2025). | LAC LABJ: Beverly Hills-based; five Koreatown/Hollywood MF for $79M, first LA deals since refocusing on SoCal (2025-08). | Asset classes added from own site (LAC asset_mix): Industrial",
   "last_checked": "2026-12-16"
  },
  {
@@ -14000,7 +14001,7 @@
   "firm_id": "HCG-0370",
   "firm_name": "Worthe Real Estate Group",
   "aliases": "Worthe",
-  "website": "https://www.wortherealestate.com/",
+  "website": "https://worthe.com/",
   "parent_company": "",
   "hq_city": "Santa Monica",
   "hq_state": "CA",
@@ -14030,10 +14031,10 @@
   "added_in": "v2",
   "verification": "Verified",
   "source_url": "https://rebusinessonline.com/worthe-completes-800000-sf-warner-bros-headquarters-at-burbank-studios-in-california/",
-  "other_sources": "https://rebusinessonline.com/worthe-real-estate-stockbridge-receive-475m-refinancing-for-warner-bros-office-complex-in-burbank-california/; https://rebusinessonline.com/success-in-los-angeles-office-market-means-strategic-proactive-repositioning/; https://www.wortherealestate.com/",
-  "found_by": "REB-LAC",
-  "notes": "LAC REB (Other regions deals): Burbank Studios / Warner Bros. HQ 800k SF (2023), $475M refi with Stockbridge (2024); named among largest active LA office developers. | HQ confirmed on firm site: Wilshire Blvd, Suite 2100, Santa Monica 90401",
-  "last_checked": "2026-12-16"
+  "other_sources": "https://rebusinessonline.com/worthe-real-estate-stockbridge-receive-475m-refinancing-for-warner-bros-office-complex-in-burbank-california/; https://rebusinessonline.com/success-in-los-angeles-office-market-means-strategic-proactive-repositioning/; https://www.wortherealestate.com/; https://worthe.com/",
+  "found_by": "REB-LAC; MIX-LAC",
+  "notes": "LAC MF/commercial check: Site: 7MM+ SF in the LA area incl. Second Century (Class A office, Burbank) and Ocean Avenue Project (mixed-use, Santa Monica); 100 Wilshire Blvd Ste 2100, Santa Monica.",
+  "last_checked": "2026-12-17"
  },
  {
   "firm_id": "HCG-0371",
@@ -14092,7 +14093,7 @@
   },
   "business_model": "Developer; Owner-Operator",
   "primary_asset_class": "",
-  "asset_classes": "Multifamily",
+  "asset_classes": "Multifamily; Industrial",
   "multifamily_focus": "",
   "strategy": "",
   "capital_source": "",
@@ -14107,9 +14108,9 @@
   "added_in": "v2",
   "verification": "Verified",
   "source_url": "https://rebusinessonline.com/g-h-palmer-associates-receives-168m-refinancing-for-park-sierra-apartments-in-santa-clarita-california/",
-  "other_sources": "https://www.ghpalmer.com/",
+  "other_sources": "https://www.ghpalmer.com/; https://www.ghpalmer.com/home/",
   "found_by": "REB-LAC",
-  "notes": "LAC REB (Other regions deals): Park Sierra Apartments Santa Clarita $168M refi (2025). | HQ confirmed on firm site: Penthouse, Beverly Hills 90210",
+  "notes": "LAC REB (Other regions deals): Park Sierra Apartments Santa Clarita $168M refi (2025). | HQ confirmed on firm site: Penthouse, Beverly Hills 90210 | Asset classes added from own site (LAC asset_mix): Industrial",
   "last_checked": "2026-12-16"
  },
  {
@@ -14572,7 +14573,7 @@
   },
   "business_model": "Developer",
   "primary_asset_class": "",
-  "asset_classes": "Industrial; Retail",
+  "asset_classes": "Industrial; Retail; Office; Medical office; Data center",
   "multifamily_focus": "",
   "strategy": "",
   "capital_source": "",
@@ -14589,7 +14590,7 @@
   "source_url": "https://rebusinessonline.com/redwood-west-panattoni-purchase-394616-sf-the-pike-lifestyle-center-in-long-beach-california/",
   "other_sources": "https://labusinessjournal.com/real-estate/long-beachs-pike-sells-for-50-million/; https://www.panattoni.com/",
   "found_by": "REB-LAC; LABJ-LAC; REB-OC; SITE-OC",
-  "notes": "LAC REB (Other regions deals): The Pike Long Beach with Redwood West (2026). | LAC LABJ: The Pike Long Beach $50M with Redwood West (2026-07). | OC: Newport Beach HQ (existing).",
+  "notes": "LAC REB (Other regions deals): The Pike Long Beach with Redwood West (2026). | LAC LABJ: The Pike Long Beach $50M with Redwood West (2026-07). | OC: Newport Beach HQ (existing). | Asset classes added from own site (OC asset_mix): Office; Medical office; Data center",
   "last_checked": "2026-12-17"
  },
  {
@@ -14926,7 +14927,7 @@
   },
   "business_model": "Developer; Owner-Operator",
   "primary_asset_class": "",
-  "asset_classes": "Multifamily",
+  "asset_classes": "Multifamily; Medical office; Retail; Mixed-use",
   "multifamily_focus": "",
   "strategy": "",
   "capital_source": "",
@@ -14943,7 +14944,7 @@
   "source_url": "https://rebusinessonline.com/gpi-cos-receives-84m-construction-financing-for-overland-and-ayres-apartment-community-in-west-los-angeles/",
   "other_sources": "https://rebusinessonline.com/gpi-purchases-292-unit-lofts-at-noho-commons-apartments-in-los-angeles/; https://labusinessjournal.com/real-estate/westside-pavilion-complex-opens/; https://www.gpicompanies.com/",
   "found_by": "REB-LAC; LABJ-LAC",
-  "notes": "LAC REB (Other regions deals): Overland & Ayres West LA $84M construction (2023); Lofts at NoHo Commons 292u (2024). | LAC LABJ: Brentwood-based; Overland & Ayres 201u completes $350M Westside Pavilion redevelopment (2025-09). | HQ confirmed on firm site: 11777 San Vicente Blvd, Suite 550, Los Angeles 90049",
+  "notes": "LAC REB (Other regions deals): Overland & Ayres West LA $84M construction (2023); Lofts at NoHo Commons 292u (2024). | LAC LABJ: Brentwood-based; Overland & Ayres 201u completes $350M Westside Pavilion redevelopment (2025-09). | HQ confirmed on firm site: 11777 San Vicente Blvd, Suite 550, Los Angeles 90049 | Asset classes added from own site (LAC asset_mix): Medical office; Retail; Mixed-use",
   "last_checked": "2026-12-16"
  },
  {
@@ -15435,7 +15436,7 @@
   },
   "business_model": "Developer; Owner-Operator",
   "primary_asset_class": "",
-  "asset_classes": "Industrial; Multifamily; Retail",
+  "asset_classes": "Industrial; Multifamily; Retail; Mixed-use",
   "multifamily_focus": "",
   "strategy": "",
   "capital_source": "",
@@ -15452,7 +15453,7 @@
   "source_url": "https://rebusinessonline.com/shea-properties-begins-construction-on-118232-sf-industrial-project-in-city-of-industry-california/",
   "other_sources": "https://sheaproperties.com/",
   "found_by": "REB-LAC; REB-OC; SITE-OC",
-  "notes": "LAC REB (Other regions deals): 118,232 SF City of Industry industrial under construction (2026). | OC: Aliso Viejo HQ (existing). | OC site check: HQ 130 Vantis, Suite 200, Aliso Viejo.",
+  "notes": "LAC REB (Other regions deals): 118,232 SF City of Industry industrial under construction (2026). | OC: Aliso Viejo HQ (existing). | OC site check: HQ 130 Vantis, Suite 200, Aliso Viejo. | Asset classes added from own site (OC asset_mix): Mixed-use",
   "last_checked": "2026-12-17"
  },
  {
@@ -15657,7 +15658,7 @@
   },
   "business_model": "Fund Manager / PE",
   "primary_asset_class": "",
-  "asset_classes": "Diversified",
+  "asset_classes": "Diversified; Student housing; Industrial",
   "multifamily_focus": "",
   "strategy": "",
   "capital_source": "",
@@ -15672,9 +15673,9 @@
   "added_in": "v2",
   "verification": "Partial",
   "source_url": "https://www.centercp.com/",
-  "other_sources": "https://www.sec.gov/data-research/sec-markets-data/information-about-registered-investment-advisers-exempt-reporting-advisers",
+  "other_sources": "https://www.sec.gov/data-research/sec-markets-data/information-about-registered-investment-advisers-exempt-reporting-advisers; https://www.centercp.com/",
   "found_by": "SEC-ADV-LAC",
-  "notes": "LAC adviser roster: Platform investor; $600M+ GAV, 10.6M+ gross SF (site, 06/2026). RE funds 7, main office ZIP 90210.",
+  "notes": "LAC adviser roster: Platform investor; $600M+ GAV, 10.6M+ gross SF (site, 06/2026). RE funds 7, main office ZIP 90210. | Asset classes added from own site (LAC asset_mix): Student housing; Industrial",
   "last_checked": "2026-12-16"
  },
  {
@@ -15733,7 +15734,7 @@
   },
   "business_model": "Fund Manager / PE",
   "primary_asset_class": "",
-  "asset_classes": "Diversified; RE debt",
+  "asset_classes": "Diversified; RE debt; Multifamily",
   "multifamily_focus": "",
   "strategy": "",
   "capital_source": "",
@@ -15748,9 +15749,9 @@
   "added_in": "v2",
   "verification": "Partial",
   "source_url": "https://www.oakhurstfunds.com/",
-  "other_sources": "https://www.sec.gov/data-research/sec-markets-data/information-about-registered-investment-advisers-exempt-reporting-advisers",
+  "other_sources": "https://www.sec.gov/data-research/sec-markets-data/information-about-registered-investment-advisers-exempt-reporting-advisers; https://www.oakhurstfunds.com/",
   "found_by": "SEC-ADV-LAC",
-  "notes": "LAC adviser roster: RE debt and equity funds; 40+ funds launched, $1.8B+ deployed (site). RE funds 15, main office ZIP 90067.",
+  "notes": "LAC adviser roster: RE debt and equity funds; 40+ funds launched, $1.8B+ deployed (site). RE funds 15, main office ZIP 90067. | Asset classes added from own site (LAC asset_mix): Multifamily",
   "last_checked": "2026-12-16"
  },
  {
@@ -15771,7 +15772,7 @@
   },
   "business_model": "Fund Manager / PE",
   "primary_asset_class": "",
-  "asset_classes": "Diversified",
+  "asset_classes": "Diversified; Mixed-use",
   "multifamily_focus": "",
   "strategy": "",
   "capital_source": "",
@@ -15786,9 +15787,9 @@
   "added_in": "v2",
   "verification": "Partial",
   "source_url": "http://www.cmrcap.com",
-  "other_sources": "https://www.sec.gov/data-research/sec-markets-data/information-about-registered-investment-advisers-exempt-reporting-advisers",
+  "other_sources": "https://www.sec.gov/data-research/sec-markets-data/information-about-registered-investment-advisers-exempt-reporting-advisers; https://cmrcap.com/about-us",
   "found_by": "SEC-ADV-LAC",
-  "notes": "LAC adviser roster: Private RE fund manager (site). RE funds 9, main office ZIP 91101.",
+  "notes": "LAC adviser roster: Private RE fund manager (site). RE funds 9, main office ZIP 91101. | Asset classes added from own site (LAC asset_mix): Mixed-use",
   "last_checked": "2026-12-16"
  },
  {
@@ -15930,7 +15931,7 @@
   },
   "business_model": "Non-traded REIT / DST; Fund Manager / PE",
   "primary_asset_class": "",
-  "asset_classes": "Diversified; Net lease; Industrial",
+  "asset_classes": "Diversified; Net lease; Industrial; Multifamily",
   "multifamily_focus": "",
   "strategy": "",
   "capital_source": "",
@@ -15947,7 +15948,7 @@
   "source_url": "https://www.sec.gov/Archives/edgar/data/2007564/000200756425000003/",
   "other_sources": "https://www.griffincapital.com/",
   "found_by": "FORMD-LAC",
-  "notes": "LAC Form D: 57 Form D filings 2025-26 from Griffin Capital Plaza, El Segundo (DSTs, GCDP II REIT). (e.g., Griffin Capital Qualified Opportunity Zone Fund IV, L.P.). | HQ confirmed on firm site: 1520 E. Grand Ave, El Segundo 90245",
+  "notes": "LAC Form D: 57 Form D filings 2025-26 from Griffin Capital Plaza, El Segundo (DSTs, GCDP II REIT). (e.g., Griffin Capital Qualified Opportunity Zone Fund IV, L.P.). | HQ confirmed on firm site: 1520 E. Grand Ave, El Segundo 90245 | Asset classes added from own site (LAC asset_mix): Multifamily",
   "last_checked": "2026-12-16"
  },
  {
@@ -16311,7 +16312,7 @@
   },
   "business_model": "Owner-Operator",
   "primary_asset_class": "",
-  "asset_classes": "Multifamily",
+  "asset_classes": "Multifamily; Affordable housing",
   "multifamily_focus": "",
   "strategy": "",
   "capital_source": "",
@@ -16328,7 +16329,7 @@
   "source_url": "https://labusinessjournal.com/real-estate/k3-seeks-refi-for-84-million-loan/",
   "other_sources": "https://k3holdings.com/",
   "found_by": "LABJ-LAC",
-  "notes": "LAC LABJ/LBBJ: Founded 2016 by Nathan and Michael Kadisha; 410u Koreatown/Highland Park portfolio; refinancing $84M MF1 loan (2026-11). | Site check: site: family-owned RE investment group based in Los Angeles",
+  "notes": "LAC LABJ/LBBJ: Founded 2016 by Nathan and Michael Kadisha; 410u Koreatown/Highland Park portfolio; refinancing $84M MF1 loan (2026-11). | Site check: site: family-owned RE investment group based in Los Angeles | Asset classes added from own site (LAC asset_mix): Affordable housing",
   "last_checked": "2026-12-16"
  },
  {
@@ -16581,7 +16582,7 @@
   },
   "business_model": "Owner-Operator; Developer",
   "primary_asset_class": "",
-  "asset_classes": "Retail",
+  "asset_classes": "Retail; Multifamily; Office",
   "multifamily_focus": "",
   "strategy": "",
   "capital_source": "",
@@ -16596,9 +16597,9 @@
   "added_in": "v2",
   "verification": "Verified",
   "source_url": "https://labusinessjournal.com/real-estate/tova-capital-buys-retail-complex/",
-  "other_sources": "https://lbbusinessjournal.com/news/place/tova-capital-acquires-34500-square-foot-retail-complex-in-central-long-beach-for-6-2m; https://www.tovacapital.com/",
+  "other_sources": "https://lbbusinessjournal.com/news/place/tova-capital-acquires-34500-square-foot-retail-complex-in-central-long-beach-for-6-2m; https://www.tovacapital.com/; https://tovacapital.com/",
   "found_by": "LABJ-LAC",
-  "notes": "LAC LABJ/LBBJ: Westwood-based; Santa Monica retail $5.5M with Shopton Capital (2025); Central Long Beach 34,500 SF retail (2023). | HQ confirmed on firm site: 10456 Lindbrook Dr, Los Angeles 90024",
+  "notes": "LAC LABJ/LBBJ: Westwood-based; Santa Monica retail $5.5M with Shopton Capital (2025); Central Long Beach 34,500 SF retail (2023). | HQ confirmed on firm site: 10456 Lindbrook Dr, Los Angeles 90024 | Asset classes added from own site (LAC asset_mix): Multifamily; Office",
   "last_checked": "2026-12-16"
  },
  {
@@ -16620,7 +16621,7 @@
   },
   "business_model": "Developer",
   "primary_asset_class": "",
-  "asset_classes": "Affordable housing",
+  "asset_classes": "Affordable housing; Mixed-use",
   "multifamily_focus": "",
   "strategy": "",
   "capital_source": "",
@@ -16637,7 +16638,7 @@
   "source_url": "https://labusinessjournal.com/real-estate/logos-faith-nabs-11-million-in-capital/",
   "other_sources": "https://labusinessjournal.com/real-estate/logos-faith-breaks-ground-on-new-project/; https://labusinessjournal.com/real-estate/logos-pairs-with-cooperative-la/; https://www.logosfaithdevelopment.com/",
   "found_by": "LABJ-LAC",
-  "notes": "LAC LABJ/LBBJ: Westchester-based; affordable housing on church land; $11M capital raise, $180M balance sheet (2025-06); ~$107M construction facility (2025-10). | HQ confirmed on firm site: S. Figueroa St, Suite 1470 (site; LABJ said Westchester), Los Angeles 90071",
+  "notes": "LAC LABJ/LBBJ: Westchester-based; affordable housing on church land; $11M capital raise, $180M balance sheet (2025-06); ~$107M construction facility (2025-10). | HQ confirmed on firm site: S. Figueroa St, Suite 1470 (site; LABJ said Westchester), Los Angeles 90071 | Asset classes added from own site (LAC asset_mix): Mixed-use",
   "last_checked": "2026-12-16"
  },
  {
@@ -17636,7 +17637,7 @@
   },
   "business_model": "Owner-Operator; Developer",
   "primary_asset_class": "",
-  "asset_classes": "Retail; Office; Medical office; Industrial; Multifamily",
+  "asset_classes": "Retail; Office; Medical office; Industrial; Multifamily; Affordable housing",
   "multifamily_focus": "",
   "strategy": "",
   "capital_source": "",
@@ -17651,9 +17652,9 @@
   "added_in": "v2",
   "verification": "Verified",
   "source_url": "https://www.shapell.com/",
-  "other_sources": "",
+  "other_sources": "https://shapell.com/",
   "found_by": "CRM-LAC",
-  "notes": "LAC: Site: retail, office, medical office, industrial and residential properties; 1990 S. Bundy Dr Ste 500, Los Angeles.",
+  "notes": "LAC: Site: retail, office, medical office, industrial and residential properties; 1990 S. Bundy Dr Ste 500, Los Angeles. | Asset classes added from own site (LAC asset_mix): Affordable housing",
   "last_checked": "2026-12-16"
  },
  {
@@ -17963,7 +17964,7 @@
   },
   "business_model": "Fund Manager / PE",
   "primary_asset_class": "",
-  "asset_classes": "Diversified",
+  "asset_classes": "Diversified; Multifamily; Office; Industrial; Retail; Mixed-use",
   "multifamily_focus": "",
   "strategy": "",
   "capital_source": "",
@@ -17978,9 +17979,9 @@
   "added_in": "v2",
   "verification": "Verified",
   "source_url": "https://northwoodinvestors.com/",
-  "other_sources": "",
+  "other_sources": "https://northwoodinvestors.com/; https://northwoodinvestors.com/about/",
   "found_by": "CRM-LAC",
-  "notes": "LAC: Site: Los Angeles office 11355 W. Olympic Blvd Ste 350E (90064); HQ New York.",
+  "notes": "LAC: Site: Los Angeles office 11355 W. Olympic Blvd Ste 350E (90064); HQ New York. | Asset classes added from own site (LAC asset_mix): Multifamily; Office; Industrial; Retail; Mixed-use",
   "last_checked": "2026-12-16"
  },
  {
@@ -18002,7 +18003,7 @@
   },
   "business_model": "Institutional Investor",
   "primary_asset_class": "",
-  "asset_classes": "Diversified",
+  "asset_classes": "Diversified; Self-storage",
   "multifamily_focus": "",
   "strategy": "",
   "capital_source": "",
@@ -18017,9 +18018,9 @@
   "added_in": "v2",
   "verification": "Verified",
   "source_url": "https://quadreal.com/",
-  "other_sources": "",
+  "other_sources": "https://quadreal.com/",
   "found_by": "CRM-LAC",
-  "notes": "LAC: Site: Los Angeles office 100 Wilshire Blvd Ste 940, Santa Monica (90401); HQ Vancouver.",
+  "notes": "LAC: Site: Los Angeles office 100 Wilshire Blvd Ste 940, Santa Monica (90401); HQ Vancouver. | Asset classes added from own site (LAC asset_mix): Self-storage",
   "last_checked": "2026-12-16"
  },
  {
@@ -18868,7 +18869,7 @@
   },
   "business_model": "Fund Manager / PE; Lender / Debt Fund",
   "primary_asset_class": "",
-  "asset_classes": "Self-storage; Industrial; RE debt",
+  "asset_classes": "Self-storage; Industrial; RE debt; Multifamily; Retail",
   "multifamily_focus": "",
   "strategy": "",
   "capital_source": "",
@@ -18883,9 +18884,9 @@
   "added_in": "v2",
   "verification": "Verified",
   "source_url": "https://rebusinessonline.com/buchanan-street-partners-acquires-917-unit-self-storage-facility-in-las-vegas/",
-  "other_sources": "https://rebusinessonline.com/buchanan-street-partners-sells-newport-beach-office-space-for-20-4m/; https://rebusinessonline.com/buchanan-street-partners-purchases-oakbrook-plaza-office-building-in-laguna-hills-california-for-28-1m/; https://rebusinessonline.com/buchanan-mortgage-provides-35-5m-construction-loan-for-multifamily-project-in-downtown-santa-rosa-california/; https://rebusinessonline.com/buchanan-street-partners-acquires-920-unit-self-storage-facility-in-chino-hills-california/; https://rebusinessonline.com/buchanan-street-partners-acquires-showroom-retail-center-in-orange-county-for-24m/; https://rebusinessonline.com/buchanan-street-partners-acquires-917-unit-self-storage-facility-in-las-vegas/; https://www.sec.gov/Archives/edgar/data/2151108/000215110826000001/; https://www.sec.gov/data-research/sec-markets-data/information-about-registered-investment-advisers-exempt-reporting-advisers",
+  "other_sources": "https://rebusinessonline.com/buchanan-street-partners-sells-newport-beach-office-space-for-20-4m/; https://rebusinessonline.com/buchanan-street-partners-purchases-oakbrook-plaza-office-building-in-laguna-hills-california-for-28-1m/; https://rebusinessonline.com/buchanan-mortgage-provides-35-5m-construction-loan-for-multifamily-project-in-downtown-santa-rosa-california/; https://rebusinessonline.com/buchanan-street-partners-acquires-920-unit-self-storage-facility-in-chino-hills-california/; https://rebusinessonline.com/buchanan-street-partners-acquires-showroom-retail-center-in-orange-county-for-24m/; https://rebusinessonline.com/buchanan-street-partners-acquires-917-unit-self-storage-facility-in-las-vegas/; https://www.sec.gov/Archives/edgar/data/2151108/000215110826000001/; https://www.sec.gov/data-research/sec-markets-data/information-about-registered-investment-advisers-exempt-reporting-advisers; https://www.buchananstreet.com/",
   "found_by": "REB-OC; FORMD-OC; SEC-ADV-OC",
-  "notes": "OC REB/Registry (Irvine/Newport HQ): Newport Beach-based investment manager; self-storage development (Scotts Valley 2026, Las Vegas 2025); affiliate Buchanan Mortgage Holdings lends. | OC Form D: BSP SS Upland (Form D) at 3501 Jamboree Rd, Newport Beach.",
+  "notes": "OC REB/Registry (Irvine/Newport HQ): Newport Beach-based investment manager; self-storage development (Scotts Valley 2026, Las Vegas 2025); affiliate Buchanan Mortgage Holdings lends. | OC Form D: BSP SS Upland (Form D) at 3501 Jamboree Rd, Newport Beach. | Asset classes added from own site (OC asset_mix): Multifamily; Retail",
   "last_checked": "2026-12-17"
  },
  {
@@ -19057,7 +19058,7 @@
   },
   "business_model": "Fund Manager / PE; Developer",
   "primary_asset_class": "",
-  "asset_classes": "Industrial",
+  "asset_classes": "Industrial; Office",
   "multifamily_focus": "",
   "strategy": "",
   "capital_source": "",
@@ -19074,7 +19075,7 @@
   "source_url": "https://rebusinessonline.com/easton-group-lba-logistics-acquire-land-for-29-4m-plan-for-distribution-development-in-metro-miami/",
   "other_sources": "https://rebusinessonline.com/stan-johnson-co-brokers-20-7m-sale-of-industrial-property-in-ocala-florida/; https://rebusinessonline.com/easton-group-lba-logistics-acquire-warehouse-property-in-south-florida-for-19-5m/; https://rebusinessonline.com/jll-facilitates-sale-of-136500-sf-industrial-property-in-charleston/; https://www.sec.gov/Archives/edgar/data/2041277/000204127725000002/; https://lbalogistics.com/",
   "found_by": "REB-OC; FORMD-OC; SITE-OC",
-  "notes": "OC REB/Registry (Irvine/Newport HQ): Irvine-based industrial owner-operator; $577.6M CMBS on 25-property national portfolio (2024). Sister firm LBA Realty (office/industrial). | OC Form D: LBA Logistics Value Fund X REIT (Form D) at 3347 Michelson Dr, Irvine. | OC site check: HQ 3347 Michelson Dr, Suite 200, Irvine.",
+  "notes": "OC REB/Registry (Irvine/Newport HQ): Irvine-based industrial owner-operator; $577.6M CMBS on 25-property national portfolio (2024). Sister firm LBA Realty (office/industrial). | OC Form D: LBA Logistics Value Fund X REIT (Form D) at 3347 Michelson Dr, Irvine. | OC site check: HQ 3347 Michelson Dr, Suite 200, Irvine. | Asset classes added from own site (OC asset_mix): Office",
   "last_checked": "2026-12-17"
  },
  {
@@ -19246,7 +19247,7 @@
   },
   "business_model": "Fund Manager / PE",
   "primary_asset_class": "",
-  "asset_classes": "Medical office; Industrial; Retail",
+  "asset_classes": "Medical office; Industrial; Retail; Senior housing; Office",
   "multifamily_focus": "",
   "strategy": "",
   "capital_source": "",
@@ -19263,7 +19264,7 @@
   "source_url": "https://rebusinessonline.com/ira-capital-oaktree-acquire-600000-sf-medical-office-portfolio-across-four-states/",
   "other_sources": "https://rebusinessonline.com/ira-capital-buys-creative-office-building-in-irvine-for-103m/; https://rebusinessonline.com/ira-capital-oaktree-acquire-600000-sf-medical-office-portfolio-across-four-states/; https://www.sec.gov/Archives/edgar/data/2105316/000210531626000001/; https://www.iracapital.com/",
   "found_by": "REB-OC; FORMD-OC; SITE-OC",
-  "notes": "OC REB/Registry (Irvine/Newport HQ): Irvine-based; 600k SF MOB portfolio with Oaktree (2024). | OC Form D: Laurel Clover REIT c/o IRA Capital Partners (Form D) at 3121 Michelson Dr, Irvine. | OC site check: HQ 3121 Michelson Dr, Suite 500, Irvine.",
+  "notes": "OC REB/Registry (Irvine/Newport HQ): Irvine-based; 600k SF MOB portfolio with Oaktree (2024). | OC Form D: Laurel Clover REIT c/o IRA Capital Partners (Form D) at 3121 Michelson Dr, Irvine. | OC site check: HQ 3121 Michelson Dr, Suite 500, Irvine. | Asset classes added from own site (OC asset_mix): Senior housing; Office",
   "last_checked": "2026-12-17"
  },
  {
@@ -19284,7 +19285,7 @@
   },
   "business_model": "Non-traded REIT / DST; Fund Manager / PE",
   "primary_asset_class": "",
-  "asset_classes": "Office; Multifamily",
+  "asset_classes": "Office; Multifamily; Retail",
   "multifamily_focus": "",
   "strategy": "",
   "capital_source": "",
@@ -19301,7 +19302,7 @@
   "source_url": "https://rebusinessonline.com/kbs-signs-lease-extension-for-law-firm-at-atlantic-station-office-property-in-atlanta/",
   "other_sources": "https://rebusinessonline.com/kbs-sells-96502-sf-office-building-in-san-jose-to-thor-equities-for-50-5m/; https://rebusinessonline.com/kbs-receives-480m-refinancing-for-national-office-portfolio/; https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001482430; https://kbs.com/",
   "found_by": "REB-OC; EDGAR-OC; SITE-OC",
-  "notes": "OC REB/Registry (Irvine/Newport HQ): Newport Beach-based sponsor of KBS REIT III (EDGAR: 800 Newport Center Dr); $480M office portfolio refi (2025); Park Central Raleigh sale. | EDGAR business address: 800 Newport Center Drive, Newport Beach 92660 (KBS Real Estate Investment Trust III). | OC site check: HQ 800 Newport Center Dr, Suite 700, Newport Beach.",
+  "notes": "OC REB/Registry (Irvine/Newport HQ): Newport Beach-based sponsor of KBS REIT III (EDGAR: 800 Newport Center Dr); $480M office portfolio refi (2025); Park Central Raleigh sale. | EDGAR business address: 800 Newport Center Drive, Newport Beach 92660 (KBS Real Estate Investment Trust III). | OC site check: HQ 800 Newport Center Dr, Suite 700, Newport Beach. | Asset classes added from own site (OC asset_mix): Retail",
   "last_checked": "2026-12-17"
  },
  {
@@ -19583,7 +19584,7 @@
   },
   "business_model": "Developer; Owner-Operator",
   "primary_asset_class": "",
-  "asset_classes": "Retail; Office",
+  "asset_classes": "Retail; Office; Multifamily; Hospitality",
   "multifamily_focus": "",
   "strategy": "",
   "capital_source": "",
@@ -19598,9 +19599,9 @@
   "added_in": "v2",
   "verification": "Verified",
   "source_url": "https://rebusinessonline.com/hanley-investment-group-arranges-5-8m-sale-of-retail-pad-in-riverside-california/",
-  "other_sources": "https://rebusinessonline.com/lee-associates-negotiates-23-7m-sale-of-wingate-by-wyndham-hotel-in-inglewood-california/; https://theregistrysocal.com/greens-distribution-affiliate-acquires-irvine-office-building-for-11mm/; https://greens.com/focus/development/",
+  "other_sources": "https://rebusinessonline.com/lee-associates-negotiates-23-7m-sale-of-wingate-by-wyndham-hotel-in-inglewood-california/; https://theregistrysocal.com/greens-distribution-affiliate-acquires-irvine-office-building-for-11mm/; https://greens.com/focus/development/; https://greens.com/about/; https://greens.com/about/history/",
   "found_by": "REB-OC; SITE-OC",
-  "notes": "OC REB/Registry (Irvine/Newport HQ): Irvine-based retail developer; Veteran's Plaza Riverside pad sale (2024). Affiliate Greens Distribution bought 9012 Research Dr Irvine $11M (2025). | OC site check: HQ 16530 Bake Pkwy, Suite 200 (Greens Group), Irvine.",
+  "notes": "OC REB/Registry (Irvine/Newport HQ): Irvine-based retail developer; Veteran's Plaza Riverside pad sale (2024). Affiliate Greens Distribution bought 9012 Research Dr Irvine $11M (2025). | OC site check: HQ 16530 Bake Pkwy, Suite 200 (Greens Group), Irvine. | Asset classes added from own site (OC asset_mix): Multifamily; Hospitality",
   "last_checked": "2026-12-17"
  },
  {
@@ -19808,7 +19809,7 @@
   },
   "business_model": "Owner-Operator",
   "primary_asset_class": "",
-  "asset_classes": "Multifamily; Office",
+  "asset_classes": "Multifamily; Office; Industrial",
   "multifamily_focus": "",
   "strategy": "",
   "capital_source": "",
@@ -19825,7 +19826,7 @@
   "source_url": "https://rebusinessonline.com/cbre-brokers-64m-sale-of-apartment-community-in-metro-nashville/",
   "other_sources": "https://olen.com/",
   "found_by": "REB-OC; SITE-OC",
-  "notes": "OC REB/Registry (Irvine/Newport HQ): Newport Beach-based; Creekside at Providence Nashville $64M (2021).",
+  "notes": "OC REB/Registry (Irvine/Newport HQ): Newport Beach-based; Creekside at Providence Nashville $64M (2021). | Asset classes added from own site (OC asset_mix): Industrial",
   "last_checked": "2026-12-17"
  },
  {
@@ -20439,12 +20440,14 @@
   "metros": {
    "OC": {
     "presence": "HQ",
-    "local_team": "Yes"
+    "local_team": "Yes",
+    "locations": "Newport Beach",
+    "region": "Irvine, Newport & Airport Area"
    }
   },
   "business_model": "Developer; Owner-Operator",
   "primary_asset_class": "",
-  "asset_classes": "Senior housing",
+  "asset_classes": "Senior housing; Multifamily",
   "multifamily_focus": "",
   "strategy": "",
   "capital_source": "",
@@ -20457,11 +20460,11 @@
   "v1_id": "",
   "v1_tier": "",
   "added_in": "v2",
-  "verification": "Partial",
+  "verification": "Verified",
   "source_url": "https://rebusinessonline.com/mcshane-to-build-138-unit-seniors-housing-property-near-nashville-for-avenida-partners/",
-  "other_sources": "https://rebusinessonline.com/mcshane-to-build-138-unit-seniors-housing-property-near-nashville-for-avenida-partners/; https://www.avenidapartners.com/",
-  "found_by": "REB-OC; SITE-OC",
-  "notes": "OC REB/Registry (Irvine/Newport HQ): Newport Beach-based active-adult/seniors developer.",
+  "other_sources": "https://rebusinessonline.com/mcshane-to-build-138-unit-seniors-housing-property-near-nashville-for-avenida-partners/; https://www.avenidapartners.com/; https://rebusinessonline.com/know-what-your-consumers-want-and-expect-advise-active-adult-developers/; https://www.avenidapartners.com/our-communities",
+  "found_by": "REB-OC; SITE-OC; MIX-OC",
+  "notes": "OC REB/Registry (Irvine/Newport HQ): Newport Beach-based active-adult/seniors developer. | OC MF/commercial check: Already in db as Newport Beach-based (REB). REB (2024-03): national RE development firm with offices in Newport Beach, CA and Nashville, TN; active adult communities. | Asset classes added from own site (OC asset_mix): Multifamily",
   "last_checked": "2026-12-17"
  },
  {
@@ -20594,7 +20597,7 @@
   },
   "business_model": "Fund Manager / PE",
   "primary_asset_class": "",
-  "asset_classes": "Affordable housing; Senior housing",
+  "asset_classes": "Affordable housing; Senior housing; Multifamily",
   "multifamily_focus": "",
   "strategy": "",
   "capital_source": "",
@@ -20609,9 +20612,9 @@
   "added_in": "v2",
   "verification": "Verified",
   "source_url": "https://theregistrysocal.com/pef-advisors-acquires-59-unit-harmony-park-senior-apartments-in-buena-park-for-11-5mm-its-eighth-buy-for-third-preservation-fund/",
-  "other_sources": "https://theregistrysocal.com/irvines-pef-advisors-taps-irei-managing-director-david-mac-mcwhorter-for-advisory-board/; https://www.sec.gov/data-research/sec-markets-data/information-about-registered-investment-advisers-exempt-reporting-advisers",
+  "other_sources": "https://theregistrysocal.com/irvines-pef-advisors-taps-irei-managing-director-david-mac-mcwhorter-for-advisory-board/; https://www.sec.gov/data-research/sec-markets-data/information-about-registered-investment-advisers-exempt-reporting-advisers; https://pefadvisors.com/",
   "found_by": "REB-OC; SEC-ADV-OC",
-  "notes": "OC REB/Registry (Irvine/Newport HQ): Irvine-based affordable preservation funds (PEF Advisors); Harmony Park Buena Park 59u, 8th buy for Fund III (2026).",
+  "notes": "OC REB/Registry (Irvine/Newport HQ): Irvine-based affordable preservation funds (PEF Advisors); Harmony Park Buena Park 59u, 8th buy for Fund III (2026). | Asset classes added from own site (OC asset_mix): Multifamily",
   "last_checked": "2026-12-17"
  },
  {
@@ -20968,7 +20971,7 @@
   },
   "business_model": "Developer; Owner-Operator",
   "primary_asset_class": "",
-  "asset_classes": "Self-storage",
+  "asset_classes": "Self-storage; Industrial",
   "multifamily_focus": "",
   "strategy": "",
   "capital_source": "",
@@ -20985,7 +20988,7 @@
   "source_url": "https://theregistrysocal.com/westport-properties-delivers-183000-sqft-1402-unit-self-storage-project-in-covina-on-8mm-former-church-site/",
   "other_sources": "https://www.westportproperties.net/",
   "found_by": "REB-OC; SITE-OC",
-  "notes": "OC REB/Registry (Irvine/Newport HQ): Newport Beach-based self-storage developer; 1,402-unit Covina facility (2026). | OC site check: HQ 660 Newport Center Dr, Suite 1450, Newport Beach.",
+  "notes": "OC REB/Registry (Irvine/Newport HQ): Newport Beach-based self-storage developer; 1,402-unit Covina facility (2026). | OC site check: HQ 660 Newport Center Dr, Suite 1450, Newport Beach. | Asset classes added from own site (OC asset_mix): Industrial",
   "last_checked": "2026-12-17"
  },
  {
@@ -21006,7 +21009,7 @@
   },
   "business_model": "Owner-Operator",
   "primary_asset_class": "",
-  "asset_classes": "Retail; Mixed-use",
+  "asset_classes": "Retail; Mixed-use; Multifamily",
   "multifamily_focus": "",
   "strategy": "",
   "capital_source": "",
@@ -21023,7 +21026,7 @@
   "source_url": "https://theregistrysocal.com/jh-real-estate-partners-lands-figat7th-in-high-60mm-deal-as-brookfield-exits-downtown-la-retail/",
   "other_sources": "https://www.jhrep.com/",
   "found_by": "REB-OC; SITE-OC",
-  "notes": "OC REB/Registry (Irvine/Newport HQ): Newport Beach-based; FIGat7th DTLA retail $68.5M (2026). | OC site check: HQ 520 Newport Center Dr, Suite 780, Newport Beach.",
+  "notes": "OC REB/Registry (Irvine/Newport HQ): Newport Beach-based; FIGat7th DTLA retail $68.5M (2026). | OC site check: HQ 520 Newport Center Dr, Suite 780, Newport Beach. | Asset classes added from own site (OC asset_mix): Multifamily",
   "last_checked": "2026-12-17"
  },
  {
@@ -21193,7 +21196,7 @@
   },
   "business_model": "Owner-Operator",
   "primary_asset_class": "",
-  "asset_classes": "Retail",
+  "asset_classes": "Retail; Mixed-use",
   "multifamily_focus": "",
   "strategy": "",
   "capital_source": "",
@@ -21210,7 +21213,7 @@
   "source_url": "https://theregistrysocal.com/trc-retail-pays-66mm-for-115000-sqft-shopping-center-in-la-canada-flintridge/",
   "other_sources": "https://trcretail.com/",
   "found_by": "REB-OC; SITE-OC",
-  "notes": "OC REB/Registry (Irvine/Newport HQ): Newport Beach-based; La Canada Town Center $66M (2024). | OC site check: HQ 3333 Michelson Dr, Suite 925, Irvine.",
+  "notes": "OC REB/Registry (Irvine/Newport HQ): Newport Beach-based; La Canada Town Center $66M (2024). | OC site check: HQ 3333 Michelson Dr, Suite 925, Irvine. | Asset classes added from own site (OC asset_mix): Mixed-use",
   "last_checked": "2026-12-17"
  },
  {
@@ -21529,7 +21532,7 @@
   },
   "business_model": "Non-traded REIT / DST; Syndicator",
   "primary_asset_class": "",
-  "asset_classes": "Net lease; Multifamily; Diversified",
+  "asset_classes": "Net lease; Multifamily; Diversified; Senior housing; Student housing",
   "multifamily_focus": "",
   "strategy": "",
   "capital_source": "",
@@ -21546,7 +21549,7 @@
   "source_url": "https://rebusinessonline.com/stage-set-for-late-year-uplift-in-1031-deals/",
   "other_sources": "https://www.1031crowdfunding.com/",
   "found_by": "REB-OC; SITE-OC",
-  "notes": "OC REB/Registry (Irvine/Newport HQ): Irvine-based 1031/DST marketplace and sponsor (REB 2025). | OC site check: HQ 2603 Main St #1050, Irvine.",
+  "notes": "OC REB/Registry (Irvine/Newport HQ): Irvine-based 1031/DST marketplace and sponsor (REB 2025). | OC site check: HQ 2603 Main St #1050, Irvine. | Asset classes added from own site (OC asset_mix): Senior housing; Student housing",
   "last_checked": "2026-12-17"
  },
  {
@@ -24059,7 +24062,7 @@
   },
   "business_model": "Developer; Public REIT",
   "primary_asset_class": "",
-  "asset_classes": "Land / Master-planned",
+  "asset_classes": "Land / Master-planned; Affordable housing; Mixed-use",
   "multifamily_focus": "",
   "strategy": "",
   "capital_source": "",
@@ -24076,7 +24079,7 @@
   "source_url": "https://theregistrysocal.com/five-point-posts-q1-loss-launches-40mm-buyback-as-california-land-sales-slide-to-back-half/",
   "other_sources": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001574197; https://www.fivepoint.com/",
   "found_by": "REB-OC; EDGAR-OC; SITE-OC",
-  "notes": "OC REB/Registry (OC deals): NYSE: FPH; Irvine-based master-plan developer (Great Park Neighborhoods); EDGAR: 2000 FivePoint, Irvine. | EDGAR business address: 2000 FivePoint, 4th Floor, Irvine 92618.",
+  "notes": "OC REB/Registry (OC deals): NYSE: FPH; Irvine-based master-plan developer (Great Park Neighborhoods); EDGAR: 2000 FivePoint, Irvine. | EDGAR business address: 2000 FivePoint, 4th Floor, Irvine 92618. | Asset classes added from own site (OC asset_mix): Affordable housing; Mixed-use",
   "last_checked": "2026-12-17"
  },
  {
@@ -24543,7 +24546,7 @@
   },
   "business_model": "Homebuilder; Developer",
   "primary_asset_class": "",
-  "asset_classes": "For-sale residential",
+  "asset_classes": "For-sale residential; Affordable housing",
   "multifamily_focus": "",
   "strategy": "",
   "capital_source": "",
@@ -24558,9 +24561,9 @@
   "added_in": "v2",
   "verification": "Verified",
   "source_url": "https://www.olsonhomes.com",
-  "other_sources": "https://theregistrysocal.com/olson-company-lands-35mm-loan-to-build-40-unit-solana-walk-townhomes-on-yorba-linda-church-land/",
+  "other_sources": "https://theregistrysocal.com/olson-company-lands-35mm-loan-to-build-40-unit-solana-walk-townhomes-on-yorba-linda-church-land/; https://www.olsonhomes.com/why-olson/our-vision/",
   "found_by": "LOCAL-OC",
-  "notes": "OC local (Registry/site): Seal Beach-based infill homebuilder (site: HQ 3010 Old Ranch Pkwy); Solana Walk Yorba Linda $35M construction loan (2026).",
+  "notes": "OC local (Registry/site): Seal Beach-based infill homebuilder (site: HQ 3010 Old Ranch Pkwy); Solana Walk Yorba Linda $35M construction loan (2026). | Asset classes added from own site (OC asset_mix): Affordable housing",
   "last_checked": "2026-12-17"
  },
  {
@@ -24580,7 +24583,7 @@
   },
   "business_model": "Developer; Owner-Operator",
   "primary_asset_class": "",
-  "asset_classes": "Office; Mixed-use",
+  "asset_classes": "Office; Mixed-use; Multifamily; Retail",
   "multifamily_focus": "",
   "strategy": "",
   "capital_source": "",
@@ -24595,9 +24598,9 @@
   "added_in": "v2",
   "verification": "Verified",
   "source_url": "https://www.mwinvestmentgroup.com",
-  "other_sources": "https://theregistrysocal.com/mw-investment-group-buys-135308-sqft-fairway-center-ii-in-brea-for-27-85mm/",
+  "other_sources": "https://theregistrysocal.com/mw-investment-group-buys-135308-sqft-fairway-center-ii-in-brea-for-27-85mm/; https://mwinvestmentgroup.com/",
   "found_by": "LOCAL-OC",
-  "notes": "OC local (Registry/site): Ladera Ranch-based infill developer (site); bought Fairway Center II Brea 135k SF $27.85M (2026).",
+  "notes": "OC local (Registry/site): Ladera Ranch-based infill developer (site); bought Fairway Center II Brea 135k SF $27.85M (2026). | Asset classes added from own site (OC asset_mix): Multifamily; Retail",
   "last_checked": "2026-12-17"
  },
  {
@@ -24617,7 +24620,7 @@
   },
   "business_model": "Developer",
   "primary_asset_class": "",
-  "asset_classes": "Land / Master-planned; For-sale residential",
+  "asset_classes": "Land / Master-planned; For-sale residential; Mixed-use",
   "multifamily_focus": "",
   "strategy": "",
   "capital_source": "",
@@ -24632,9 +24635,9 @@
   "added_in": "v2",
   "verification": "Verified",
   "source_url": "https://www.ranchomissionviejo.com",
-  "other_sources": "https://theregistrysocal.com/rancho-mission-viejo-launches-326-home-senior-village-starting-in-mid-900000s/",
+  "other_sources": "https://theregistrysocal.com/rancho-mission-viejo-launches-326-home-senior-village-starting-in-mid-900000s/; https://www.ranchomissionviejo.com/about",
   "found_by": "LOCAL-OC",
-  "notes": "OC local (Registry/site): Master-plan developer and ranch owner of Rancho Mission Viejo (site); 326-home senior village (2025).",
+  "notes": "OC local (Registry/site): Master-plan developer and ranch owner of Rancho Mission Viejo (site); 326-home senior village (2025). | Asset classes added from own site (OC asset_mix): Mixed-use",
   "last_checked": "2026-12-17"
  },
  {
@@ -25367,9 +25370,16 @@
   "hq_metro": "CA-other",
   "metros": {
    "OC": {
-    "presence": "Portfolio only",
-    "local_team": "No",
-    "locations": "Newport Beach"
+    "presence": "Office",
+    "local_team": "Yes",
+    "locations": "Newport Beach",
+    "region": "Irvine, Newport & Airport Area"
+   },
+   "LAC": {
+    "presence": "Office",
+    "local_team": "Yes",
+    "locations": "Los Angeles",
+    "region": "Westside"
    }
   },
   "business_model": "Developer",
@@ -25389,9 +25399,9 @@
   "added_in": "v2",
   "verification": "Partial",
   "source_url": "https://theregistrysocal.com/related-california-secures-planning-approval-for-twin-22-story-luxury-condo-towers-near-fashion-island-in-newport-beach/",
-  "other_sources": "",
+  "other_sources": "https://www.relatedcalifornia.com/contact",
   "found_by": "LOCAL-OC",
-  "notes": "OC local (Registry/site): Twin 22-story condo towers near Fashion Island, Newport Beach approved (2026). OC office to confirm.",
+  "notes": "OC office (site): Site regional offices: Orange County, 660 Newport Center Dr Ste 1250, Newport Beach; Related Affordable, 3719 S. Plaza Dr, Santa Ana. | LAC office (site): LA regional office 11601 Wilshire Blvd Ste 2020.",
   "last_checked": "2026-12-17"
  },
  {
@@ -26785,7 +26795,7 @@
   },
   "business_model": "Owner-Operator; Developer",
   "primary_asset_class": "",
-  "asset_classes": "Affordable housing",
+  "asset_classes": "Affordable housing; Multifamily",
   "multifamily_focus": "",
   "strategy": "",
   "capital_source": "",
@@ -26800,9 +26810,9 @@
   "added_in": "v2",
   "verification": "Verified",
   "source_url": "https://cpp-housing.com/",
-  "other_sources": "",
+  "other_sources": "https://www.cpp-housing.com/",
   "found_by": "CRM-OC",
-  "notes": "OC CRM check (site): Site: affordable housing preservation owner; West Coast office 17782 Sky Park Circle, Irvine; East Coast office Reston, VA. HQ not labeled on site.",
+  "notes": "OC CRM check (site): Site: affordable housing preservation owner; West Coast office 17782 Sky Park Circle, Irvine; East Coast office Reston, VA. HQ not labeled on site. | Asset classes added from own site (OC asset_mix): Multifamily",
   "last_checked": "2026-12-17"
  },
  {
@@ -26880,6 +26890,485 @@
   "other_sources": "",
   "found_by": "CRM-OC",
   "notes": "OC CRM check (site): Site: retail properties span 1.4M SF across LA County, Orange County and Inland Empire; apartments and manufactured homes; 520 W. Willow St, Long Beach (Amusement Industry, Inc. dba Westland Real Estate Group). OC asset cities not listed.",
+  "last_checked": "2026-12-17"
+ },
+ {
+  "firm_id": "HCG-0707",
+  "firm_name": "Steadfast Companies",
+  "aliases": "",
+  "website": "https://steadfastcompanies.com/",
+  "parent_company": "",
+  "hq_city": "Irvine",
+  "hq_state": "CA",
+  "hq_metro": "OC",
+  "metros": {
+   "OC": {
+    "presence": "HQ",
+    "local_team": "Yes",
+    "hq_zip": "92612",
+    "region": "Irvine, Newport & Airport Area"
+   }
+  },
+  "business_model": "Owner-Operator; Fund Manager / PE",
+  "primary_asset_class": "",
+  "asset_classes": "Multifamily",
+  "multifamily_focus": "",
+  "strategy": "",
+  "capital_source": "",
+  "size_units": "",
+  "size_aum": "",
+  "size_band": "",
+  "size_source": "",
+  "functions_seen": "",
+  "on_hanley_list": "",
+  "v1_id": "",
+  "v1_tier": "",
+  "added_in": "v2",
+  "verification": "Verified",
+  "source_url": "https://steadfastcompanies.com/contact",
+  "other_sources": "",
+  "found_by": "MIX-OC",
+  "notes": "OC MF/commercial check: Site: 18100 Von Karman Ave Ste 500, Irvine; apartment communities owned and/or managed.",
+  "last_checked": "2026-12-17"
+ },
+ {
+  "firm_id": "HCG-0708",
+  "firm_name": "Lyon Living",
+  "aliases": "Lyon Management Group",
+  "website": "https://lyonliving.com/",
+  "parent_company": "",
+  "hq_city": "Newport Beach",
+  "hq_state": "CA",
+  "hq_metro": "OC",
+  "metros": {
+   "OC": {
+    "presence": "HQ",
+    "local_team": "Yes",
+    "hq_zip": "92660",
+    "region": "Irvine, Newport & Airport Area"
+   },
+   "LAC": {
+    "presence": "Portfolio only",
+    "local_team": "No",
+    "locations": "Lakewood",
+    "region": "South Bay, Long Beach & Gateway"
+   }
+  },
+  "business_model": "Owner-Operator; Property Manager",
+  "primary_asset_class": "",
+  "asset_classes": "Multifamily; Retail",
+  "multifamily_focus": "",
+  "strategy": "",
+  "capital_source": "",
+  "size_units": "",
+  "size_aum": "",
+  "size_band": "",
+  "size_source": "",
+  "functions_seen": "",
+  "on_hanley_list": "",
+  "v1_id": "",
+  "v1_tier": "",
+  "added_in": "v2",
+  "verification": "Verified",
+  "source_url": "https://lyonliving.com/",
+  "other_sources": "https://theregistrysocal.com/pacific-retail-capital-partners-lyon-living-and-silverpeak-purchase-2mm-sqft-lakewood-center-from-macerich/",
+  "found_by": "MIX-OC; MIX-LAC",
+  "notes": "OC MF/commercial check: Site: Lyon Management Group, Inc., 4901 Birch St, Newport Beach (apartment communities). Registry (2025-08): JV with Pacific Retail Capital Partners and Silverpeak bought 2MM SF Lakewood Center from Macerich for $332.1MM. | LAC MF/commercial check: Registry (2025-08): JV with Pacific Retail Capital Partners and Silverpeak bought 2MM SF Lakewood Center (Lakewood) from Macerich for $332.1MM.",
+  "last_checked": "2026-12-17"
+ },
+ {
+  "firm_id": "HCG-0709",
+  "firm_name": "Arnel & Affiliates",
+  "aliases": "Arnel",
+  "website": "https://arnel.com/",
+  "parent_company": "",
+  "hq_city": "",
+  "hq_state": "",
+  "hq_metro": "",
+  "metros": {
+   "OC": {
+    "presence": "Office",
+    "local_team": "Yes",
+    "locations": "Costa Mesa",
+    "region": "Irvine, Newport & Airport Area"
+   },
+   "LAC": {
+    "presence": "Portfolio only",
+    "local_team": "No",
+    "locations": "City of Industry",
+    "region": "San Gabriel Valley & East"
+   }
+  },
+  "business_model": "Owner-Operator; Developer",
+  "primary_asset_class": "",
+  "asset_classes": "Multifamily; Office; Retail; Industrial",
+  "multifamily_focus": "",
+  "strategy": "",
+  "capital_source": "",
+  "size_units": "",
+  "size_aum": "",
+  "size_band": "",
+  "size_source": "",
+  "functions_seen": "",
+  "on_hanley_list": "",
+  "v1_id": "",
+  "v1_tier": "",
+  "added_in": "v2",
+  "verification": "Verified",
+  "source_url": "https://arnel.com/",
+  "other_sources": "https://arnel.com/contact",
+  "found_by": "MIX-OC; MIX-LAC",
+  "notes": "OC MF/commercial check: Site: privately owned diversified RE company (est. 1968), develops and manages residential and commercial property in Southern California: 20 apartment communities (5,500+ units) and 2MM SF office, retail and industrial. OC: Metro Pointe Business Center (949 South Coast Dr, Costa Mesa) and Central Pointe Business Centers (Santa Ana). Corporate HQ not labeled on site. | LAC MF/commercial check: Site: Puente Hills Business Center, 17800 Castleton St, City of Industry (on-site leasing office).",
+  "last_checked": "2026-12-17"
+ },
+ {
+  "firm_id": "HCG-0710",
+  "firm_name": "Jamboree Housing Corporation",
+  "aliases": "Jamboree Housing",
+  "website": "https://www.jamboreehousing.com/",
+  "parent_company": "",
+  "hq_city": "Irvine",
+  "hq_state": "CA",
+  "hq_metro": "OC",
+  "metros": {
+   "OC": {
+    "presence": "HQ",
+    "local_team": "Yes",
+    "hq_zip": "92614",
+    "region": "Irvine, Newport & Airport Area"
+   }
+  },
+  "business_model": "Public / Nonprofit; Developer",
+  "primary_asset_class": "",
+  "asset_classes": "Affordable housing",
+  "multifamily_focus": "",
+  "strategy": "",
+  "capital_source": "",
+  "size_units": "",
+  "size_aum": "",
+  "size_band": "",
+  "size_source": "",
+  "functions_seen": "",
+  "on_hanley_list": "",
+  "v1_id": "",
+  "v1_tier": "",
+  "added_in": "v2",
+  "verification": "Verified",
+  "source_url": "https://www.jamboreehousing.com/",
+  "other_sources": "",
+  "found_by": "MIX-OC",
+  "notes": "OC MF/commercial check: Site: affordable housing developer; 17701 Cowan Ave Ste 200, Irvine.",
+  "last_checked": "2026-12-17"
+ },
+ {
+  "firm_id": "HCG-0711",
+  "firm_name": "Craig Realty Group",
+  "aliases": "",
+  "website": "https://www.craigrealtygroup.com/",
+  "parent_company": "",
+  "hq_city": "Newport Beach",
+  "hq_state": "CA",
+  "hq_metro": "OC",
+  "metros": {
+   "OC": {
+    "presence": "HQ",
+    "local_team": "Yes",
+    "hq_zip": "92660",
+    "region": "Irvine, Newport & Airport Area"
+   }
+  },
+  "business_model": "Developer; Owner-Operator",
+  "primary_asset_class": "",
+  "asset_classes": "Retail",
+  "multifamily_focus": "",
+  "strategy": "",
+  "capital_source": "",
+  "size_units": "",
+  "size_aum": "",
+  "size_band": "",
+  "size_source": "",
+  "functions_seen": "",
+  "on_hanley_list": "",
+  "v1_id": "",
+  "v1_tier": "",
+  "added_in": "v2",
+  "verification": "Verified",
+  "source_url": "https://www.craigrealtygroup.com/contact",
+  "other_sources": "",
+  "found_by": "MIX-OC",
+  "notes": "OC MF/commercial check: Site: full-service RE development and management company based in Newport Beach (corporate HQ 4100 MacArthur Blvd Ste 100); outlet centers incl. Outlets at San Clemente.",
+  "last_checked": "2026-12-17"
+ },
+ {
+  "firm_id": "HCG-0712",
+  "firm_name": "The Koll Company",
+  "aliases": "Koll",
+  "website": "https://www.koll.com/",
+  "parent_company": "",
+  "hq_city": "Irvine",
+  "hq_state": "CA",
+  "hq_metro": "OC",
+  "metros": {
+   "OC": {
+    "presence": "HQ",
+    "local_team": "Yes",
+    "hq_zip": "92614",
+    "region": "Irvine, Newport & Airport Area"
+   }
+  },
+  "business_model": "Developer; Owner-Operator; Fund Manager / PE",
+  "primary_asset_class": "",
+  "asset_classes": "Office; Industrial",
+  "multifamily_focus": "",
+  "strategy": "",
+  "capital_source": "",
+  "size_units": "",
+  "size_aum": "",
+  "size_band": "",
+  "size_source": "",
+  "functions_seen": "",
+  "on_hanley_list": "",
+  "v1_id": "",
+  "v1_tier": "",
+  "added_in": "v2",
+  "verification": "Verified",
+  "source_url": "https://www.koll.com/",
+  "other_sources": "",
+  "found_by": "MIX-OC",
+  "notes": "OC MF/commercial check: Site: full-service RE operating company headquartered in Irvine (17755 Sky Park Circle); current strategy value-add industrial and office acquisitions and Class A/B office and industrial development in nine western states.",
+  "last_checked": "2026-12-17"
+ },
+ {
+  "firm_id": "HCG-0713",
+  "firm_name": "Dahn Corporation",
+  "aliases": "Dahn Corp",
+  "website": "https://dahncorporation.com/",
+  "parent_company": "",
+  "hq_city": "Newport Beach",
+  "hq_state": "CA",
+  "hq_metro": "OC",
+  "metros": {
+   "OC": {
+    "presence": "HQ",
+    "local_team": "Yes",
+    "region": "Irvine, Newport & Airport Area"
+   }
+  },
+  "business_model": "Developer; Owner-Operator; Syndicator",
+  "primary_asset_class": "",
+  "asset_classes": "Self-storage; Manufactured housing",
+  "multifamily_focus": "",
+  "strategy": "",
+  "capital_source": "",
+  "size_units": "",
+  "size_aum": "",
+  "size_band": "",
+  "size_source": "",
+  "functions_seen": "",
+  "on_hanley_list": "",
+  "v1_id": "",
+  "v1_tier": "",
+  "added_in": "v2",
+  "verification": "Verified",
+  "source_url": "https://dahncorporation.com/about",
+  "other_sources": "",
+  "found_by": "MIX-OC",
+  "notes": "OC MF/commercial check: Site: private RE development and asset management company headquartered in Newport Beach; 120+ self-storage properties developed or acquired; also mobile home parks; investor programs.",
+  "last_checked": "2026-12-17"
+ },
+ {
+  "firm_id": "HCG-0714",
+  "firm_name": "Watt Companies",
+  "aliases": "Watt Capital Partners",
+  "website": "https://www.wattcompanies.com/",
+  "parent_company": "",
+  "hq_city": "Santa Monica",
+  "hq_state": "CA",
+  "hq_metro": "LAC",
+  "metros": {
+   "LAC": {
+    "presence": "HQ",
+    "local_team": "Yes",
+    "hq_zip": "90405",
+    "region": "Westside"
+   }
+  },
+  "business_model": "Developer; Owner-Operator",
+  "primary_asset_class": "",
+  "asset_classes": "Office",
+  "multifamily_focus": "",
+  "strategy": "",
+  "capital_source": "",
+  "size_units": "",
+  "size_aum": "",
+  "size_band": "",
+  "size_source": "",
+  "functions_seen": "",
+  "on_hanley_list": "",
+  "v1_id": "",
+  "v1_tier": "",
+  "added_in": "v2",
+  "verification": "Verified",
+  "source_url": "https://www.wattcompanies.com/contact",
+  "other_sources": "",
+  "found_by": "MIX-LAC",
+  "notes": "LAC MF/commercial check: Site: 2716 Ocean Park Blvd Ste 2025, Santa Monica; Watt Plaza (Class-A office, Century City). Other asset classes not stated on the pages read.",
+  "last_checked": "2026-12-17"
+ },
+ {
+  "firm_id": "HCG-0715",
+  "firm_name": "The Ratkovich Company",
+  "aliases": "Ratkovich Company",
+  "website": "https://www.ratkovich.com/",
+  "parent_company": "",
+  "hq_city": "Alhambra",
+  "hq_state": "CA",
+  "hq_metro": "LAC",
+  "metros": {
+   "LAC": {
+    "presence": "HQ",
+    "local_team": "Yes",
+    "hq_zip": "91803",
+    "region": "San Gabriel Valley & East"
+   }
+  },
+  "business_model": "Developer; Owner-Operator",
+  "primary_asset_class": "",
+  "asset_classes": "Mixed-use; Office; Retail",
+  "multifamily_focus": "",
+  "strategy": "",
+  "capital_source": "",
+  "size_units": "",
+  "size_aum": "",
+  "size_band": "",
+  "size_source": "",
+  "functions_seen": "",
+  "on_hanley_list": "",
+  "v1_id": "",
+  "v1_tier": "",
+  "added_in": "v2",
+  "verification": "Verified",
+  "source_url": "https://www.ratkovich.com/contact",
+  "other_sources": "https://www.ratkovich.com/",
+  "found_by": "MIX-LAC",
+  "notes": "LAC MF/commercial check: Site: 1000 S. Fremont Ave, Alhambra; urban transformation projects in LA incl. West Harbor (42-acre San Pedro waterfront district).",
+  "last_checked": "2026-12-17"
+ },
+ {
+  "firm_id": "HCG-0716",
+  "firm_name": "Veleta Capital",
+  "aliases": "Veleta Capital Partners",
+  "website": "https://www.veletacapital.com/",
+  "parent_company": "",
+  "hq_city": "El Segundo",
+  "hq_state": "CA",
+  "hq_metro": "LAC",
+  "metros": {
+   "LAC": {
+    "presence": "HQ",
+    "local_team": "Yes",
+    "hq_zip": "90245",
+    "region": "South Bay, Long Beach & Gateway"
+   }
+  },
+  "business_model": "Fund Manager / PE; Lender / Debt Fund",
+  "primary_asset_class": "",
+  "asset_classes": "Multifamily; RE debt",
+  "multifamily_focus": "",
+  "strategy": "",
+  "capital_source": "",
+  "size_units": "",
+  "size_aum": "",
+  "size_band": "",
+  "size_source": "",
+  "functions_seen": "",
+  "on_hanley_list": "",
+  "v1_id": "",
+  "v1_tier": "",
+  "added_in": "v2",
+  "verification": "Verified",
+  "source_url": "https://www.veletacapital.com/contact",
+  "other_sources": "https://www.veletacapital.com/about",
+  "found_by": "MIX-LAC",
+  "notes": "LAC MF/commercial check: Site: headquartered in Los Angeles (134 Lomita St, El Segundo); RE private equity and lending; multifamily and commercial track record.",
+  "last_checked": "2026-12-17"
+ },
+ {
+  "firm_id": "HCG-0717",
+  "firm_name": "Abode Communities",
+  "aliases": "",
+  "website": "https://abodecommunities.org/",
+  "parent_company": "",
+  "hq_city": "Los Angeles",
+  "hq_state": "CA",
+  "hq_metro": "LAC",
+  "metros": {
+   "LAC": {
+    "presence": "HQ",
+    "local_team": "Yes",
+    "hq_zip": "90033",
+    "region": "Central LA"
+   }
+  },
+  "business_model": "Public / Nonprofit; Developer",
+  "primary_asset_class": "",
+  "asset_classes": "Affordable housing",
+  "multifamily_focus": "",
+  "strategy": "",
+  "capital_source": "",
+  "size_units": "",
+  "size_aum": "",
+  "size_band": "",
+  "size_source": "",
+  "functions_seen": "",
+  "on_hanley_list": "In CRM",
+  "v1_id": "",
+  "v1_tier": "",
+  "added_in": "v2",
+  "verification": "Verified",
+  "source_url": "https://abodecommunities.org/contact/",
+  "other_sources": "",
+  "found_by": "MIX-LAC",
+  "notes": "LAC MF/commercial check: Site: main office 2420 E. Cesar E. Chavez Ave #101, Los Angeles; affordable housing developer/owner.",
+  "last_checked": "2026-12-17"
+ },
+ {
+  "firm_id": "HCG-0718",
+  "firm_name": "Onni Group",
+  "aliases": "Onni",
+  "website": "https://onni.com/",
+  "parent_company": "",
+  "hq_city": "Vancouver",
+  "hq_state": "BC",
+  "hq_metro": "BC",
+  "metros": {
+   "LAC": {
+    "presence": "Office",
+    "local_team": "Yes",
+    "locations": "Los Angeles",
+    "region": "Central LA"
+   }
+  },
+  "business_model": "Developer; Owner-Operator",
+  "primary_asset_class": "",
+  "asset_classes": "Multifamily; Office; Retail; Mixed-use",
+  "multifamily_focus": "",
+  "strategy": "",
+  "capital_source": "",
+  "size_units": "",
+  "size_aum": "",
+  "size_band": "",
+  "size_source": "",
+  "functions_seen": "",
+  "on_hanley_list": "",
+  "v1_id": "",
+  "v1_tier": "",
+  "added_in": "v2",
+  "verification": "Verified",
+  "source_url": "https://onni.com/",
+  "other_sources": "",
+  "found_by": "MIX-LAC",
+  "notes": "LAC MF/commercial check: Site: offices incl. Los Angeles (1031 S Broadway Ste 400, 90015); commercial property and rental apartments across North America. HQ Vancouver.",
   "last_checked": "2026-12-17"
  }
 ]
