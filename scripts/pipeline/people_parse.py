@@ -45,6 +45,14 @@ FOREIGN = re.compile(r"\b(EMEA|UK|U\.K\.|Europe|European|Asia|APAC|Australia|Jap
 UNIQUE = re.compile(r"^(chief executive officer|ceo|chief financial officer|cfo|chief operating officer|coo|chief investment officer|cio|president|founder and chairman|chairman|founder & ceo|founder and ceo)$", re.I)
 
 
+CAPS = re.compile(r"^[A-Z][A-Z'\-]+(?: [A-Z]\.)?(?: [A-Z][A-Z'\-]+){1,2}$")
+
+
+ACR = {'CEO', 'CFO', 'COO', 'CIO', 'CTO', 'CAO', 'CCO', 'SVP', 'EVP', 'VP', 'LLC', 'IR', 'II', 'III', 'IV', 'CPA', 'CFA', 'MBA', 'USA', 'US'}
+def tc(s):  # title-case an ALL-CAPS line, keeping acronyms
+    return ' '.join(w if w.strip('.,&()') in ACR else w.title() for w in s.split())
+
+
 def parse_file(path):
     lines = [l.strip() for l in open(path, errors='ignore').read().split('\n')]
     url = lines[0] if lines and lines[0].startswith('http') else ''
@@ -55,10 +63,13 @@ def parse_file(path):
         m = re.match(r"^(.{5,40}?)\s*(?:,|\||–|—|-)\s+(.{3,90})$", l)
         if m and is_name(m.group(1)) and is_title(m.group(2)):
             out.add((m.group(1).strip(), m.group(2).strip())); continue
-        if is_name(l):
-            for j in (i + 1,):
-                if 0 <= j < len(L) and is_title(L[j]) and not is_name(L[j]):
-                    out.add((l, re.sub(r'^(he/him|she/her|they/them)\s+', '', L[j]))); break
+        nm = l.title() if CAPS.match(l) else l  # ALL-CAPS name lines (several SLC sites); v1.3a
+        if is_name(nm):
+            j = i + 1
+            while j < len(L) and not L[j]: j += 1  # renders often put a blank line between name and title; v1.3a
+            if j < len(L) and is_title(L[j]) and not is_name(L[j].title() if CAPS.match(L[j]) else L[j]):
+                t = tc(L[j]) if L[j].isupper() else L[j]
+                out.add((nm, re.sub(r'^(he/him|she/her|they/them)\s+', '', t, flags=re.I).rstrip(':').strip()))
     return url, out
 
 
