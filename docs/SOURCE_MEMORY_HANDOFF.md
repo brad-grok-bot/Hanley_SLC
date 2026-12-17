@@ -153,3 +153,16 @@ Metro code **OC** (Orange County only; LA County is `LAC`). Four sub-regions in 
 | **National firms' city office pages** | Lincoln Property (El Segundo), Related California (Newport Beach, West LA) | A firm's own office page is enough for an Office upgrade |
 | **Skipped/unreachable** | donahueschriber.com (TLS name mismatch, not bypassed), kor.com (403), tnpre.com (401), a JS-only site, four sites with no connection | Logged in `sources.json` under MIX-OC |
 
+## 9. San Diego County (SD), Dec 2026: verdicts by source
+| Source | Result | Verdict |
+|---|---|---|
+| **REBusiness WP API** (`reb_pull.py SD`) | 816 SD posts of 4,255; 56 HQ + 110 portfolio firms; 151 signals after 20 fixes | Still the backbone. SD names collide with San Marcos, **Texas**, street names (Overland Ave) and broker surnames (Olson, Simon): exclude Texas in the city regex and review every Growth/Exit row |
+| **The Registry SoCal WP API** (`wp_pull.py SD https://theregistrysocal.com ...`) | 1,974 posts; HQ evidence ("San Diego-based X"); 80 signals | Best SD feed; the same event often appears in 2-3 posts, so drop duplicates by hand |
+| **Form D** (`formd_pull.py SD`) | 912 issuers, 102 clusters, 11 map rows, 4 new sponsors, 8 raises | Thinner than OC; worth it for issuer street addresses (ConAm, Cast, IQHQ) when a site shows none |
+| **SEC adviser roster** | 9 RE advisers, 2 new (StepStone Group RE, Mission Driven Finance) | Small, clean |
+| **Firm sites** (`site_find.py`, `verify_sites.py`, `office_check.py --all`) | 63 sites, 33 HQ ZIPs, 17 SD offices, 12 portfolio rows | Generic domains are often other businesses (manchesterfinancial.com is a wealth advisor; found only at people review): open the team page before trusting a domain |
+| **Targeted search for mixed owners** | Floit, Davisson, Schnitzer (SD office) | Family-owned SD owners rarely trade; search for them directly |
+| **CRM (read-only)** | 51 SD matches, 10 CRM firms added from SD posts on disk | Name-match review: Atlas Capital Group is not Atlas Management Group |
+| **Blocked** | robots AI-disallow: sdbj.com, sandiegouniontribune.com, timesofsandiego.com, nbcsandiego.com, resmark.com, sunbelt-investment.com, iqhq.com, gid.com, wermers; bot walls: hines.com, weidner.com, kayneanderson.com, extraspace.com, pacificlife.com, commercialsearch.com, canyonpartners.com | Skipped and logged, not bypassed |
+| **Not yet mined** | Voice of San Diego, SD Daily Transcript, La Jolla Light, Coast News, city agendas, CTCAC awards (all robots OK) | Next refresh; they should lift East County and South Bay, where no local investor was confirmed |
+

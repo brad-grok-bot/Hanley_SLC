@@ -1,0 +1,23 @@
+{
+ "_note": "SD REB signal role fixes after hand review (2026-12-17). DROP = name collision, broker/street/person-name match, or a San Marcos, Texas post.",
+ "Pacific Properties Group|2026-05-05": "DROP",
+ "Pacifica Companies|2026-04-01": "DROP",
+ "TA Realty|2025-08-29": "Growth",
+ "Overland Group|2025-08-12": "DROP",
+ "Harbor Group International|2025-08-08": "DROP",
+ "Harbor Group International|2024-10-08": "DROP",
+ "Steerpoint Capital|2025-08-06": "DROP",
+ "The Olson Company|2024-11-07": "DROP",
+ "The Olson Company|2024-03-19": "DROP",
+ "Cast Capital Partners|2024-09-16": "Growth",
+ "Simon Property Group|2024-08-20": "DROP",
+ "Simon Property Group|2024-04-08": "DROP",
+ "EQT Real Estate|2024-01-09": "Growth",
+ "HomeFed|2024-01-09": "DROP",
+ "Newport National Corp.|2026-09-02": "Growth",
+ "Partners Capital|2024-11-22": "DROP",
+ "Partners Capital|2024-02-08": "DROP",
+ "Greystar|2024-08-22": "DROP",
+ "Investcorp|2024-12-11": "DROP",
+ "Ares Management|2026-09-01": "DROP"
+}

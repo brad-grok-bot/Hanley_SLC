@@ -200,5 +200,86 @@
   "verdict": "Useful. Own-site property-type menus are the best evidence of a mixed MF/commercial book; bios, news and services pages give false hits and are excluded.",
   "blocked": "",
   "date": "2026-12-17"
+ },
+ {
+  "channel": "REB-SD",
+  "metro": "SD",
+  "what": "rebusinessonline.com WP API, SD search terms, filtered by SD city regex (San Marcos, Texas excluded); reb_signals.py SD --since 2024-01-01 (fixes in metros/SD_signal_fixes.json)",
+  "yield": "4,255 corpus posts; 816 SD posts; 56 HQ firms + 110 portfolio firms curated (scripts/metros/SD/add_reb_firms.py); 151 signals after 20 hand fixes",
+  "verdict": "Strongest firm source again. SD names collide with Texas (San Marcos) and street names (Overland Ave): review every Growth/Exit row.",
+  "blocked": "",
+  "date": "2026-12-17"
+ },
+ {
+  "channel": "REG-SD",
+  "metro": "SD",
+  "what": "The Registry SoCal WP API (title + excerpt), SD city search terms; work/SD/wp_registry.json via scripts/pipeline/wp_pull.py",
+  "yield": "1,974 posts; evidence for REB-SD HQ rows; 80 headline signals (scripts/metros/SD/add_local_signals.py), 21 skipped as REB duplicates",
+  "verdict": "Best SD-specific deal and leadership feed. Same headline rules as OC; several duplicate posts per event: drop by hand.",
+  "blocked": "",
+  "date": "2026-12-17"
+ },
+ {
+  "channel": "FORMD-SD",
+  "metro": "SD",
+  "what": "SEC Form D data sets (OC quarters), CA issuers in SD cities, RE industry groups, clustered by street; formd_signals.py SD [--people]",
+  "yield": "912 issuers, 197 RE, 102 clusters; 11 map rows (metros/SD_formd_map.json); 4 new sponsors; 8 Capital raise signals; HQ streets for ConAm, Cast, IQHQ",
+  "verdict": "Thinner than OC (fewer syndicators). Useful for HQ street addresses when a site has none.",
+  "blocked": "",
+  "date": "2026-12-17"
+ },
+ {
+  "channel": "ADV-SD",
+  "metro": "SD",
+  "what": "SEC IA+ERA roster Dec 2026, main office in SD cities, real estate funds = Y",
+  "yield": "9 RE advisers; 2 new firms (StepStone Group Real Estate, Mission Driven Finance)",
+  "verdict": "Small, clean. Website field often social links: never stored.",
+  "blocked": "",
+  "date": "2026-12-17"
+ },
+ {
+  "channel": "SITE-SD",
+  "metro": "SD",
+  "what": "site_find.py SD (54 firms) and --extra (35 known SD operators); scripts/metros/SD/verify_sites.py records only addresses read off firm sites (plus Form D streets)",
+  "yield": "63 sites found; 33 firms with HQ/ZIP; 5 HQ corrections (Badiee, Interwest -> La Jolla; Cardinal -> Encinitas; Pierce -> Carlsbad; IQHQ -> Solana Beach)",
+  "verdict": "Essential for region placement. Many generic-domain false hits (gerrity.com, murphy.com, manchesterfinancial.com = wealth advisor): reject on review.",
+  "blocked": "robots AI-disallow: resmark.com, sunbelt-investment.com, wermerscompanies, iqhq.com, gid.com; bot wall: hines.com, weidner.com, kayneanderson.com, extraspace.com, pacificlife.com, commercialsearch.com, canyonpartners.com",
+  "date": "2026-12-17"
+ },
+ {
+  "channel": "OFFICE-SD",
+  "metro": "SD",
+  "what": "office_check.py SD --all (355 firm sites) + firm office pages (lpc.com/offices/san-diego, bridgehousing.com/contact, schnitzerproperties.com/contact)",
+  "yield": "14 SD offices of existing firms + 3 new (Integral, Bosa, BRIDGE Housing); 12 portfolio rows",
+  "verdict": "Good for national/OC/LA firms with SD offices. Kilroy, Alexandria, Greystar SD office addresses not found on their sites: left Portfolio only.",
+  "blocked": "",
+  "date": "2026-12-17"
+ },
+ {
+  "channel": "MIX-SD",
+  "metro": "SD",
+  "what": "Targeted search for SD owners with mixed MF + commercial portfolios, confirmed on own sites; asset_mix.py SD --apply (rejects in metros/SD_asset_mix_reject.json)",
+  "yield": "3 firms (Floit, Davisson, Schnitzer office); 9 firms gained classes; local MF+Commercial 17 -> 21",
+  "verdict": "Family-owned SD owners rarely appear in deal press; search \"family-owned San Diego real estate\" finds them.",
+  "blocked": "",
+  "date": "2026-12-17"
+ },
+ {
+  "channel": "CRM-SD",
+  "metro": "SD",
+  "what": "Recruit CRM list_companies (440, read-only, 2026-12-17) matched to SD firms; CRM-only names checked against SD posts on disk",
+  "yield": "51 SD firms flagged In CRM (62 incl. earlier flags); 10 CRM firms added as Portfolio only",
+  "verdict": "No CRM writes; CRM list not stored.",
+  "blocked": "",
+  "date": "2026-12-17"
+ },
+ {
+  "channel": "SCOUT-SD",
+  "metro": "SD",
+  "what": "robots.txt check of SD local news and public sites",
+  "yield": "OK: voiceofsandiego, theregistrysocal, sddt, lajollalight, thecoastnews, delmartimes, ranchosantafereview, sandiego.gov, kpbs, sdnews, thestarnews, sdcounty.ca.gov, sandiegoreader, chulavistaca.gov, carlsbadca.gov, encinitasadvocate, escondidograpevine, osidenews, hcd.ca.gov, treasurer.ca.gov",
+  "verdict": "Registry SoCal covers SD well; local papers not yet mined (next refresh).",
+  "blocked": "robots AI-disallow: sdbj.com, sandiegouniontribune.com, timesofsandiego.com, nbcsandiego.com",
+  "date": "2026-12-17"
  }
 ]
