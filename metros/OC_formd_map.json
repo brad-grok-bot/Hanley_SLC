@@ -1,0 +1,152 @@
+[
+ {
+  "address": "650 NEWPORT CENTER",
+  "name": "(?i)PIMCO.*(REAL ESTATE|MORTGAGE|DATA CENT|HOUSING)|PHFS",
+  "firm": "PIMCO"
+ },
+ {
+  "address": "3200 PARK CENTER",
+  "name": "KORE",
+  "firm": "KORE Investments"
+ },
+ {
+  "address": "10 TERRACE",
+  "name": "STRATEGIC STORAGE|BLUE DOOR",
+  "firm": "Strategic Storage Trust"
+ },
+ {
+  "address": "18201 VON KARMAN",
+  "name": "CENTER STREET",
+  "firm": "Center Street Lending"
+ },
+ {
+  "address": "2 VENTURE",
+  "name": "WFP",
+  "firm": "Wilshire Finance Partners"
+ },
+ {
+  "address": "2372 MORSE",
+  "name": "VANAMOR",
+  "firm": "Vanamor"
+ },
+ {
+  "address": "999 CORPORATE",
+  "name": "YOURSPACE|YSA",
+  "firm": "YourSpace America"
+ },
+ {
+  "address": "3501 JAMBOREE",
+  "name": "CLEARVIEW",
+  "firm": "Clearview Capital"
+ },
+ {
+  "address": "60 CORPORATE PARK",
+  "name": "PACIFIC SANDS",
+  "firm": "Pacific Sands Real Estate Partners"
+ },
+ {
+  "address": "14 CORPORATE PLAZA",
+  "name": null,
+  "firm": "CWS Capital Partners"
+ },
+ {
+  "address": "3333 MICHELSON",
+  "name": "GOODMAN",
+  "firm": "Goodman North America"
+ },
+ {
+  "address": "15320 BARRANCA",
+  "name": "ADVANCED",
+  "firm": "Advanced Real Estate"
+ },
+ {
+  "address": "2050 MAIN",
+  "name": "PASSCO",
+  "firm": "Passco Companies"
+ },
+ {
+  "address": "18565 JAMBOREE",
+  "name": "SHOPOFF",
+  "firm": "Shopoff Realty Investments"
+ },
+ {
+  "address": "4 PARK PLAZA",
+  "name": "AVANATH",
+  "firm": "Avanath Capital Management"
+ },
+ {
+  "address": "18101 VON KARMAN",
+  "name": "KAIROS",
+  "firm": "Kairos Investment Management Company"
+ },
+ {
+  "address": "2601 MAIN",
+  "name": "PACIFIC CASTLE",
+  "firm": "Pacific Castle Management"
+ },
+ {
+  "address": "3501 JAMBOREE",
+  "name": "BSP",
+  "firm": "Buchanan Street Partners"
+ },
+ {
+  "address": "4790 IRVINE",
+  "name": "SBREP",
+  "firm": "SB Real Estate Partners"
+ },
+ {
+  "address": "7 CORPORATE PARK",
+  "name": "BASCOM",
+  "firm": "The Bascom Group"
+ },
+ {
+  "address": "3347 MICHELSON",
+  "name": "LBA",
+  "firm": "LBA Logistics"
+ },
+ {
+  "address": "1501 QUAIL",
+  "name": "BIXBY",
+  "firm": "Bixby Land Company"
+ },
+ {
+  "address": "2600 E(AST)? COAST",
+  "name": "SPACE",
+  "firm": "Space Investment Partners"
+ },
+ {
+  "address": "450 NEWPORT CENTER",
+  "name": "REVITATE",
+  "firm": "Revitate"
+ },
+ {
+  "address": "1300 DOVE",
+  "name": "CAPROCK",
+  "firm": "CapRock Partners"
+ },
+ {
+  "address": "1301 DOVE",
+  "name": "MCA",
+  "firm": "MCA Realty"
+ },
+ {
+  "address": "3121 MICHELSON",
+  "name": null,
+  "firm": "IRA Capital"
+ },
+ {
+  "address": "5120 BIRCH",
+  "name": "INTRUST",
+  "firm": "InTrust Property Partners"
+ },
+ {
+  "address": "8 EXECUTIVE CIRCLE",
+  "name": "WNG",
+  "firm": "Western National Group"
+ },
+ {
+  "address": "24901 DANA POINT",
+  "name": null,
+  "firm": "CareTrust REIT"
+ }
+]

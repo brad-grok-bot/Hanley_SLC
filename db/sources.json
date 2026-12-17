@@ -101,5 +101,86 @@
   "verdict": "Worth it but low yield: these submarkets hold few institutional RE HQs; most capital there is out-of-area owners (Portfolio only). Local outlets that allow AI fetch (LB Post, LBBJ, The Signal) give names but excerpts rarely do, so open the articles. Most 'area not confirmed' LA firms post no street address anywhere public: only 2 of 41 resolved",
   "blocked": "robots AI disallow: avpress.com, hometownstation.com, scvnews.com, dailybreeze.com, ocbj.com, intracorphomes.com, faring.com; bot wall: commercialsearch.com, cbre.com press release. Pasadena Now and valley.labusinessjournal.com APIs returned ~nothing since 2024-06",
   "date": "2026-12-16"
+ },
+ {
+  "channel": "REB-OC",
+  "metro": "OC",
+  "what": "rebusinessonline.com WP API, OC search terms, posts since 2022-01-01, filtered by OC city regex; reb_signals.py OC --since 2024-12-16 (fixes in metros/OC_signal_fixes.json)",
+  "yield": "2,968 corpus posts; 714 OC posts; ~140 firms curated (scripts/metros/OC/add_reb_firms.py); 68 OC signals after 6 drops",
+  "verdict": "Strongest firm source again; OC-based firms often surface via out-of-state deals (\"Irvine-based X\"). Review every Growth/Exit row for buyer vs seller.",
+  "blocked": "",
+  "date": "2026-12-17"
+ },
+ {
+  "channel": "REG-OC",
+  "metro": "OC",
+  "what": "The Registry SoCal (theregistrysocal.com) WP API posts archive (title + excerpt), searched by OC city; work/OC/wp_registry.json",
+  "yield": "2,131 posts; ~50 local firms (LOCAL-OC, scripts/metros/OC/add_local_firms.py); 202 dated signals (add_local_signals.py + 2 in add_crm_firms.py), 24 skipped as REB duplicates",
+  "verdict": "Best OC-specific deal and leadership feed. Subject firm must lead the headline; drop sellers, lenders and cancelled deals by hand. Article HTML returned 403 to curl but robots.txt allows all and the WP API works: not a bot wall; use the API.",
+  "blocked": "",
+  "date": "2026-12-17"
+ },
+ {
+  "channel": "FORMD-OC",
+  "metro": "OC",
+  "what": "SEC Form D data sets per metros/OC.json formd quarters, CA issuers in OC cities, RE industry groups, clustered by street; formd_signals.py OC [--people]",
+  "yield": "1,040 OC issuers; 106 map rows (metros/OC_formd_map.json); 10 new sponsors; 33 Capital raise signals; 42 related-person names/titles",
+  "verdict": "Good for syndicators/DST sponsors and exact office addresses. PIMCO files dozens of non-RE funds at 650 Newport Center: restrict its name regex to RE/mortgage/data-center/housing funds.",
+  "blocked": "",
+  "date": "2026-12-17"
+ },
+ {
+  "channel": "SEC-ADV-OC",
+  "metro": "OC",
+  "what": "SEC IA+ERA roster Dec 2026: main office in OC cities, Any Real Estate Funds=Y",
+  "yield": "11 RE advisers; 1 new firm; rest matched (AUM + ZIP region)",
+  "verdict": "Small but clean. Website column often social links: never stored.",
+  "blocked": "",
+  "date": "2026-12-17"
+ },
+ {
+  "channel": "EDGAR-OC",
+  "metro": "OC",
+  "what": "scripts/pipeline/edgar_filers.py: sec.gov browse-edgar State=CA RE SICs, then data.sec.gov submissions business address in an OC city",
+  "yield": "3 OC filers (HQ address confirmations)",
+  "verdict": "Low yield; use only to confirm public-company HQ addresses.",
+  "blocked": "",
+  "date": "2026-12-17"
+ },
+ {
+  "channel": "SITE-OC",
+  "metro": "OC",
+  "what": "site_find.py OC (derived domains) then --try hand-listed domains; scripts/metros/OC/verify_sites.py records only addresses read off the firm site",
+  "yield": "105 firms tested -> 74 sites; 53 retried -> 15 more; 61 firms verified with HQ/ZIP; 4 HQ corrections (Greenlaw, Sares Regis, West Hive, TRC Retail)",
+  "verdict": "Essential for region placement. Reject generic-domain hits on review.",
+  "blocked": "robots AI-disallow: borsteinenterprises.com, caretrustreit.com, spaceip.com, resmark.com, smartstop.com",
+  "date": "2026-12-17"
+ },
+ {
+  "channel": "OFFICE-OC",
+  "metro": "OC",
+  "what": "office_check.py OC --all plus hand checks of national-firm office pages (scripts/metros/OC/add_office_firms.py)",
+  "yield": "249 sites checked; 12 OC offices confirmed (Richman, Bridge IG, Wasatch, Alliance Residential, Lowe, Thorofare, Rexford, Resmark, IDS, New Urban West, Lincoln Property, Greystar); North Palisade moved to OC HQ",
+  "verdict": "Moderate yield in OC (many national firms keep an Irvine/Newport office).",
+  "blocked": "bot walls: Hines, Weidner, Kayne Anderson, Housing Connect, Edge Homes, Extra Space, Sandlot, Marble, Storm; unconfirmed: Trammell Crow (LoopNet only - not used), Lennar (job page 404)",
+  "date": "2026-12-17"
+ },
+ {
+  "channel": "CRM-OC",
+  "metro": "OC",
+  "what": "Recruit CRM company list (read-only list_companies, 442 companies; no CRM writes; no contacts stored), matched by normalized name, hits reviewed by hand; unmatched names checked on firm sites (robots-checked homepage + contact)",
+  "yield": "60 OC firms already in the build flagged In CRM; 9 new OC firms (HQ: MBK Real Estate, Picerne Group, BCT Development, Bluecore Residential; Office: Outrigger Industrial, Xebec Realty, Community Preservation Partners; Portfolio only: Virtu Investments, Westland RE Group); 13 false name matches rejected",
+  "verdict": "Worth doing last: surfaced 4 sizable OC HQs the public pass missed (MBK, Picerne).",
+  "blocked": "robots AI-disallow: starboardrealtyadvisors.com, talonvest.com, gid.com",
+  "date": "2026-12-17"
+ },
+ {
+  "channel": "SKIPPED-OC",
+  "metro": "OC",
+  "what": "Local news checked for AI access during scouting",
+  "yield": "0",
+  "verdict": "Skipped (robots disallow AI agents): ocbj.com, ocregister.com/SCNG, voiceofoc.org, lagunabeachindy.com, newportbeachca.gov, plus Connect CRE, Bisnow, Bizjournals, Urbanize. OCBJ is the main OC leadership/people source, so leadership-change coverage relies on The Registry.",
+  "blocked": "ocbj.com; ocregister.com; voiceofoc.org; lagunabeachindy.com; newportbeachca.gov",
+  "date": "2026-12-17"
  }
 ]

@@ -9,45 +9,53 @@
  "cities": [
   "Aliso Viejo",
   "Anaheim",
+  "Anaheim Hills",
+  "Balboa Island",
   "Brea",
   "Buena Park",
+  "Capistrano Beach",
+  "Corona del Mar",
   "Costa Mesa",
+  "Coto de Caza",
   "Cypress",
   "Dana Point",
+  "Foothill Ranch",
   "Fountain Valley",
   "Fullerton",
   "Garden Grove",
   "Huntington Beach",
   "Irvine",
+  "Irvine Spectrum",
   "La Habra",
   "La Palma",
+  "Ladera Ranch",
   "Laguna Beach",
   "Laguna Hills",
   "Laguna Niguel",
   "Laguna Woods",
   "Lake Forest",
   "Los Alamitos",
+  "Midway City",
   "Mission Viejo",
+  "Monarch Beach",
   "Newport Beach",
+  "Newport Coast",
   "Orange",
   "Placentia",
+  "Rancho Mission Viejo",
   "Rancho Santa Margarita",
+  "Rossmoor",
   "San Clemente",
   "San Juan Capistrano",
   "Santa Ana",
   "Seal Beach",
   "Stanton",
+  "Sunset Beach",
+  "Trabuco Canyon",
   "Tustin",
   "Villa Park",
   "Westminster",
-  "Yorba Linda",
-  "Ladera Ranch",
-  "Rancho Mission Viejo",
-  "Rossmoor",
-  "Midway City",
-  "Coto de Caza",
-  "Foothill Ranch",
-  "Corona del Mar"
+  "Yorba Linda"
  ],
  "blank_city_in_state_counts_as_metro": false,
  "reb": {
@@ -58,9 +66,23 @@
    "Newport Beach",
    "Costa Mesa",
    "Anaheim",
-   "Santa Ana"
+   "Santa Ana",
+   "Tustin",
+   "Huntington Beach",
+   "Fullerton",
+   "Lake Forest",
+   "Aliso Viejo",
+   "Mission Viejo",
+   "San Clemente",
+   "Brea",
+   "Garden Grove",
+   "Orange, Calif",
+   "Buena Park",
+   "Laguna",
+   "Dana Point",
+   "Fountain Valley"
   ],
-  "filter_regex": "Orange County|Irvine|Newport Beach|Costa Mesa|Anaheim|Santa Ana|Tustin|Fullerton|Huntington Beach|Lake Forest|Aliso Viejo|Laguna|Mission Viejo|San Clemente|Brea|Orange, Calif"
+  "filter_regex": "Orange County|Irvine|Newport Beach|Costa Mesa|Anaheim|Santa Ana|Tustin|Fullerton|Huntington Beach|Lake Forest|Foothill Ranch|Aliso Viejo|Laguna (Beach|Hills|Niguel|Woods)|Mission Viejo|Rancho Santa Margarita|San Clemente|San Juan Capistrano|Dana Point|Ladera Ranch|Brea, Calif|Orange, Calif|Placentia|Yorba Linda|La Habra|Buena Park|La Palma|Cypress, Calif|Garden Grove|Stanton, Calif|Fountain Valley|Westminster, Calif|Seal Beach|Los Alamitos|Villa Park|Corona del Mar"
  },
  "formd": {
   "states": [
@@ -81,25 +103,103 @@
  "local_sources": [
   {
    "channel": "S1",
-   "name": "<local real estate news site - test /wp-json/wp/v2/posts first>",
-   "url": "",
-   "status": "untested"
+   "name": "Newport Beach Independent (WP API, Business / Real Estate categories)",
+   "url": "https://www.newportbeachindy.com/",
+   "status": "robots ok"
   },
   {
-   "channel": "S3",
-   "name": "<planning agenda portal(s)>",
-   "url": "",
-   "status": "untested"
+   "channel": "S1",
+   "name": "The Registry SoCal (WP API; 429 seen in LA build)",
+   "url": "https://theregistrysocal.com/",
+   "status": "robots ok; rate-limited"
   },
   {
-   "channel": "S9",
-   "name": "<county assessor owner search>",
+   "channel": "S1",
+   "name": "Long Beach Business Journal (cross-border OC deals)",
+   "url": "https://lbbusinessjournal.com/",
+   "status": "robots ok"
+  },
+  {
+   "channel": "S1",
+   "name": "Daily Pilot, San Clemente Times, Capistrano Dispatch, Dana Point Times, Irvine Weekly (article pages only)",
    "url": "",
-   "status": "untested"
+   "status": "robots ok, no WP API"
   }
  ],
  "do_not_crawl": [
-  "<sites whose robots.txt disallows AI agents or that bot-wall>"
+  "ocbj.com",
+  "ocregister.com",
+  "voiceofoc.org",
+  "lagunabeachindy.com",
+  "newportbeachca.gov (robots AI disallow)",
+  "loopnet.com (CoStar)",
+  "connectcre.com",
+  "bisnow.com",
+  "bizjournals.com",
+  "urbanize.city"
  ],
- "status": "not started - config drafted 2026-12-11; local sources untested"
+ "status": "build started 2026-12-17",
+ "regions": {
+  "Irvine, Newport & Airport Area": [
+   "Irvine",
+   "Newport Beach",
+   "Corona del Mar",
+   "Newport Coast",
+   "Balboa Island",
+   "Costa Mesa",
+   "Santa Ana",
+   "Tustin",
+   "Irvine Spectrum"
+  ],
+  "North OC": [
+   "Anaheim",
+   "Anaheim Hills",
+   "Fullerton",
+   "Brea",
+   "Orange",
+   "Villa Park",
+   "Placentia",
+   "Yorba Linda",
+   "La Habra",
+   "Buena Park",
+   "La Palma",
+   "Cypress",
+   "Garden Grove",
+   "Stanton"
+  ],
+  "West OC & Beach Cities": [
+   "Huntington Beach",
+   "Fountain Valley",
+   "Westminster",
+   "Seal Beach",
+   "Los Alamitos",
+   "Rossmoor",
+   "Midway City",
+   "Sunset Beach"
+  ],
+  "South OC": [
+   "Lake Forest",
+   "Foothill Ranch",
+   "Aliso Viejo",
+   "Laguna Beach",
+   "Laguna Hills",
+   "Laguna Niguel",
+   "Laguna Woods",
+   "Mission Viejo",
+   "Rancho Santa Margarita",
+   "San Clemente",
+   "San Juan Capistrano",
+   "Dana Point",
+   "Ladera Ranch",
+   "Rancho Mission Viejo",
+   "Coto de Caza",
+   "Trabuco Canyon",
+   "Capistrano Beach",
+   "Monarch Beach"
+  ]
+ },
+ "short": "OC",
+ "scope_note": "Orange County only. LA County is metro LAC (built separately); Inland Empire and San Diego are out of scope. Every list stands alone: firms already on the LA or SLC lists are re-checked and recorded here in full.",
+ "region_default": "OC, area not confirmed",
+ "region_default_note": "Local firm with no city or address found on a public source (e.g. an office named only as 'Orange County'): its own bucket, never guessed into a region."
 }
